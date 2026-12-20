@@ -1,0 +1,764 @@
+/**
+ * scripts/build-seo.mjs
+ * Sinh các trang HTML tĩnh chuẩn SEO cho toàn bộ bài viết & thẻ nhân vật
+ * của blog PsyChill, đồng thời tạo sitemap.xml và robots.txt.
+ *
+ * Chạy bằng Node.js thuần (không cần thư viện ngoài):
+ *   node scripts/build-seo.mjs
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, '..');
+const SITE_DIR = path.join(ROOT_DIR, 'psychill-blog');
+const DATA_DIR = path.join(SITE_DIR, 'data');
+const POSTS_OUT_DIR = path.join(SITE_DIR, 'bai-viet');
+const CHARS_OUT_DIR = path.join(SITE_DIR, 'nhan-vat');
+
+const SITE_DOMAIN = 'https://psychill-blog.chillcungtamlyhoc.workers.dev';
+const DEFAULT_OG_IMAGE = `${SITE_DOMAIN}/assets/cover.png`;
+
+const FAVICON_DATA_URI =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F6F1E7'/%3E%3Cpath d='M13 18c4 0 5 3 5 9 0 9 6 14 14 14s14-5 14-14c0-6 1-9 5-9' fill='none' stroke='%23D96B27' stroke-width='5.5' stroke-linecap='round'/%3E%3Cpath d='M21 21h22c0 8-5 13-11 13s-11-5-11-13Z' fill='%23D96B27'/%3E%3Cline x1='32' y1='41' x2='32' y2='53' stroke='%23D96B27' stroke-width='5.5' stroke-linecap='round'/%3E%3Cline x1='22' y1='53' x2='42' y2='53' stroke='%23D96B27' stroke-width='5.5' stroke-linecap='round'/%3E%3Cline x1='32' y1='26' x2='42' y2='10' stroke='%23D96B27' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='39' cy='15' r='5.5' fill='%236D7B57'/%3E%3Ccircle cx='37.5' cy='13.5' r='1.4' fill='%23FDFBF7'/%3E%3C/svg%3E";
+
+const AVATAR_STYLES = {
+  'freud':      { bg: '#E7DAC6', ray: '#C9BFA9', coat: '#6E5038', shirt: '#F7F1E6', tie: '#3E2D20', hair: '#DCD6CE', hairType: 'side',    skin: '#F0C7A5', beard: 'fullWhite', glasses: 'round',  acc: 'pipe' },
+  'jung':       { bg: '#E0E3D1', ray: '#BCC4A3', coat: '#73533B', shirt: '#F5EFE3', tie: '#46372C', hair: '#7D746B', hairType: 'baldTop', skin: '#EBC09D', beard: 'mustache',  glasses: 'round',  acc: 'book' },
+  'watson':     { bg: '#D6DFE2', ray: '#AEC0C7', coat: '#F5F4F0', shirt: '#D7DCDF', tie: '#2F363B', hair: '#5A3F2B', hairType: 'neat',    skin: '#F2CCB0', beard: 'none',      glasses: 'none',   acc: 'pocket' },
+  'beck':       { bg: '#F1DEC9', ray: '#DFBA96', coat: '#7A614A', shirt: '#FAF6EE', tie: '#6D3E24', hair: '#E5E2DC', hairType: 'full',    skin: '#F2C9A8', beard: 'none',      glasses: 'square', acc: 'bowtie' },
+  'rogers':     { bg: '#EDE0CF', ray: '#D3BFA4', coat: '#9B6B3B', shirt: '#F6F0E4', tie: 'none',    hair: '#C9C4BC', hairType: 'bald',    skin: '#F1C5A2', beard: 'none',      glasses: 'rect',   acc: 'smile' },
+  'frankl':     { bg: '#E1DDD5', ray: '#C2BBB0', coat: '#A89477', shirt: '#F4EFE5', tie: '#574636', hair: '#5C5650', hairType: 'wave',    skin: '#EBC2A1', beard: 'none',      glasses: 'square', acc: 'collar' },
+  'erikson':    { bg: '#E3DCCE', ray: '#C7BAA2', coat: '#546148', shirt: '#E5DFD2', tie: 'none',    hair: '#DCD7CE', hairType: 'fluffy',  skin: '#F0C8A6', beard: 'none',      glasses: 'none',   acc: 'turtle' },
+  'anna-freud': { bg: '#EBDBD1', ray: '#D2B5A5', coat: '#6D7B57', shirt: '#FBF5EC', tie: 'none',    hair: '#695C52', hairType: 'bob',     skin: '#F2CCB0', beard: 'none',      glasses: 'none',   acc: 'brooch' },
+  'lacan':      { bg: '#D8D9DE', ray: '#B3B6C2', coat: '#2E313B', shirt: '#F5F2EB', tie: '#D96B27', hair: '#C7C5C0', hairType: 'sweep',   skin: '#EEC5A5', beard: 'none',      glasses: 'none',   acc: 'bowtie' },
+  'perls':      { bg: '#E9DFCA', ray: '#CCB995', coat: '#8E5B3A', shirt: '#F5EEE0', tie: 'none',    hair: '#D6D0C6', hairType: 'wild',    skin: '#EABFA0', beard: 'fullGray',  glasses: 'round',  acc: 'smile' },
+  'piaget':     { bg: '#DFDDD1', ray: '#BEB9A3', coat: '#5E5346', shirt: '#F5EFE3', tie: '#6D7B57', hair: '#E3DFD8', hairType: 'beret',   skin: '#F1C6A6', beard: 'none',      glasses: 'round',  acc: 'pipe' },
+  'vygotsky':   { bg: '#DDE1E6', ray: '#B6C0CC', coat: '#49505C', shirt: '#EFEBE2', tie: '#5C4738', hair: '#4A3A2E', hairType: 'neat',    skin: '#EFC9AC', beard: 'none',      glasses: 'none',   acc: 'scarf' },
+  'glasser':    { bg: '#E8E3D5', ray: '#CCC2A6', coat: '#4A5D4E', shirt: '#F8F4EC', tie: '#D96B27', hair: '#B8B2A8', hairType: 'side',    skin: '#EFC4A2', beard: 'none',      glasses: 'rect',   acc: 'smile' },
+  'seligman':   { bg: '#F2E2CF', ray: '#DEC19E', coat: '#3E4B59', shirt: '#FAF6EE', tie: '#D96B27', hair: '#D2CCC4', hairType: 'short',   skin: '#F0C7A5', beard: 'fullGray',  glasses: 'none',   acc: 'smile' },
+  'bowen':      { bg: '#E1DCD4', ray: '#C1B8AA', coat: '#5C4738', shirt: '#F6F1E7', tie: '#6D7B57', hair: '#6A625B', hairType: 'neat',    skin: '#EBC3A2', beard: 'none',      glasses: 'square', acc: 'nodes' }
+};
+
+function escapeHTML(str = '') {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function escapeXML(str = '') {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function truncateText(str = '', maxLen = 160) {
+  const clean = String(str).replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  return clean.slice(0, maxLen - 1).trimEnd() + '…';
+}
+
+function formatDate(iso) {
+  if (!iso || !iso.includes('-')) return iso || '';
+  const [y, m, d] = iso.split('-');
+  return `${d}/${m}/${y}`;
+}
+
+function patchClass(patch = '') {
+  if (patch.includes('1.1')) return 'patch-v11';
+  if (patch.includes('1.2')) return 'patch-v12';
+  return 'patch-starter';
+}
+
+function toSafeSlug(value = '') {
+  return String(value)
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9-]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function resolveRelativeAsset(src = '') {
+  if (!src) return '';
+  if (/^https?:\/\//i.test(src) || src.startsWith('data:')) return src;
+  if (src.startsWith('/')) return `..${src}`;
+  if (src.startsWith('../')) return src;
+  return `../${src}`;
+}
+
+function resolveAbsoluteAsset(src = '') {
+  if (!src) return DEFAULT_OG_IMAGE;
+  if (/^https?:\/\//i.test(src)) return src;
+  const cleaned = src.replace(/^(\.\.\/)+/, '').replace(/^\/+/, '');
+  return `${SITE_DOMAIN}/${cleaned}`;
+}
+
+function createAvatarSVG(char) {
+  if (char && char.avatar) {
+    return `<img src="${escapeHTML(resolveRelativeAsset(char.avatar))}" alt="${escapeHTML(char.name || 'Avatar')}" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:6px;">`;
+  }
+  const s = AVATAR_STYLES[char.id] || {
+    bg: '#E8DFCF', ray: '#C9BFA9', coat: '#5C4738', shirt: '#FDFBF7',
+    tie: '#D96B27', hair: '#4A3F35', hairType: 'neat', skin: '#EFC6A4',
+    beard: 'none', glasses: 'round', acc: 'none'
+  };
+
+  let hairSVG = '';
+  if (s.hairType === 'side' || s.hairType === 'neat' || s.hairType === 'short') {
+    hairSVG = `<rect x="20" y="12" width="24" height="8" fill="${s.hair}"/><rect x="18" y="16" width="6" height="10" fill="${s.hair}"/><rect x="40" y="16" width="6" height="10" fill="${s.hair}"/>`;
+  } else if (s.hairType === 'baldTop') {
+    hairSVG = `<rect x="18" y="18" width="6" height="11" fill="${s.hair}"/><rect x="40" y="18" width="6" height="11" fill="${s.hair}"/><rect x="20" y="14" width="24" height="4" fill="${s.hair}" opacity="0.5"/>`;
+  } else if (s.hairType === 'bald') {
+    hairSVG = `<rect x="18" y="21" width="5" height="9" fill="${s.hair}"/><rect x="41" y="21" width="5" height="9" fill="${s.hair}"/>`;
+  } else if (s.hairType === 'full' || s.hairType === 'fluffy' || s.hairType === 'wave') {
+    hairSVG = `<rect x="18" y="10" width="28" height="10" fill="${s.hair}"/><rect x="16" y="14" width="6" height="13" fill="${s.hair}"/><rect x="42" y="14" width="6" height="13" fill="${s.hair}"/>`;
+  } else if (s.hairType === 'bob') {
+    hairSVG = `<rect x="18" y="11" width="28" height="9" fill="${s.hair}"/><rect x="15" y="16" width="7" height="22" fill="${s.hair}"/><rect x="42" y="16" width="7" height="22" fill="${s.hair}"/>`;
+  } else if (s.hairType === 'sweep') {
+    hairSVG = `<rect x="20" y="11" width="26" height="8" fill="${s.hair}"/><rect x="18" y="15" width="5" height="11" fill="${s.hair}"/><rect x="41" y="15" width="5" height="11" fill="${s.hair}"/>`;
+  } else if (s.hairType === 'wild') {
+    hairSVG = `<rect x="16" y="11" width="32" height="9" fill="${s.hair}"/><rect x="14" y="16" width="7" height="14" fill="${s.hair}"/><rect x="43" y="16" width="7" height="14" fill="${s.hair}"/>`;
+  } else if (s.hairType === 'beret') {
+    hairSVG = `<rect x="16" y="10" width="32" height="8" rx="3" fill="#3B3A36"/><rect x="28" y="6" width="4" height="4" fill="#3B3A36"/><rect x="18" y="18" width="5" height="10" fill="${s.hair}"/><rect x="41" y="18" width="5" height="10" fill="${s.hair}"/>`;
+  }
+
+  let beardSVG = '';
+  if (s.beard === 'fullWhite') {
+    beardSVG = `<rect x="21" y="33" width="22" height="9" fill="#EAE6DF"/><rect x="24" y="40" width="16" height="4" fill="#EAE6DF"/>`;
+  } else if (s.beard === 'fullGray') {
+    beardSVG = `<rect x="21" y="33" width="22" height="8" fill="#CBC5BB"/><rect x="24" y="39" width="16" height="4" fill="#CBC5BB"/>`;
+  } else if (s.beard === 'mustache') {
+    beardSVG = `<rect x="26" y="32" width="12" height="4" fill="#59473A"/>`;
+  }
+
+  let glassesSVG = '';
+  if (s.glasses === 'round') {
+    glassesSVG = `<rect x="22" y="24" width="8" height="7" rx="3" fill="none" stroke="#2B2623" stroke-width="2"/><rect x="34" y="24" width="8" height="7" rx="3" fill="none" stroke="#2B2623" stroke-width="2"/><line x1="30" y1="27" x2="34" y2="27" stroke="#2B2623" stroke-width="2"/>`;
+  } else if (s.glasses === 'square' || s.glasses === 'rect') {
+    glassesSVG = `<rect x="22" y="24" width="9" height="6" fill="none" stroke="#2B2623" stroke-width="2"/><rect x="33" y="24" width="9" height="6" fill="none" stroke="#2B2623" stroke-width="2"/><line x1="31" y1="27" x2="33" y2="27" stroke="#2B2623" stroke-width="2"/>`;
+  }
+
+  let accSVG = '';
+  if (s.acc === 'pipe') {
+    accSVG = `<line x1="38" y1="36" x2="49" y2="39" stroke="#5A3924" stroke-width="2.5"/><rect x="47" y="34" width="5" height="6" fill="#462B1A"/>`;
+  } else if (s.acc === 'bowtie') {
+    accSVG = `<polygon points="26,44 32,47 26,50" fill="${s.tie}"/><polygon points="38,44 32,47 38,50" fill="${s.tie}"/><rect x="30" y="45.5" width="4" height="3" fill="#252322"/>`;
+  } else if (s.acc === 'book') {
+    accSVG = `<rect x="41" y="44" width="12" height="14" fill="#6D4C35" stroke="#252322" stroke-width="1.5"/><rect x="43" y="46" width="8" height="10" fill="#F6F1E7"/>`;
+  } else if (s.acc === 'brooch') {
+    accSVG = `<circle cx="32" cy="46" r="3" fill="#D96B27" stroke="#FDFBF7" stroke-width="1"/>`;
+  } else if (s.acc === 'scarf') {
+    accSVG = `<rect x="22" y="42" width="20" height="5" fill="#D96B27"/><rect x="34" y="47" width="6" height="10" fill="#D96B27"/>`;
+  } else if (s.acc === 'turtle') {
+    accSVG = `<rect x="25" y="41" width="14" height="6" fill="${s.shirt}"/>`;
+  } else if (s.acc === 'nodes') {
+    accSVG = `<circle cx="10" cy="14" r="2.2" fill="#D96B27"/><circle cx="54" cy="14" r="2.2" fill="#6D7B57"/><line x1="12" y1="14" x2="20" y2="20" stroke="#5C4738" stroke-width="1" stroke-dasharray="2 2"/><line x1="52" y1="14" x2="44" y2="20" stroke="#5C4738" stroke-width="1" stroke-dasharray="2 2"/>`;
+  }
+
+  const mouthSVG = s.acc === 'smile'
+    ? `<path d="M27 35 Q32 39 37 35" fill="none" stroke="#5C3B28" stroke-width="2" stroke-linecap="round"/>`
+    : `<rect x="28" y="35" width="8" height="2" fill="#7A523B"/>`;
+
+  const tieSVG = s.tie !== 'none' && s.acc !== 'bowtie'
+    ? `<rect x="30" y="45" width="4" height="14" fill="${s.tie}"/>`
+    : '';
+
+  return `<svg viewBox="0 0 64 64" shape-rendering="geometricPrecision" aria-hidden="true">
+    <rect width="64" height="64" fill="${s.bg}"/>
+    <polygon points="32,32 0,0 18,0" fill="${s.ray}" opacity="0.45"/>
+    <polygon points="32,32 46,0 64,0" fill="${s.ray}" opacity="0.45"/>
+    <rect x="3" y="3" width="58" height="58" fill="none" stroke="${s.ray}" stroke-width="1.5"/>
+    <rect x="13" y="43" width="38" height="21" rx="4" fill="${s.coat}"/>
+    <polygon points="24,43 40,43 32,57" fill="${s.shirt}"/>
+    ${tieSVG}
+    <rect x="28" y="38" width="8" height="7" fill="${s.skin}"/>
+    <rect x="18" y="25" width="4" height="7" fill="${s.skin}"/>
+    <rect x="42" y="25" width="4" height="7" fill="${s.skin}"/>
+    <rect x="21" y="16" width="22" height="24" rx="4" fill="${s.skin}"/>
+    ${hairSVG}
+    <rect x="25" y="26" width="3" height="3.5" fill="#252322"/>
+    <rect x="36" y="26" width="3" height="3.5" fill="#252322"/>
+    <rect x="31" y="29" width="2" height="3" fill="#C99978"/>
+    ${beardSVG}
+    ${s.beard === 'none' || s.beard === 'mustache' ? mouthSVG : ''}
+    ${glassesSVG}
+    ${accSVG}
+  </svg>`;
+}
+
+function renderBrandLogoSVG() {
+  return `<svg class="brand-logo" viewBox="0 0 64 64" width="42" height="42" role="img" aria-hidden="true">
+    <path d="M11 19c4.5 0 6.5 3.2 6.5 9.5C17.5 38.5 23.8 44 32 44s14.5-5.5 14.5-15.5c0-6.3 2-9.5 6.5-9.5" fill="none" stroke="var(--accent)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21.5 23.5h21c0 7.5-4.7 12.2-10.5 12.2s-10.5-4.7-10.5-12.2Z" fill="var(--accent)"/>
+    <line x1="32" y1="43.5" x2="32" y2="54.5" stroke="var(--accent)" stroke-width="5.4" stroke-linecap="round"/>
+    <path d="M20 55h24" stroke="var(--accent)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="32" y1="26" x2="42.5" y2="8.5" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="43.2" cy="7.5" r="2.1" fill="var(--accent)"/>
+    <ellipse cx="38.2" cy="15.8" rx="6.2" ry="5.4" transform="rotate(-24 38.2 15.8)" fill="var(--olive)"/>
+    <ellipse cx="36.4" cy="14.1" rx="1.7" ry="1.2" transform="rotate(-24 36.4 14.1)" fill="#FDFBF7"/>
+  </svg>`;
+}
+
+function renderLayout({ title, description, url, ogType, ogImage, metaIssue, showProgress, bodyHTML }) {
+  const safeTitle = escapeHTML(title);
+  const safeDesc = escapeHTML(truncateText(description, 160));
+  const safeUrl = escapeHTML(url);
+  const safeImage = escapeHTML(ogImage || DEFAULT_OG_IMAGE);
+
+  return `<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${safeTitle}</title>
+  <meta name="description" content="${safeDesc}">
+  <link rel="canonical" href="${safeUrl}">
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="PsyChill — Chill cùng tâm lý học">
+  <meta property="og:type" content="${escapeHTML(ogType)}">
+  <meta property="og:title" content="${safeTitle}">
+  <meta property="og:description" content="${safeDesc}">
+  <meta property="og:url" content="${safeUrl}">
+  <meta property="og:image" content="${safeImage}">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${safeTitle}">
+  <meta name="twitter:description" content="${safeDesc}">
+  <meta name="twitter:image" content="${safeImage}">
+
+  <!-- Google Fonts: Newsreader, Be Vietnam Pro, VT323 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;0,6..72,800;1,6..72,500&family=VT323&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="${FAVICON_DATA_URI}">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .standalone-main {
+      padding: 32px 0 56px;
+      min-height: 70vh;
+    }
+    .standalone-back-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .back-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      background: var(--paper);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), background-color var(--transition), color var(--transition);
+    }
+    .back-home-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FDFBF7;
+      transform: translate(-1px, -1px);
+    }
+    .standalone-card {
+      position: relative;
+      width: min(860px, 100%);
+      margin-inline: auto;
+      background: var(--paper);
+      border: 2.5px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: clamp(24px, 4vw, 44px);
+    }
+    .standalone-cover {
+      margin: 18px 0 24px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 2px solid var(--border-strong);
+      background: var(--paper-alt);
+    }
+    .standalone-cover img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .standalone-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 22px 0;
+    }
+    .standalone-gallery img {
+      width: 100%;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+    }
+    .standalone-article h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      line-height: 1.18;
+      margin: 12px 0 10px;
+    }
+    .standalone-dossier-head h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      line-height: 1.15;
+      margin: 4px 0 4px;
+    }
+    .standalone-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 14px 0 0;
+    }
+    .standalone-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: transparent;
+      z-index: 500;
+      pointer-events: none;
+    }
+    .standalone-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.08s linear;
+    }
+    .standalone-bottom-nav {
+      width: min(860px, 100%);
+      margin: 24px auto 0;
+      display: flex;
+      justify-content: flex-start;
+    }
+    @media (max-width: 640px) {
+      .dossier-head {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .dossier-avatar {
+        margin-inline: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  ${showProgress ? `<div class="standalone-progress" aria-hidden="true"><div class="standalone-progress-bar" id="page-progress-bar"></div></div>` : ''}
+
+  <div class="masthead-strip">
+    <div class="container masthead-strip-inner">
+      <span class="pixel-meta">${escapeHTML(metaIssue || 'PSYCHILL PRESS')}</span>
+      <span class="masthead-center">BLOG CHILL CÙNG TÂM LÝ HỌC</span>
+      <span class="pixel-meta">HỒ SƠ 1930s • NOIR EDITION</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand" aria-label="PsyChill - Quay lại trang chủ">
+        ${renderBrandLogoSVG()}
+        <div class="brand-text">
+          <span class="brand-name">PsyChill</span>
+          <span class="brand-slogan">HỌC CÁCH CHILL - FEEL TÂM LÝ</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="../index.html#roster-section">Nhân vật</a>
+        <a href="../index.html#posts-section">Bài viết</a>
+        <a href="../index.html#about-section">Giới thiệu</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Chuyển chế độ Giấy báo ấm hoặc Đêm Noir" title="Đổi chế độ màu">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span id="theme-label">Đêm Noir</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="standalone-main">
+    <div class="container">
+      <div class="standalone-back-row" style="width:min(860px,100%);margin-inline:auto;">
+        <a href="../index.html" class="back-home-btn">← Quay lại trang chủ</a>
+        <span class="pixel-meta" style="color:var(--ink-muted);">${escapeHTML(metaIssue || 'PSYCHILL ARCHIVE')}</span>
+      </div>
+
+      <div class="standalone-card">
+        <span class="deco-corner tl" aria-hidden="true"></span>
+        <span class="deco-corner tr" aria-hidden="true"></span>
+        <span class="deco-corner bl" aria-hidden="true"></span>
+        <span class="deco-corner br" aria-hidden="true"></span>
+        ${bodyHTML}
+      </div>
+
+      <div class="standalone-bottom-nav">
+        <a href="../index.html" class="back-home-btn">← Quay lại trang chủ PsyChill</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name footer-wordmark">PsyChill</span>
+        <span class="brand-slogan">HỌC CÁCH CHILL - FEEL TÂM LÝ</span>
+        <p class="footer-note">
+          Chia sẻ kiến thức tâm lý học theo tinh thần gần gũi &amp; học thuật nhẹ nhàng. Không thay thế tư vấn hay trị liệu tâm lý chuyên sâu.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="../index.html#roster-section">Nhân vật</a>
+        <a href="../index.html#posts-section">Bài viết</a>
+        <a href="../index.html#about-section">Giới thiệu</a>
+        <a href="mailto:chillcungtamlyhoc@gmail.com">Email</a>
+        <a href="https://www.facebook.com/share/1MK9QJYfgT/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://www.tiktok.com/@chillcungtamly?_r=1&amp;_t=ZS-9CKssqj8oB5" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span class="pixel-meta">© 2026 PSYCHILL • CHILL CÙNG TÂM LÝ HỌC • BLOG TÂM LÝ HỌC</span>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeLabel = document.getElementById('theme-label');
+      function applyTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        try { localStorage.setItem('psychill_theme', t); } catch {}
+        if (themeLabel) themeLabel.textContent = t === 'noir' ? 'Giấy báo ấm' : 'Đêm Noir';
+      }
+      let saved = 'light';
+      try { saved = localStorage.getItem('psychill_theme') || 'light'; } catch {}
+      applyTheme(saved);
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-theme') || 'light';
+          applyTheme(cur === 'noir' ? 'light' : 'noir');
+        });
+      }
+      const bar = document.getElementById('page-progress-bar');
+      if (bar) {
+        window.addEventListener('scroll', () => {
+          const doc = document.documentElement;
+          const scrollable = doc.scrollHeight - doc.clientHeight;
+          const pct = scrollable > 0 ? Math.min(100, (window.scrollY / scrollable) * 100) : 100;
+          bar.style.width = pct + '%';
+        }, { passive: true });
+      }
+    })();
+  </script>
+</body>
+</html>
+`;
+}
+
+function renderPostPage(post, charactersById) {
+  const slug = toSafeSlug(post.id);
+  const url = `${SITE_DOMAIN}/bai-viet/${slug}.html`;
+  const isExp = post.category === 'Hoạt động trải nghiệm';
+  const issueLabel = post.issue || `PSYCHILL • ${formatDate(post.date)}`;
+  const readTime = post.readTime || 5;
+
+  const contentHTML = (post.content || []).map(block => {
+    if (block.type === 'h3') return `<h3>${escapeHTML(block.text)}</h3>`;
+    if (block.type === 'quote') return `<blockquote>“${escapeHTML(block.text)}”</blockquote>`;
+    if (block.type === 'list') {
+      return `<ul>${(block.items || []).map(item => `<li>${escapeHTML(item)}</li>`).join('')}</ul>`;
+    }
+    return `<p>${escapeHTML(block.text)}</p>`;
+  }).join('\n      ');
+
+  const coverHTML = post.coverImage
+    ? `<figure class="standalone-cover"><img src="${escapeHTML(resolveRelativeAsset(post.coverImage))}" alt="${escapeHTML(post.title)}"></figure>`
+    : '';
+
+  const galleryItems = Array.isArray(post.gallery) ? post.gallery.filter(Boolean) : [];
+  const galleryHTML = galleryItems.length
+    ? `<div class="standalone-gallery">${galleryItems.map(src => `<img src="${escapeHTML(resolveRelativeAsset(src))}" alt="${escapeHTML(post.title)}" loading="lazy">`).join('')}</div>`
+    : '';
+
+  const relatedChars = (post.relatedCharacters || [])
+    .map(id => charactersById.get(id))
+    .filter(Boolean);
+
+  const tagsHTML = (post.tags || []).length
+    ? `<div class="standalone-tags">${post.tags.map(tag => `<span class="tag-pill">#${escapeHTML(tag)}</span>`).join('')}</div>`
+    : '';
+
+  const refs = (post.references || []).filter(Boolean);
+
+  const bodyHTML = `
+    <article class="reader-article standalone-article">
+      <div class="reader-meta">
+        <span class="category-stamp ${isExp ? 'is-exp' : ''}">${escapeHTML(post.category || 'Tản mạn')}</span>
+        <span>${escapeHTML(formatDate(post.date))}</span>
+        <span>•</span>
+        <span>${escapeHTML(post.author || 'PsyChill')}</span>
+        <span>•</span>
+        <span>${escapeHTML(String(readTime))} phút đọc</span>
+      </div>
+
+      <h1>${escapeHTML(post.title)}</h1>
+      <p class="reader-lead">${escapeHTML(post.excerpt || '')}</p>
+      ${tagsHTML}
+      ${coverHTML}
+
+      <div class="reader-prose">
+        ${contentHTML}
+      </div>
+
+      ${galleryHTML}
+
+      ${relatedChars.length ? `
+      <div class="reader-related-chars">
+        <span class="pixel-meta" style="color:var(--ink-muted);">NHÂN VẬT LIÊN QUAN:</span>
+        ${relatedChars.map(c => `
+          <a class="reader-char-btn" href="../nhan-vat/${escapeHTML(toSafeSlug(c.id))}.html">
+            ${escapeHTML(c.name)} →
+          </a>
+        `).join('')}
+      </div>` : ''}
+
+      ${refs.length ? `
+      <div class="reader-refs">
+        <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
+        <ul class="ref-list">
+          ${refs.map(r => `<li>${escapeHTML(r)}</li>`).join('')}
+        </ul>
+      </div>` : ''}
+    </article>
+  `;
+
+  return renderLayout({
+    title: `${post.title} — PsyChill`,
+    description: post.excerpt || `${post.title} — Bài viết từ blog PsyChill (Chill cùng tâm lý học).`,
+    url,
+    ogType: 'article',
+    ogImage: resolveAbsoluteAsset(post.coverImage),
+    metaIssue: issueLabel,
+    showProgress: true,
+    bodyHTML
+  });
+}
+
+function renderCharacterPage(char, posts) {
+  const slug = toSafeSlug(char.id);
+  const url = `${SITE_DOMAIN}/nhan-vat/${slug}.html`;
+
+  const relatedPosts = posts.filter(p =>
+    (char.relatedPosts || []).includes(p.id) || (p.relatedCharacters || []).includes(char.id)
+  );
+
+  const refs = (char.references || []).filter(Boolean);
+  const skills = char.skills || [];
+
+  const bodyHTML = `
+    <article class="standalone-dossier">
+      <div class="dossier-stamp-row">
+        <span class="classified-stamp">HỒ SƠ MẬT • CLASSIFIED</span>
+        <span class="patch-badge ${patchClass(char.patch)}" style="position:static;">${escapeHTML(char.patch || 'STARTER')}</span>
+        <span class="pixel-meta" style="color:var(--ink-muted);">MÃ: ${escapeHTML(char.code || char.id.toUpperCase())}</span>
+      </div>
+
+      <div class="dossier-head standalone-dossier-head">
+        <div class="dossier-avatar">${createAvatarSVG(char)}</div>
+        <div>
+          <span class="char-school-badge">${escapeHTML(char.school || 'Tâm lý học')}</span>
+          <h1>${escapeHTML(char.name)}</h1>
+          ${char.era ? `<span class="char-era">${escapeHTML(char.era)}</span>` : ''}
+          ${char.quote ? `<blockquote class="dossier-quote">“${escapeHTML(char.quote)}”</blockquote>` : ''}
+        </div>
+      </div>
+
+      ${char.bio ? `
+      <div class="dossier-block">
+        <h3>Tiểu sử ngắn</h3>
+        <p style="margin:0;">${escapeHTML(char.bio)}</p>
+      </div>` : ''}
+
+      ${skills.length ? `
+      <div class="dossier-block">
+        <h3>Bộ kỹ năng / Lý thuyết cốt lõi</h3>
+        <div class="skills-grid">
+          ${skills.map(sk => `
+            <div class="skill-slot">
+              <span class="skill-key">${escapeHTML(sk.key)}</span>
+              <strong>${escapeHTML(sk.name)}</strong>
+              <p>${escapeHTML(sk.desc)}</p>
+            </div>
+          `).join('')}
+        </div>
+      </div>` : ''}
+
+      ${char.funFact ? `
+      <div class="dossier-block">
+        <h3>Fun fact ngoài lề</h3>
+        <div class="funfact-box">${escapeHTML(char.funFact)}</div>
+      </div>` : ''}
+
+      ${refs.length ? `
+      <div class="dossier-block">
+        <h3>Nguồn tham khảo</h3>
+        <ul class="ref-list">
+          ${refs.map(ref => `<li>${escapeHTML(ref)}</li>`).join('')}
+        </ul>
+      </div>` : ''}
+
+      <div class="dossier-block">
+        <h3>Bài viết liên quan</h3>
+        ${relatedPosts.length
+          ? `<div class="related-list">
+              ${relatedPosts.map(p => `
+                <a class="related-link" href="../bai-viet/${escapeHTML(toSafeSlug(p.id))}.html">
+                  <span><strong>${escapeHTML(p.title)}</strong><br><small style="color:var(--ink-muted);">${escapeHTML(p.category || 'Tản mạn')} • ${escapeHTML(formatDate(p.date))}</small></span>
+                  <span class="post-read-cta">→</span>
+                </a>
+              `).join('')}
+            </div>`
+          : `<p style="margin:0;color:var(--ink-muted);font-size:0.9rem;">Chưa có bài viết gắn với ${escapeHTML(char.name)}.</p>`}
+      </div>
+    </article>
+  `;
+
+  return renderLayout({
+    title: `${char.name} (${char.school}) — Hồ sơ nhân vật PsyChill`,
+    description: char.quote
+      ? `${char.name} — ${char.school}: “${char.quote}”`
+      : char.bio || `Hồ sơ mật nhà tâm lý ${char.name} trên PsyChill.`,
+    url,
+    ogType: 'profile',
+    ogImage: resolveAbsoluteAsset(char.avatar),
+    metaIssue: `HỒ SƠ MẬT • ${char.code || char.id.toUpperCase()}`,
+    showProgress: false,
+    bodyHTML
+  });
+}
+
+function cleanHtmlDir(dirPath) {
+  fs.mkdirSync(dirPath, { recursive: true });
+  for (const entry of fs.readdirSync(dirPath)) {
+    if (entry.endsWith('.html')) {
+      fs.unlinkSync(path.join(dirPath, entry));
+    }
+  }
+}
+
+function buildSitemapXML(posts, characters) {
+  const today = new Date().toISOString().slice(0, 10);
+  const urls = [
+    { loc: `${SITE_DOMAIN}/`, lastmod: today, changefreq: 'weekly', priority: '1.0' },
+    ...posts.map(p => ({
+      loc: `${SITE_DOMAIN}/bai-viet/${toSafeSlug(p.id)}.html`,
+      lastmod: /^\d{4}-\d{2}-\d{2}$/.test(p.date || '') ? p.date : today,
+      changefreq: 'monthly',
+      priority: '0.8'
+    })),
+    ...characters.map(c => ({
+      loc: `${SITE_DOMAIN}/nhan-vat/${toSafeSlug(c.id)}.html`,
+      lastmod: today,
+      changefreq: 'monthly',
+      priority: '0.7'
+    }))
+  ];
+
+  const items = urls.map(u => `  <url>
+    <loc>${escapeXML(u.loc)}</loc>
+    <lastmod>${escapeXML(u.lastmod)}</lastmod>
+    <changefreq>${escapeXML(u.changefreq)}</changefreq>
+    <priority>${escapeXML(u.priority)}</priority>
+  </url>`).join('\n');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${items}
+</urlset>
+`;
+}
+
+function buildRobotsTxt() {
+  return `User-agent: *
+Allow: /
+
+Sitemap: ${SITE_DOMAIN}/sitemap.xml
+`;
+}
+
+function readJsonList(filePath, key) {
+  const raw = fs.readFileSync(filePath, 'utf8');
+  const data = JSON.parse(raw);
+  if (Array.isArray(data)) return data;
+  if (data && Array.isArray(data[key])) return data[key];
+  throw new Error(`Không tìm thấy mảng dữ liệu "${key}" trong ${filePath}`);
+}
+
+function main() {
+  const postsPath = path.join(DATA_DIR, 'posts.json');
+  const charsPath = path.join(DATA_DIR, 'characters.json');
+
+  const posts = readJsonList(postsPath, 'posts');
+  const characters = readJsonList(charsPath, 'characters');
+  const charactersById = new Map(characters.map(c => [c.id, c]));
+
+  cleanHtmlDir(POSTS_OUT_DIR);
+  cleanHtmlDir(CHARS_OUT_DIR);
+
+  let postCount = 0;
+  for (const post of posts) {
+    const slug = toSafeSlug(post.id);
+    if (!slug) {
+      console.warn(`Bỏ qua bài viết thiếu id hợp lệ: ${post.title}`);
+      continue;
+    }
+    const html = renderPostPage(post, charactersById);
+    fs.writeFileSync(path.join(POSTS_OUT_DIR, `${slug}.html`), html, 'utf8');
+    postCount++;
+  }
+
+  let charCount = 0;
+  for (const char of characters) {
+    const slug = toSafeSlug(char.id);
+    if (!slug) {
+      console.warn(`Bỏ qua nhân vật thiếu id hợp lệ: ${char.name}`);
+      continue;
+    }
+    const html = renderCharacterPage(char, posts);
+    fs.writeFileSync(path.join(CHARS_OUT_DIR, `${slug}.html`), html, 'utf8');
+    charCount++;
+  }
+
+  fs.writeFileSync(path.join(SITE_DIR, 'sitemap.xml'), buildSitemapXML(posts, characters), 'utf8');
+  fs.writeFileSync(path.join(SITE_DIR, 'robots.txt'), buildRobotsTxt(), 'utf8');
+
+  console.log(`Đã sinh thành công:`);
+  console.log(`- ${postCount} trang bài viết tại psychill-blog/bai-viet/`);
+  console.log(`- ${charCount} trang nhân vật tại psychill-blog/nhan-vat/`);
+  console.log(`- psychill-blog/sitemap.xml (${1 + postCount + charCount} URL)`);
+  console.log(`- psychill-blog/robots.txt`);
+}
+
+main();

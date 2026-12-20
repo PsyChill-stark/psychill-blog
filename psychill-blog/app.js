@@ -326,7 +326,7 @@
     el.rosterSummary.textContent = `HIỂN THỊ ${list.length} / ${state.characters.length} HỒ SƠ`;
 
     el.rosterGrid.innerHTML = list.map(c => `
-      <button type="button" class="char-card" data-char-id="${escapeHTML(c.id)}" aria-label="Mở hồ sơ mật của ${escapeHTML(c.name)}">
+      <a class="char-card" href="nhan-vat/${escapeHTML(c.id)}.html" data-char-id="${escapeHTML(c.id)}" aria-label="Mở hồ sơ mật của ${escapeHTML(c.name)}">
         <span class="patch-badge ${patchClass(c.patch)}">${escapeHTML(c.patch)}</span>
         <div class="char-head">
           <div class="char-avatar-frame">${createAvatarSVG(c)}</div>
@@ -341,12 +341,8 @@
           <span>[MỞ HỒ SƠ MẬT]</span>
           <span>→</span>
         </div>
-      </button>
+      </a>
     `).join('');
-
-    el.rosterGrid.querySelectorAll('.char-card').forEach(card => {
-      card.addEventListener('click', () => openDossier(card.dataset.charId));
-    });
   }
 
   /* -------------------------------------------------------------------
@@ -411,7 +407,7 @@
     el.postsGrid.innerHTML = filtered.map(post => {
       const isExp = post.category === 'Hoạt động trải nghiệm';
       return `
-        <button type="button" class="post-card" data-post-id="${escapeHTML(post.id)}" aria-label="Đọc bài viết: ${escapeHTML(post.title)}">
+        <a class="post-card" href="bai-viet/${escapeHTML(post.id)}.html" data-post-id="${escapeHTML(post.id)}" aria-label="Đọc bài viết: ${escapeHTML(post.title)}">
           <div class="post-card-meta">
             <span class="category-stamp ${isExp ? 'is-exp' : ''}">${escapeHTML(post.category)}</span>
             <span class="post-issue">${escapeHTML(post.issue || formatDate(post.date))}</span>
@@ -425,13 +421,9 @@
             <span>${formatDate(post.date)} • ${post.readTime} phút đọc</span>
             <span class="post-read-cta">ĐỌC BÀI →</span>
           </div>
-        </button>
+        </a>
       `;
     }).join('');
-
-    el.postsGrid.querySelectorAll('.post-card').forEach(card => {
-      card.addEventListener('click', () => openReader(card.dataset.postId));
-    });
   }
 
   /* -------------------------------------------------------------------

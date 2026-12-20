@@ -1,0 +1,48 @@
+name: Build SEO Static Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'psychill-blog/data/**'
+      - 'scripts/build-seo.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-seo-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-seo:
+    if: github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[skip ci]')
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate static SEO HTML pages, sitemap.xml and robots.txt
+        run: node scripts/build-seo.mjs
+
+      - name: Commit and push generated SEO files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add psychill-blog/bai-viet psychill-blog/nhan-vat psychill-blog/sitemap.xml psychill-blog/robots.txt
+          if git diff --cached --quiet; then
+            echo "No SEO changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(seo): rebuild static HTML pages and sitemap [skip ci]"
+          git push origin main

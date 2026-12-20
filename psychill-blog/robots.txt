@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psychill-blog.chillcungtamlyhoc.workers.dev/sitemap.xml
