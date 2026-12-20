@@ -17,7 +17,7 @@ backend:
 # local_backend: true
 
 # Thư mục lưu ảnh tải lên trực tiếp từ trang /admin
-media_folder: "assets/uploads"
+media_folder: "psychill-blog/assets/uploads"
 public_folder: "/assets/uploads"
 
 site_url: "https://psychill-blog.chillcungtamlyhoc.workers.dev"
@@ -37,7 +37,7 @@ collections:
     files:
       - name: "posts_data"
         label: "Danh sách toàn bộ bài viết (data/posts.json)"
-        file: "data/posts.json"
+        file: "psychill-blog/data/posts.json"
         fields:
           - name: "posts"
             label: "Bài viết"
@@ -206,7 +206,7 @@ collections:
     files:
       - name: "characters_data"
         label: "Danh sách toàn bộ thẻ nhân vật (data/characters.json)"
-        file: "data/characters.json"
+        file: "psychill-blog/data/characters.json"
         fields:
           - name: "characters"
             label: "Nhân vật"
