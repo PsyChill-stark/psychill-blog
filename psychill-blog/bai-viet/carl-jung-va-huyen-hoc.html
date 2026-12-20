@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -305,9 +323,17 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1.Eternalised. (2022, July 30). Inner Gold – Alchemy and Psychology. Eternalised. https://eternalisedofficial.com/.../alchemy-and.../...</li><li>2.Astrodienst. (n.d.). Jung on Astrology. Astro.com.</li><li>https://www.astro.com/astrologia/in_jungonastrology_e.htm...</li><li>3.Educated Times. (n.d.). Astrology and Psychology: Exploring Carl Jung’s Perspective. Educated Times.</li><li>https://educatedtimes.com/astrology-and-psychology.../...</li><li>4.Mythic Zodiac. (2020, July 10). Transcript of Lecture: July 10 2020. Mythic Zodiac. https://www.mythiczodiac.com/transcript-of-lecture-july...</li><li>5.Bodo, V. (2024, June 24). Jung and astrology. Abyssal Consciousness. https://drvictorbodo.com/2024/06/24/jung-and-astrology/...</li><li>6.Carl Jung Depth Psychology Site (tác giả ẩn). (2020, April 21). Alchemical Studies CW 13; Quotations. Carl Jung Depth Psychology Site.</li><li>https://carljungdepthpsychologysite.blog/.../alchemical/...</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Eternalised. (2022, July 30). Inner Gold – Alchemy and Psychology. Eternalised. https://eternalisedofficial.com/.../alchemy-and.../...</li>
+          <li>Astrodienst. (n.d.). Jung on Astrology. Astro.com.</li>
+          <li>https://www.astro.com/astrologia/in_jungonastrology_e.htm...</li>
+          <li>Educated Times. (n.d.). Astrology and Psychology: Exploring Carl Jung’s Perspective. Educated Times.</li>
+          <li>https://educatedtimes.com/astrology-and-psychology.../...</li>
+          <li>Mythic Zodiac. (2020, July 10). Transcript of Lecture: July 10 2020. Mythic Zodiac. https://www.mythiczodiac.com/transcript-of-lecture-july...</li>
+          <li>Bodo, V. (2024, June 24). Jung and astrology. Abyssal Consciousness. https://drvictorbodo.com/2024/06/24/jung-and-astrology/...</li>
+          <li>Carl Jung Depth Psychology Site (tác giả ẩn). (2020, April 21). Alchemical Studies CW 13; Quotations. Carl Jung Depth Psychology Site.</li>
+          <li>https://carljungdepthpsychologysite.blog/.../alchemical/...</li>
+        </ol>
       </div>
     </article>
   

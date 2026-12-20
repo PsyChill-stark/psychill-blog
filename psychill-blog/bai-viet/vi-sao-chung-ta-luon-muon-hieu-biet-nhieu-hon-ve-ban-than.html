@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -267,9 +285,10 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>McLeod, S. (2023). Humanistic Approach In Psychology (Humanism): Definition &amp; Examples. SimplyPschology. (https://www.simplypsychology.org/humanistic.html).</li><li>Hoffman, R. (2024). Alfred Adler’s Theory of Individual Psychology and Personality. SimplyPschology. (https://www.simplypsychology.org/alfred-adler.html).</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>McLeod, S. (2023). Humanistic Approach In Psychology (Humanism): Definition &amp; Examples. SimplyPschology. (https://www.simplypsychology.org/humanistic.html).</li>
+          <li>Hoffman, R. (2024). Alfred Adler’s Theory of Individual Psychology and Personality. SimplyPschology. (https://www.simplypsychology.org/alfred-adler.html).</li>
+        </ol>
       </div>
     </article>
   

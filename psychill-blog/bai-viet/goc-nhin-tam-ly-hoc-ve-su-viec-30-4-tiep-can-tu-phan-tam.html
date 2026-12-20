@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -266,9 +284,14 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>Frankl, V. E. (2006). Man’s Search for Meaning (I. Lasch, Trans.). Beacon Press. (Original work published 1946)</li><li>Freud, S. (1923). The Ego and the Id. The Standard Edition of the Complete Psychological Works of Sigmund Freud.</li><li>May, R. (1953). Man&#39;s Search for Himself. W.W. Norton &amp; Company.</li><li>Bộ Giáo dục và Đào tạo. (2016). Thông tư 10/2016/TT-BGDĐT về Quy chế công tác sinh viên.</li><li>Báo Dân Trí. (2025, 2 tháng 5). Vụ sinh viên vô lễ với cựu chiến binh: Trường Văn Lang họp khẩn. https://dantri.com.vn</li><li>Báo Pháp Luật. (2025, 1 tháng 5). Nam sinh viên xin lỗi sau khi bị chỉ trích vì hành vi vô lễ. https://baophapluat.vn</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Frankl, V. E. (2006). Man’s Search for Meaning (I. Lasch, Trans.). Beacon Press. (Original work published 1946)</li>
+          <li>Freud, S. (1923). The Ego and the Id. The Standard Edition of the Complete Psychological Works of Sigmund Freud.</li>
+          <li>May, R. (1953). Man&#39;s Search for Himself. W.W. Norton &amp; Company.</li>
+          <li>Bộ Giáo dục và Đào tạo. (2016). Thông tư 10/2016/TT-BGDĐT về Quy chế công tác sinh viên.</li>
+          <li>Báo Dân Trí. (2025, 2 tháng 5). Vụ sinh viên vô lễ với cựu chiến binh: Trường Văn Lang họp khẩn. https://dantri.com.vn</li>
+          <li>Báo Pháp Luật. (2025, 1 tháng 5). Nam sinh viên xin lỗi sau khi bị chỉ trích vì hành vi vô lễ. https://baophapluat.vn</li>
+        </ol>
       </div>
     </article>
   

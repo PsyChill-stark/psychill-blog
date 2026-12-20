@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -273,9 +291,11 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1. Thủ tướng Chính phủ (2020), Nội dung danh mục nghề nghiệp Việt Nam. (https://moj.gov.vn/.../Giai%20thich%20DMNN%2007092020.pdf).</li><li>2. Ameriacan Psychological Association (2017), What is the difference between psychologists, psychiatrists and social workers?. (https://www.apa.org/.../patie.../psychotherapy-professionals).</li><li>3. Ameriacan Psychological Association (2018), APA Dictionary of Psychology: Psychiatrists. (https://dictionary.apa.org/psychiatrist).</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Thủ tướng Chính phủ (2020), Nội dung danh mục nghề nghiệp Việt Nam. (https://moj.gov.vn/.../Giai%20thich%20DMNN%2007092020.pdf).</li>
+          <li>Ameriacan Psychological Association (2017), What is the difference between psychologists, psychiatrists and social workers?. (https://www.apa.org/.../patie.../psychotherapy-professionals).</li>
+          <li>Ameriacan Psychological Association (2018), APA Dictionary of Psychology: Psychiatrists. (https://dictionary.apa.org/psychiatrist).</li>
+        </ol>
       </div>
     </article>
   

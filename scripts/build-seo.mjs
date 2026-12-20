@@ -350,6 +350,24 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -477,6 +495,27 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
 `;
 }
 
+function normalizeReferenceText(ref = '') {
+  return String(ref).trim().replace(/^\d+\.\s*/, '');
+}
+
+function renderReferencesBlock(refs, heading) {
+  const cleanRefs = (Array.isArray(refs) ? refs : [])
+    .map(normalizeReferenceText)
+    .filter(Boolean);
+  if (!cleanRefs.length) return '';
+  const itemsHTML = cleanRefs
+    .map(r => `          <li>${escapeHTML(r)}</li>`)
+    .join('\n');
+  return `
+      <div class="reader-refs">
+        <h4>${escapeHTML(heading)}</h4>
+        <ol class="ref-list ref-list-apa">
+${itemsHTML}
+        </ol>
+      </div>`;
+}
+
 function renderPostPage(post, charactersById) {
   const slug = toSafeSlug(post.id);
   const url = `${SITE_DOMAIN}/bai-viet/${slug}.html`;
@@ -544,13 +583,7 @@ function renderPostPage(post, charactersById) {
         `).join('')}
       </div>` : ''}
 
-      ${refs.length ? `
-      <div class="reader-refs">
-        <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          ${refs.map(r => `<li>${escapeHTML(r)}</li>`).join('')}
-        </ul>
-      </div>` : ''}
+      ${renderReferencesBlock(post.references, 'NGUỒN & TÀI LIỆU THAM KHẢO')}
     </article>
   `;
 

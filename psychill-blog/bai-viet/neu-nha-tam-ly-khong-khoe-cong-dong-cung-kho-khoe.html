@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -243,9 +261,12 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1. O’Connor, K., Muller Neff, D., &amp; Pitman, S. (2018). Burnout in mental health professionals: A systematic review and meta-analysis of prevalence and determinants. European Psychiatry, 53, 74–99. https://doi.org/10.1016/j.eurpsy.2018.06.003</li><li>2. American Psychological Association. (2023). Practitioners are overworked and burned out, and they are struggling to meet demand. American Psychological Association.</li><li>3. Kim, J., Chesworth, B., Franchino-Olsen, H., &amp; Macy, R. J. (2021). A scoping review of vicarious trauma interventions for service providers working with people who have experienced traumatic events. Trauma, Violence, &amp; Abuse, 23(5), 1437–1460.</li><li>4. World Health Organization. (2024). World Mental Health Day — Mental health at work. World Health Organization. https://www.who.int/campaigns/world-mental-health-day</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>O’Connor, K., Muller Neff, D., &amp; Pitman, S. (2018). Burnout in mental health professionals: A systematic review and meta-analysis of prevalence and determinants. European Psychiatry, 53, 74–99. https://doi.org/10.1016/j.eurpsy.2018.06.003</li>
+          <li>American Psychological Association. (2023). Practitioners are overworked and burned out, and they are struggling to meet demand. American Psychological Association.</li>
+          <li>Kim, J., Chesworth, B., Franchino-Olsen, H., &amp; Macy, R. J. (2021). A scoping review of vicarious trauma interventions for service providers working with people who have experienced traumatic events. Trauma, Violence, &amp; Abuse, 23(5), 1437–1460.</li>
+          <li>World Health Organization. (2024). World Mental Health Day — Mental health at work. World Health Organization. https://www.who.int/campaigns/world-mental-health-day</li>
+        </ol>
       </div>
     </article>
   

@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -245,9 +263,13 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>Fonagy, P., Gergely, G., Jurist, E. L., &amp; Target, M. (2002). Affect regulation, mentalization, and the development of the self. Other Press.</li><li>Gelles, R. J. (1995). The book of abandonment: Stories and psychological analyses of child neglect, abuse, and abandonment. University of California Press.</li><li>McEwen, B. S. (2017). Neurobiological and systemic effects of chronic stress. Dialogues in Clinical Neuroscience, 19(2), 173–180.</li><li>Sit, D., Rothschild, A. J., &amp; Wisner, K. L. (2016). A review of postpartum psychosis. Journal of Psychiatric Practice, 22(3), 221–234.</li><li>Weissman, M. M., &amp; Olfson, M. (2011). Depression in women: Implications for health policy. The Journal of Clinical Psychiatry, 72(2), 175–181.</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Fonagy, P., Gergely, G., Jurist, E. L., &amp; Target, M. (2002). Affect regulation, mentalization, and the development of the self. Other Press.</li>
+          <li>Gelles, R. J. (1995). The book of abandonment: Stories and psychological analyses of child neglect, abuse, and abandonment. University of California Press.</li>
+          <li>McEwen, B. S. (2017). Neurobiological and systemic effects of chronic stress. Dialogues in Clinical Neuroscience, 19(2), 173–180.</li>
+          <li>Sit, D., Rothschild, A. J., &amp; Wisner, K. L. (2016). A review of postpartum psychosis. Journal of Psychiatric Practice, 22(3), 221–234.</li>
+          <li>Weissman, M. M., &amp; Olfson, M. (2011). Depression in women: Implications for health policy. The Journal of Clinical Psychiatry, 72(2), 175–181.</li>
+        </ol>
       </div>
     </article>
   

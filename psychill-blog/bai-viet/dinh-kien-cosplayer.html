@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -247,9 +265,16 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1. Hamilton, D. L., &amp; Gifford, R. K. (1976). Illusory correlation in interpersonal perception: A cognitive basis of stereotypic judgments. Journal of Experimental Social Psychology, 12(4), 392–407.</li><li>https://www.sciencedirect.com/.../pii/S0022103176800066...</li><li>2. Kawamura, Y. (2012). Fashioning Japanese subcultures. Bloomsbury Publishing.</li><li>3. Lamerichs, N. (2011). Stranger than fiction: Fan identity in cosplay. Transformative Works and Cultures, 7. https://journal.transformativeworks.org/.../article/view/246</li><li>4. Rahman, O., Wing-sun, L., &amp; Cheung, B. H. M. (2012). “Cosplay”: Imaginative self and performing identity. Fashion Theory, 16(3), 317–342. https://www.tandfonline.com/.../175174112X13340749707204</li><li>5. Hutagalung, S., Maryani, E., &amp; Setiaman, A. (2024). Sexual Objectification of Girls in Anime Series: Sara Mills’ Critical Discourse Analysis. Jurnal Ilmiah LISKI (Lingkar Studi Komunikasi), 10(1), 36.</li><li>https://journals.telkomuniversity.ac.id/.../art.../view/7284</li><li>---------------------------------------------</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Hamilton, D. L., &amp; Gifford, R. K. (1976). Illusory correlation in interpersonal perception: A cognitive basis of stereotypic judgments. Journal of Experimental Social Psychology, 12(4), 392–407.</li>
+          <li>https://www.sciencedirect.com/.../pii/S0022103176800066...</li>
+          <li>Kawamura, Y. (2012). Fashioning Japanese subcultures. Bloomsbury Publishing.</li>
+          <li>Lamerichs, N. (2011). Stranger than fiction: Fan identity in cosplay. Transformative Works and Cultures, 7. https://journal.transformativeworks.org/.../article/view/246</li>
+          <li>Rahman, O., Wing-sun, L., &amp; Cheung, B. H. M. (2012). “Cosplay”: Imaginative self and performing identity. Fashion Theory, 16(3), 317–342. https://www.tandfonline.com/.../175174112X13340749707204</li>
+          <li>Hutagalung, S., Maryani, E., &amp; Setiaman, A. (2024). Sexual Objectification of Girls in Anime Series: Sara Mills’ Critical Discourse Analysis. Jurnal Ilmiah LISKI (Lingkar Studi Komunikasi), 10(1), 36.</li>
+          <li>https://journals.telkomuniversity.ac.id/.../art.../view/7284</li>
+          <li>---------------------------------------------</li>
+        </ol>
       </div>
     </article>
   

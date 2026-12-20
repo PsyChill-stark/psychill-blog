@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -267,9 +285,17 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1. Adler, A. (1927). Understanding human nature. New York, NY: Garden City Publishing.</li><li>2. Adler, A. (1931). What life should mean to you. New York, NY: Putnam.</li><li>3. Adler, A. (1956). The practice and theory of individual psychology. Harper &amp; Row.</li><li>4. Adler, A. (1956). The Individual Psychology of Alfred Adler: A Systematic Presentation in Selections from His Writings (H. L. Ansbacher &amp; R. R. Ansbacher, Eds.). New York: Basic Books.</li><li>5. Eysenck, H. J. &amp; Eysenck, M. W. (1985). Personality and individual differences: A natural science approach. New York: Plenum Press.</li><li>6. Karp, M. M. (1996). Alfred Adler: The founder of individual psychology. In J. C. Norcross (Ed.), Psychotherapy: Theories and approaches (pp. 41-54). New York: Wiley.</li><li>7. Mosak, H. H., &amp; Maniacci, M. A. (1999). An introduction to Adlerian psychology. New York, NY: Brunner-Routledge.</li><li>8. Nguyễn Thị Minh Hằng. (2016). Giáo trình tâm lý học lâm sàng. Nxb Đại học Quốc gia Hà Nội.</li><li>9. Practical Psychology (2020). Child Birth Order (in Psychology). https://practicalpie.com/child-birth-order/.</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Adler, A. (1927). Understanding human nature. New York, NY: Garden City Publishing.</li>
+          <li>Adler, A. (1931). What life should mean to you. New York, NY: Putnam.</li>
+          <li>Adler, A. (1956). The practice and theory of individual psychology. Harper &amp; Row.</li>
+          <li>Adler, A. (1956). The Individual Psychology of Alfred Adler: A Systematic Presentation in Selections from His Writings (H. L. Ansbacher &amp; R. R. Ansbacher, Eds.). New York: Basic Books.</li>
+          <li>Eysenck, H. J. &amp; Eysenck, M. W. (1985). Personality and individual differences: A natural science approach. New York: Plenum Press.</li>
+          <li>Karp, M. M. (1996). Alfred Adler: The founder of individual psychology. In J. C. Norcross (Ed.), Psychotherapy: Theories and approaches (pp. 41-54). New York: Wiley.</li>
+          <li>Mosak, H. H., &amp; Maniacci, M. A. (1999). An introduction to Adlerian psychology. New York, NY: Brunner-Routledge.</li>
+          <li>Nguyễn Thị Minh Hằng. (2016). Giáo trình tâm lý học lâm sàng. Nxb Đại học Quốc gia Hà Nội.</li>
+          <li>Practical Psychology (2020). Child Birth Order (in Psychology). https://practicalpie.com/child-birth-order/.</li>
+        </ol>
       </div>
     </article>
   

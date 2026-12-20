@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -246,9 +264,17 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>Tâm. (2024). TÁC ĐỘNG CỦA VIỆC THỨC KHUYA ĐẾN ĐỜI SỐNG VÀ SỨC KHỎE CỦA SINH VIÊN TẠI THÀNH PHỐ HỒ CHÍ MINH.</li><li>(https://www.studocu.vn/.../dhktxd18b-tac-dong.../133310897)</li><li>Steel P. The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure. Psychol Bull. 2007 Jan;133(1):65-94.</li><li>doi: 10.1037/0033-2909.133.1.65. PMID: 17201571.</li><li>Cirillo. (2006). The Promodoro technique.</li><li>(https://www.northbaycounselling.com/.../Cirillo-Pomodoro...)</li><li>Ma trận quản lý thời gian Eisenhower là gì? 4 Cấp độ ứng dụng. (n.d.). Retrieved July 17, 2025.</li><li>(https://www.pace.edu.vn/tin-kho.../ma-tran-quan-ly-thoi-gian)</li><li>Shapiro SL, Oman D, Thoresen CE, Plante TG, Flinders T. Cultivating mindfulness: effects on well-being. J Clin Psychol. 2008 Jul;64(7):840-62. doi: 10.1002/jclp.20491. PMID: 18484600.</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Tâm. (2024). TÁC ĐỘNG CỦA VIỆC THỨC KHUYA ĐẾN ĐỜI SỐNG VÀ SỨC KHỎE CỦA SINH VIÊN TẠI THÀNH PHỐ HỒ CHÍ MINH.</li>
+          <li>(https://www.studocu.vn/.../dhktxd18b-tac-dong.../133310897)</li>
+          <li>Steel P. The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure. Psychol Bull. 2007 Jan;133(1):65-94.</li>
+          <li>doi: 10.1037/0033-2909.133.1.65. PMID: 17201571.</li>
+          <li>Cirillo. (2006). The Promodoro technique.</li>
+          <li>(https://www.northbaycounselling.com/.../Cirillo-Pomodoro...)</li>
+          <li>Ma trận quản lý thời gian Eisenhower là gì? 4 Cấp độ ứng dụng. (n.d.). Retrieved July 17, 2025.</li>
+          <li>(https://www.pace.edu.vn/tin-kho.../ma-tran-quan-ly-thoi-gian)</li>
+          <li>Shapiro SL, Oman D, Thoresen CE, Plante TG, Flinders T. Cultivating mindfulness: effects on well-being. J Clin Psychol. 2008 Jul;64(7):840-62. doi: 10.1002/jclp.20491. PMID: 18484600.</li>
+        </ol>
       </div>
     </article>
   

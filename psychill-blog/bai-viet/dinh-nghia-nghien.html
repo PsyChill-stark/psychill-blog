@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -238,9 +256,13 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1.American Psychiatric Association. (2013). Diagnostic and statistical manual of mental disorders (5th ed.). Arlington, VA: American Psychiatric Publishing.</li><li>2.Young, K. S. (1998). Internet addiction: The emergence of a new clinical disorder. CyberPsychology &amp; Behavior, 1(3), 237-244. https://doi.org/10.1089/cpb.1998.1.237</li><li>3.Kuss, D. J., &amp; Griffiths, M. D. (2012). Internet gaming addiction: A systematic review of empirical research. International Journal of Mental Health and Addiction, 10(1), 278-296. https://doi.org/10.1007/s11469-011-9318-5</li><li>4.Davis, C., &amp; Carter, J. C. (2009). Compulsive overeating as an addiction disorder. A review of theory and evidence. Appetite, 53(1), 1–8. https://doi.org/10.1016/j.appet.2009.05.018</li><li>5.Coleman E. (1992). Is your patient suffering from compulsive sexual behavior? Psychiatric Annals, 22(6), 320–325. https://doi.org/10.3928/0048-5713-19920601-09</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>American Psychiatric Association. (2013). Diagnostic and statistical manual of mental disorders (5th ed.). Arlington, VA: American Psychiatric Publishing.</li>
+          <li>Young, K. S. (1998). Internet addiction: The emergence of a new clinical disorder. CyberPsychology &amp; Behavior, 1(3), 237-244. https://doi.org/10.1089/cpb.1998.1.237</li>
+          <li>Kuss, D. J., &amp; Griffiths, M. D. (2012). Internet gaming addiction: A systematic review of empirical research. International Journal of Mental Health and Addiction, 10(1), 278-296. https://doi.org/10.1007/s11469-011-9318-5</li>
+          <li>Davis, C., &amp; Carter, J. C. (2009). Compulsive overeating as an addiction disorder. A review of theory and evidence. Appetite, 53(1), 1–8. https://doi.org/10.1016/j.appet.2009.05.018</li>
+          <li>Coleman E. (1992). Is your patient suffering from compulsive sexual behavior? Psychiatric Annals, 22(6), 320–325. https://doi.org/10.3928/0048-5713-19920601-09</li>
+        </ol>
       </div>
     </article>
   

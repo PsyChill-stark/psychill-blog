@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -406,9 +424,15 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1.Trần Tình; ( 17/04/2021 ); Vài nét về các nhân vật lịch sử trong Phân tâm học; https://www.phantamhoc.com/.../vai-net-ve-cac-nhan-vat...; Phân tâm học Kiến thức phân tâm học; ( 2/12/2024 )</li><li>2.Như Trang; ( 11/04/2019 ); Phân tâm học là gì?; Khám phá tâm lý học ; https://trangtamly.blog/.../phan-tam-hoc-psychoanalysis.../ ( 7/12/2024 )</li><li>3.Trần Tình; ( 19/07/2021 ). Vô thức và phân tâm học (Unconscious and psychoanalysis). https://www.phantamhoc.com/.../vo-thuc-va-phan-tam-hoc.... Phân tâm học Kiến thức phân tâm học. ( 12/12/2024 )</li><li>4.PSYEZ; ( 19/09/2024 ). 10 cơ chế phòng vệ trong phân tâm học; PSYEZ MEDIA TÂM LÝ TRONG TẦM TAY ; https://psyezmedia.vn/10-co-che-phong-ve-trong-phan-tam-hoc/ ( 03/06/2025 )</li><li>5. Freud, S. (1905). Three essays on the theory of sexuality. Imago Publishing Co.</li><li>6.Như Trang; ( 8/11/2018 ); Phức cảm Oedipus (Oedipus Complex); Khám phá tâm lý học; https://trangtamly.blog/.../phuc-cam-oedipus-oedipus.../ ( 11/7/2025 )</li><li>7.PSYEZ; ( 30/09/2024 ). Phức cảm Electra trong tâm lý học; PSYEZ MEDIA TÂM LÝ TRONG TẦM TAY ; https://psyezmedia.vn/10-co-che-phong-ve-trong-phan-tam-hoc/ ( 11/07/2025 )</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Trần Tình; ( 17/04/2021 ); Vài nét về các nhân vật lịch sử trong Phân tâm học; https://www.phantamhoc.com/.../vai-net-ve-cac-nhan-vat...; Phân tâm học Kiến thức phân tâm học; ( 2/12/2024 )</li>
+          <li>Như Trang; ( 11/04/2019 ); Phân tâm học là gì?; Khám phá tâm lý học ; https://trangtamly.blog/.../phan-tam-hoc-psychoanalysis.../ ( 7/12/2024 )</li>
+          <li>Trần Tình; ( 19/07/2021 ). Vô thức và phân tâm học (Unconscious and psychoanalysis). https://www.phantamhoc.com/.../vo-thuc-va-phan-tam-hoc.... Phân tâm học Kiến thức phân tâm học. ( 12/12/2024 )</li>
+          <li>PSYEZ; ( 19/09/2024 ). 10 cơ chế phòng vệ trong phân tâm học; PSYEZ MEDIA TÂM LÝ TRONG TẦM TAY ; https://psyezmedia.vn/10-co-che-phong-ve-trong-phan-tam-hoc/ ( 03/06/2025 )</li>
+          <li>Freud, S. (1905). Three essays on the theory of sexuality. Imago Publishing Co.</li>
+          <li>Như Trang; ( 8/11/2018 ); Phức cảm Oedipus (Oedipus Complex); Khám phá tâm lý học; https://trangtamly.blog/.../phuc-cam-oedipus-oedipus.../ ( 11/7/2025 )</li>
+          <li>PSYEZ; ( 30/09/2024 ). Phức cảm Electra trong tâm lý học; PSYEZ MEDIA TÂM LÝ TRONG TẦM TAY ; https://psyezmedia.vn/10-co-che-phong-ve-trong-phan-tam-hoc/ ( 11/07/2025 )</li>
+        </ol>
       </div>
     </article>
   

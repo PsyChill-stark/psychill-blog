@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -237,9 +255,14 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1. Bowlby, J. (1980). Attachment and loss: Vol. 3. Loss, sadness and depression. New York: Basic Books.</li><li>2.Ekman, P. (1992). An argument for basic emotions. Cognition &amp; Emotion, 6(3–4), 169–200. https://doi.org/10.1080/02699939208411068</li><li>3.Hunter, P. G., Schellenberg, E. G., &amp; Griffith, A. T. (2011). Misery loves company: Mood-congruent emotional responding to music. Emotion, 11(5), 1068–1072. https://doi.org/10.1037/a0023749</li><li>4.Juslin, P. N., &amp; Västfjäll, D. (2008). Emotional responses to music: The need to consider underlying mechanisms. Behavioral and Brain Sciences, 31(5), 559–575. https://doi.org/10.1017/S0140525X08005293</li><li>5.Schubert, E. (1996). Enjoyment of negative emotions in music: Paradox or parallel processes? Empirical Studies of the Arts, 14(2), 171–191. https://doi.org/10.2190/D77G-8WK8-EBPX-0TPB</li><li>Cảm ơn bạn tác giả bài viết Phuc Khang Chung đã gửi bài viết cho page!</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Bowlby, J. (1980). Attachment and loss: Vol. 3. Loss, sadness and depression. New York: Basic Books.</li>
+          <li>Ekman, P. (1992). An argument for basic emotions. Cognition &amp; Emotion, 6(3–4), 169–200. https://doi.org/10.1080/02699939208411068</li>
+          <li>Hunter, P. G., Schellenberg, E. G., &amp; Griffith, A. T. (2011). Misery loves company: Mood-congruent emotional responding to music. Emotion, 11(5), 1068–1072. https://doi.org/10.1037/a0023749</li>
+          <li>Juslin, P. N., &amp; Västfjäll, D. (2008). Emotional responses to music: The need to consider underlying mechanisms. Behavioral and Brain Sciences, 31(5), 559–575. https://doi.org/10.1017/S0140525X08005293</li>
+          <li>Schubert, E. (1996). Enjoyment of negative emotions in music: Paradox or parallel processes? Empirical Studies of the Arts, 14(2), 171–191. https://doi.org/10.2190/D77G-8WK8-EBPX-0TPB</li>
+          <li>Cảm ơn bạn tác giả bài viết Phuc Khang Chung đã gửi bài viết cho page!</li>
+        </ol>
       </div>
     </article>
   

@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -286,9 +304,14 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1.Cao Thị Hồng ( 18/06/2020 ); Triết lý YÊU trong thơ tình Xuân Diệu; Khoa Báo chí - Truyền thông &amp; Văn học - Trường ĐH Khoa học; https://fjc.tnus.edu.vn/.../triet-ly-yeu-trong-tho-tinh.... ( 11/07/2025 )</li><li>2.Nguyễn Quốc Nam ( 13/09/2021 ); Tình yêu &quot;agape&quot; là gì?, Giáo phận Nha Trang; https://giaophannhatrang.org/.../tinh-yeu-agape-la-gi... ( 11/7/2025 )</li><li>Như Trang ( 25/03/2019 ); 5 Học thuyết tâm lý về tình yêu; Khám phá tâm lý học; https://trangtamly.blog/.../5-hoc-thuyet-tam-ly-ve-tinh-yeu/ ( 11/07/2025 )</li><li>3.Whitty, M. T., &amp; Carr, A. N. (2006). Cyberspace romance: The psychology of online relationships. Palgrave Macmillan.</li><li>4.Chan, D. K. S., &amp; Lo, T. W. (2014). The role of social networking sites in romantic relationships. International Journal of Cyber Behavior, Psychology and Learning, 4(3), 15-25. https://doi.org/10.4018/ijcbpl.2014070102</li><li>5.Utz, S. (2015). The function of self-disclosure on social network sites: Not only intimate, but also positive and entertaining self-disclosures increase the feeling of connection. Computers in Human Behavior, 45, 1-10. https://doi.org/10.1016/j.chb.2014.11.076</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>Cao Thị Hồng ( 18/06/2020 ); Triết lý YÊU trong thơ tình Xuân Diệu; Khoa Báo chí - Truyền thông &amp; Văn học - Trường ĐH Khoa học; https://fjc.tnus.edu.vn/.../triet-ly-yeu-trong-tho-tinh.... ( 11/07/2025 )</li>
+          <li>Nguyễn Quốc Nam ( 13/09/2021 ); Tình yêu &quot;agape&quot; là gì?, Giáo phận Nha Trang; https://giaophannhatrang.org/.../tinh-yeu-agape-la-gi... ( 11/7/2025 )</li>
+          <li>Như Trang ( 25/03/2019 ); 5 Học thuyết tâm lý về tình yêu; Khám phá tâm lý học; https://trangtamly.blog/.../5-hoc-thuyet-tam-ly-ve-tinh-yeu/ ( 11/07/2025 )</li>
+          <li>Whitty, M. T., &amp; Carr, A. N. (2006). Cyberspace romance: The psychology of online relationships. Palgrave Macmillan.</li>
+          <li>Chan, D. K. S., &amp; Lo, T. W. (2014). The role of social networking sites in romantic relationships. International Journal of Cyber Behavior, Psychology and Learning, 4(3), 15-25. https://doi.org/10.4018/ijcbpl.2014070102</li>
+          <li>Utz, S. (2015). The function of self-disclosure on social network sites: Not only intimate, but also positive and entertaining self-disclosures increase the feeling of connection. Computers in Human Behavior, 45, 1-10. https://doi.org/10.1016/j.chb.2014.11.076</li>
+        </ol>
       </div>
     </article>
   

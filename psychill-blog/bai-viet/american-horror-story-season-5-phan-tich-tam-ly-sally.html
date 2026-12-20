@@ -134,6 +134,24 @@
       display: flex;
       justify-content: flex-start;
     }
+    ol.ref-list.ref-list-apa {
+      margin: 0;
+      padding-left: 1.8rem;
+      display: block;
+      list-style: decimal outside;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    ol.ref-list.ref-list-apa li {
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    ol.ref-list.ref-list-apa li:last-child {
+      margin-bottom: 0;
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -300,9 +318,12 @@
       
       <div class="reader-refs">
         <h4>NGUỒN &amp; TÀI LIỆU THAM KHẢO</h4>
-        <ul class="ref-list">
-          <li>1.American Horror Story Wiki, Sally McKenna, (https://americanhorrorstory.fandom.com/wiki/Sally_McKenna).</li><li>2.Freud, S. (1923). The Ego and the Id. The Standard Edition. (https://www.sas.upenn.edu/.../Freud_SE_Ego_Id_complete.pdf).</li><li>3.Jung, C. G. (2017). Psychological Types. (R. F. C. Hull, Trans.). Routledge. (Originally published in 1921). (https://perpus.univpancasila.ac.id/reposi.../EBUPT200904.pdf).</li><li>4.Bowlby, J. (1982). Attachment and loss: Vol. 1. Attachment (2nd ed.). Basic Books. (Original work published 1969). (https://mindsplain.com/.../ATTACHMENT_AND_LOSS_VOLUME_I...).</li>
-        </ul>
+        <ol class="ref-list ref-list-apa">
+          <li>American Horror Story Wiki, Sally McKenna, (https://americanhorrorstory.fandom.com/wiki/Sally_McKenna).</li>
+          <li>Freud, S. (1923). The Ego and the Id. The Standard Edition. (https://www.sas.upenn.edu/.../Freud_SE_Ego_Id_complete.pdf).</li>
+          <li>Jung, C. G. (2017). Psychological Types. (R. F. C. Hull, Trans.). Routledge. (Originally published in 1921). (https://perpus.univpancasila.ac.id/reposi.../EBUPT200904.pdf).</li>
+          <li>Bowlby, J. (1982). Attachment and loss: Vol. 1. Attachment (2nd ed.). Basic Books. (Original work published 1969). (https://mindsplain.com/.../ATTACHMENT_AND_LOSS_VOLUME_I...).</li>
+        </ol>
       </div>
     </article>
   
