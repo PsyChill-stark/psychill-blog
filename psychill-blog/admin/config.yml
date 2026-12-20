@@ -10,7 +10,7 @@ backend:
   branch: main
   # Nếu deploy trên Cloudflare Pages hoặc Vercel và dùng OAuth proxy riêng,
   # bỏ dấu # ở dòng dưới và điền URL proxy OAuth của bạn:
-  # base_url: https://psychill-oauth.chillcungtamlyhoc.workers.dev
+  base_url: https://psychill-oauth.chillcungtamlyhoc.workers.dev
 
 # Bật dòng dưới khi chạy thử chỉnh sửa trực tiếp trên máy (local)
 # bằng lệnh: npx decap-server
@@ -20,8 +20,8 @@ backend:
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
 
-site_url: "[https://psychill-blog.chillcungtamlyhoc.workers.dev](https://psychill-blog.chillcungtamlyhoc.workers.dev)"
-display_url: "[https://psychill-blog.chillcungtamlyhoc.workers.dev](https://psychill-blog.chillcungtamlyhoc.workers.dev)"
+site_url: "https://psychill-blog.chillcungtamlyhoc.workers.dev"
+display_url: "https://psychill-blog.chillcungtamlyhoc.workers.dev"
 logo_url: "/assets/logo.png"
 
 collections:
