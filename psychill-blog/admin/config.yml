@@ -1,0 +1,328 @@
+# =====================================================================
+# Cấu hình Decap CMS cho blog PsyChill
+# Sau khi đẩy project lên GitHub, hãy thay dòng `repo:` bên dưới thành
+# tên repo thật của bạn theo dạng: username/ten-repo
+# =====================================================================
+
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/YOUR_REPO_NAME
+  branch: main
+  # Nếu deploy trên Cloudflare Pages hoặc Vercel và dùng OAuth proxy riêng,
+  # bỏ dấu # ở dòng dưới và điền URL proxy OAuth của bạn:
+  # base_url: https://your-oauth-proxy.example.com
+
+# Bật dòng dưới khi chạy thử chỉnh sửa trực tiếp trên máy (local)
+# bằng lệnh: npx decap-server
+# local_backend: true
+
+# Thư mục lưu ảnh tải lên trực tiếp từ trang /admin
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+site_url: "https://YOUR_SITE_DOMAIN"
+display_url: "https://YOUR_SITE_DOMAIN"
+logo_url: "/assets/logo.png"
+
+collections:
+  # -------------------------------------------------------------------
+  # 1. QUẢN LÝ BÀI VIẾT (data/posts.json)
+  # -------------------------------------------------------------------
+  - name: "posts_collection"
+    label: "Bài viết Blog"
+    label_singular: "Bài viết"
+    description: "Thêm mới, chỉnh sửa hoặc xóa các bài viết hiển thị trên blog PsyChill."
+    editor:
+      preview: false
+    files:
+      - name: "posts_data"
+        label: "Danh sách toàn bộ bài viết (data/posts.json)"
+        file: "data/posts.json"
+        fields:
+          - name: "posts"
+            label: "Bài viết"
+            label_singular: "Bài viết"
+            widget: "list"
+            summary: "{{fields.date}} • [{{fields.category}}] {{fields.title}}"
+            collapsed: true
+            fields:
+              - label: "Tiêu đề"
+                name: "title"
+                widget: "string"
+                hint: "Tiêu đề chính hiển thị trên thẻ bài viết và trình đọc."
+
+              - label: "Đường dẫn định danh (ID / slug)"
+                name: "id"
+                widget: "string"
+                pattern: ["^[a-z0-9-]+$", "Chỉ dùng chữ thường không dấu, số và dấu gạch ngang (-)"]
+                hint: "Ví dụ: y-nghia-cuoc-song-cua-toi"
+
+              - label: "Ngày đăng"
+                name: "date"
+                widget: "datetime"
+                format: "YYYY-MM-DD"
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                picker_utc: false
+                hint: "Định dạng YYYY-MM-DD (ví dụ: 2026-12-20)."
+
+              - label: "Tác giả"
+                name: "author"
+                widget: "string"
+                default: "PsyChill"
+
+              - label: "Chuyên mục"
+                name: "category"
+                widget: "select"
+                options:
+                  - "Tản mạn"
+                  - "Lý thuyết"
+                  - "Recap NCKH"
+                  - "Phim & Game"
+                  - "Hoạt động trải nghiệm"
+                default: "Tản mạn"
+
+              - label: "Ảnh bìa"
+                name: "coverImage"
+                widget: "image"
+                required: false
+                hint: "Tải ảnh trực tiếp từ máy (lưu tại assets/uploads)."
+
+              - label: "Tóm tắt ngắn"
+                name: "excerpt"
+                widget: "text"
+                hint: "Hiển thị ở thẻ bài viết ngoài trang chủ và phần mở đầu."
+
+              - label: "Nội dung bài viết"
+                name: "content"
+                widget: "list"
+                label_singular: "Khối nội dung"
+                hint: "Thêm từng khối Đoạn văn, Tiêu đề phụ, Trích dẫn hoặc Danh sách."
+                types:
+                  - label: "Đoạn văn"
+                    name: "p"
+                    widget: "object"
+                    summary: "Đoạn văn: {{fields.text}}"
+                    fields:
+                      - label: "Nội dung đoạn văn"
+                        name: "text"
+                        widget: "text"
+
+                  - label: "Tiêu đề phụ (H3)"
+                    name: "h3"
+                    widget: "object"
+                    summary: "Tiêu đề phụ: {{fields.text}}"
+                    fields:
+                      - label: "Nội dung tiêu đề phụ"
+                        name: "text"
+                        widget: "string"
+
+                  - label: "Trích dẫn nổi bật"
+                    name: "quote"
+                    widget: "object"
+                    summary: "Trích dẫn: {{fields.text}}"
+                    fields:
+                      - label: "Câu trích dẫn"
+                        name: "text"
+                        widget: "text"
+
+                  - label: "Danh sách gạch đầu dòng"
+                    name: "list"
+                    widget: "object"
+                    summary: "Danh sách ý"
+                    fields:
+                      - label: "Các ý trong danh sách"
+                        name: "items"
+                        widget: "list"
+                        field:
+                          label: "Ý"
+                          name: "item"
+                          widget: "text"
+
+              - label: "Nguồn tham khảo"
+                name: "references"
+                widget: "list"
+                required: false
+                default: []
+                field:
+                  label: "Tài liệu / Nguồn"
+                  name: "ref"
+                  widget: "text"
+
+              - label: "Thời gian đọc (phút)"
+                name: "readTime"
+                widget: "number"
+                value_type: "int"
+                min: 1
+                default: 5
+                required: false
+
+              - label: "Nhãn số báo (Issue)"
+                name: "issue"
+                widget: "string"
+                required: false
+                hint: "Ví dụ: SỐ 26 • TẢN MẠN"
+
+              - label: "Thẻ / Từ khóa (Tags)"
+                name: "tags"
+                widget: "list"
+                required: false
+                default: ["Tâm lý học"]
+                field:
+                  label: "Tag"
+                  name: "tag"
+                  widget: "string"
+
+              - label: "Nhân vật liên quan (nhập ID nhân vật)"
+                name: "relatedCharacters"
+                widget: "list"
+                required: false
+                default: []
+                hint: "Ví dụ: freud, jung, rogers, beck, frankl..."
+                field:
+                  label: "ID nhân vật"
+                  name: "charId"
+                  widget: "string"
+
+              - label: "Thư viện ảnh phụ"
+                name: "gallery"
+                widget: "list"
+                required: false
+                default: []
+                field:
+                  label: "Ảnh"
+                  name: "image"
+                  widget: "image"
+
+  # -------------------------------------------------------------------
+  # 2. QUẢN LÝ THẺ NHÂN VẬT (data/characters.json)
+  # -------------------------------------------------------------------
+  - name: "characters_collection"
+    label: "Thẻ nhân vật"
+    label_singular: "Nhân vật"
+    description: "Thêm mới, chỉnh sửa hoặc xóa các hồ sơ nhà tâm lý trong Bộ Sưu Tập."
+    editor:
+      preview: false
+    files:
+      - name: "characters_data"
+        label: "Danh sách toàn bộ thẻ nhân vật (data/characters.json)"
+        file: "data/characters.json"
+        fields:
+          - name: "characters"
+            label: "Nhân vật"
+            label_singular: "Nhân vật"
+            widget: "list"
+            summary: "[{{fields.patch}}] {{fields.name}} — {{fields.school}}"
+            collapsed: true
+            fields:
+              - label: "Tên nhân vật"
+                name: "name"
+                widget: "string"
+                hint: "Ví dụ: Sigmund Freud"
+
+              - label: "Đường dẫn định danh (ID)"
+                name: "id"
+                widget: "string"
+                pattern: ["^[a-z0-9-]+$", "Chỉ dùng chữ thường không dấu, số và dấu gạch ngang (-)"]
+                hint: "Ví dụ: freud, jung, anna-freud"
+
+              - label: "Mã hồ sơ (Code)"
+                name: "code"
+                widget: "string"
+                hint: "Chữ in hoa ngắn gọn hiển thị trong Hồ sơ mật, ví dụ: FREUD"
+
+              - label: "Giai đoạn sống (Năm sinh – mất)"
+                name: "era"
+                widget: "string"
+                required: false
+                hint: "Ví dụ: 1856 – 1939 hoặc 1942 – nay"
+
+              - label: "Trường phái"
+                name: "school"
+                widget: "select"
+                options:
+                  - "Phân tâm học"
+                  - "Tâm lý học phân tích"
+                  - "Hành vi"
+                  - "Nhận thức"
+                  - "Nhân văn"
+                  - "Hiện sinh"
+                  - "Gestalt"
+                  - "Tâm lý học phát triển"
+                  - "Thực tại"
+                  - "Hệ thống / Gia đình"
+                  - "Tâm lý học tích cực"
+                default: "Phân tâm học"
+
+              - label: "Nhãn phiên bản / Patch"
+                name: "patch"
+                widget: "select"
+                options:
+                  - "STARTER"
+                  - "PATCH v1.1"
+                  - "PATCH v1.2"
+                  - "PATCH v1.3"
+                  - "PATCH v2.0"
+                default: "PATCH v1.2"
+
+              - label: "Ảnh avatar"
+                name: "avatar"
+                widget: "image"
+                required: false
+                hint: "Tải ảnh avatar từ máy (lưu tại assets/uploads). Nếu để trống, web sẽ dùng avatar SVG pixel mặc định."
+
+              - label: "Xuất hiện trên ảnh bìa"
+                name: "featuredOnCover"
+                widget: "boolean"
+                default: false
+                required: false
+
+              - label: "Trích dẫn ngắn"
+                name: "quote"
+                widget: "text"
+
+              - label: "Tiểu sử ngắn"
+                name: "bio"
+                widget: "text"
+
+              - label: "Bộ kỹ năng / Lý thuyết cốt lõi"
+                name: "skills"
+                widget: "list"
+                label_singular: "Kỹ năng"
+                summary: "{{fields.key}}: {{fields.name}}"
+                fields:
+                  - label: "Phím / Nhãn kỹ năng"
+                    name: "key"
+                    widget: "string"
+                    hint: "Ví dụ: Nội tại, Q, W, E"
+                  - label: "Tên kỹ năng / Khái niệm"
+                    name: "name"
+                    widget: "string"
+                  - label: "Mô tả ngắn"
+                    name: "desc"
+                    widget: "text"
+
+              - label: "Fun fact ngoài lề"
+                name: "funFact"
+                widget: "text"
+                required: false
+
+              - label: "Nguồn tham khảo"
+                name: "references"
+                widget: "list"
+                required: false
+                default: []
+                field:
+                  label: "Tài liệu / Nguồn"
+                  name: "ref"
+                  widget: "text"
+
+              - label: "ID bài viết liên quan"
+                name: "relatedPosts"
+                widget: "list"
+                required: false
+                default: []
+                field:
+                  label: "ID bài viết"
+                  name: "postId"
+                  widget: "string"

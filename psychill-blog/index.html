@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PsyChill — Chill cùng tâm lý học</title>
+  <meta name="description" content="PsyChill (Chill cùng tâm lý học) — Blog tâm lý học phong cách 1930s Art Deco / Noir pha chất game cozy. Học cách chill - Feel tâm lý.">
+
+  <!-- Google Fonts: Newsreader (tiêu đề), Be Vietnam Pro (thân bài tiếng Việt), VT323 (pixel/badge/tag) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;0,6..72,800;1,6..72,500&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Favicon inline SVG logo ly cocktail Ψ -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F6F1E7'/%3E%3Cpath d='M13 18c4 0 5 3 5 9 0 9 6 14 14 14s14-5 14-14c0-6 1-9 5-9' fill='none' stroke='%23D96B27' stroke-width='5.5' stroke-linecap='round'/%3E%3Cpath d='M21 21h22c0 8-5 13-11 13s-11-5-11-13Z' fill='%23D96B27'/%3E%3Cline x1='32' y1='41' x2='32' y2='53' stroke='%23D96B27' stroke-width='5.5' stroke-linecap='round'/%3E%3Cline x1='22' y1='53' x2='42' y2='53' stroke='%23D96B27' stroke-width='5.5' stroke-linecap='round'/%3E%3Cline x1='32' y1='26' x2='42' y2='10' stroke='%23D96B27' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='39' cy='15' r='5.5' fill='%236D7B57'/%3E%3Ccircle cx='37.5' cy='13.5' r='1.4' fill='%23FDFBF7'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#posts-section">Chuyển nhanh đến bài viết</a>
+
+  <!-- Dải Masthead kiểu báo 1930s "News Tower" -->
+  <div class="masthead-strip">
+    <div class="container masthead-strip-inner">
+      <span class="pixel-meta">VOL. I • NO. 06</span>
+      <span class="masthead-center">BLOG CHILL CÙNG TÂM LÝ HỌC</span>
+      <span class="pixel-meta">HỒ SƠ 1930s • NOIR EDITION</span>
+    </div>
+  </div>
+
+  <!-- Header chính -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Logo Inline SVG chữ Psi (Ψ) cách điệu ly cocktail có tăm xiên quả ôliu -->
+      <a href="#top" class="brand" aria-label="PsyChill - Trang chủ">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="46" height="46" role="img" aria-hidden="true">
+          <!-- Hai tay chữ Psi (Ψ) -->
+          <path d="M11 19c4.5 0 6.5 3.2 6.5 9.5C17.5 38.5 23.8 44 32 44s14.5-5.5 14.5-15.5c0-6.3 2-9.5 6.5-9.5"
+                fill="none" stroke="var(--accent)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Bầu ly cocktail ở lòng chữ Psi -->
+          <path d="M21.5 23.5h21c0 7.5-4.7 12.2-10.5 12.2s-10.5-4.7-10.5-12.2Z"
+                fill="var(--accent)"/>
+          <!-- Chân ly và đế -->
+          <line x1="32" y1="43.5" x2="32" y2="54.5" stroke="var(--accent)" stroke-width="5.4" stroke-linecap="round"/>
+          <path d="M20 55h24" stroke="var(--accent)" stroke-width="5.2" stroke-linecap="round"/>
+          <!-- Cây tăm xiên ở trục giữa -->
+          <line x1="32" y1="26" x2="42.5" y2="8.5" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="43.2" cy="7.5" r="2.1" fill="var(--accent)"/>
+          <!-- Quả ôliu xanh ôliu (#6D7B57) -->
+          <ellipse cx="38.2" cy="15.8" rx="6.2" ry="5.4" transform="rotate(-24 38.2 15.8)" fill="var(--olive)"/>
+          <ellipse cx="36.4" cy="14.1" rx="1.7" ry="1.2" transform="rotate(-24 36.4 14.1)" fill="#FDFBF7"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">PsyChill</span>
+          <span class="brand-slogan">HỌC CÁCH CHILL - FEEL TÂM LÝ</span>
+        </div>
+      </a>
+
+      <!-- Điều hướng nhanh -->
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#roster-section">Nhân vật</a>
+        <a href="#posts-section">Bài viết</a>
+        <a href="#about-section">Giới thiệu</a>
+      </nav>
+
+      <!-- Nút chuyển chế độ màu + Ẩn/Hiện thanh bar + Menu mobile -->
+      <div class="header-actions">
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Chuyển chế độ Giấy báo ấm hoặc Đêm Noir" title="Đổi chế độ màu">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span id="theme-label">Đêm Noir</span>
+        </button>
+
+        <button type="button" class="bar-toggle-btn" id="bar-hide-btn" aria-label="Ẩn thanh điều hướng" title="Ẩn thanh bar để xem rộng hơn">
+          <span aria-hidden="true">▲</span>
+          <span class="bar-toggle-text">Ẩn bar</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu rút gọn trên điện thoại -->
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Điều hướng di động">
+      <a href="#roster-section">Nhân vật (15)</a>
+      <a href="#posts-section">Kho bài viết</a>
+      <a href="#about-section">Giới thiệu &amp; Liên hệ</a>
+    </nav>
+  </header>
+
+  <!-- Nút nổi nhỏ để bật lại thanh bar khi người dùng ẩn thủ công -->
+  <button type="button" class="bar-restore-btn" id="bar-show-btn" hidden aria-label="Hiện lại thanh điều hướng" title="Hiện thanh menu PsyChill">
+    <span aria-hidden="true">▾</span>
+    <span>Hiện thanh menu</span>
+  </button>
+
+  <main>
+    <!-- =====================================================
+         PHẦN 1: BANNER ẢNH BÌA (CÓ FALLBACK SVG TỰ ĐỘNG)
+         ===================================================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-headline-row">
+          <div class="deco-rule" aria-hidden="true"></div>
+          <p class="hero-kicker">BẢN TIN ĐẶC BIỆT • CHILL CÙNG TÂM LÝ HỌC</p>
+          <div class="deco-rule" aria-hidden="true"></div>
+        </div>
+
+        <h1 class="hero-title">
+          Một góc blog ấm cúng,<br>nơi tâm lý học trở nên <em>dễ thở &amp; dí dỏm</em>.
+        </h1>
+
+        <p class="hero-desc">
+          Chọn cho mình một nhà tâm lý đồng hành trong bộ sưu tập 15 nhân vật, đọc nhanh những hồ sơ mật ngắn gọn, và nhâm nhi các số báo mới từ <strong>PsyChill</strong>.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#roster-section" class="btn btn-primary">Mở danh sách nhân vật</a>
+          <a href="#posts-section" class="btn btn-outline">Đọc số báo mới nhất</a>
+        </div>
+
+        <!-- Khung ảnh bìa kiểu báo 1930s Art Deco -->
+        <figure class="cover-frame">
+          <span class="deco-corner tl" aria-hidden="true"></span>
+          <span class="deco-corner tr" aria-hidden="true"></span>
+          <span class="deco-corner bl" aria-hidden="true"></span>
+          <span class="deco-corner br" aria-hidden="true"></span>
+
+          <div class="cover-media" id="cover-media">
+            <!-- Ảnh bìa chính; nếu file lỗi hoặc chưa có sẽ tự chuyển sang SVG fallback trong app.js -->
+            <img
+              id="cover-img"
+              src="assets/cover.png"
+              alt="Choose Your Therapist — Freud, Jung, Watson, Beck, Rogers, Frankl"
+              class="cover-img"
+            >
+
+            <!-- SVG Banner Fallback: tự hiện khi assets/cover.png chưa có hoặc lỗi tải -->
+            <svg
+              id="cover-fallback"
+              class="cover-fallback"
+              viewBox="0 0 1200 540"
+              role="img"
+              aria-label="Choose Your Therapist — PsyChill fallback banner"
+              hidden
+            >
+              <rect width="1200" height="540" fill="#F6F1E7"/>
+              <rect x="24" y="24" width="1152" height="492" fill="none" stroke="#5C4738" stroke-width="4"/>
+              <rect x="38" y="38" width="1124" height="464" fill="none" stroke="#C9BFA9" stroke-width="2" stroke-dasharray="10 6"/>
+              <!-- Trang trí Art Deco góc -->
+              <path d="M52 86 L86 52 M52 72 L72 52 M1148 86 L1114 52 M1148 72 L1128 52 M52 454 L86 488 M52 468 L72 488 M1148 454 L1114 488 M1148 468 L1128 488"
+                    stroke="#6D7B57" stroke-width="2.5"/>
+              <!-- Dải ruy băng tiêu đề -->
+              <rect x="240" y="96" width="720" height="92" rx="6" fill="#FDFBF7" stroke="#5C4738" stroke-width="4"/>
+              <text x="600" y="155" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-weight="800" font-size="48" fill="#252322" letter-spacing="3">
+                CHOOSE YOUR THERAPIST
+              </text>
+              <!-- 6 bệ gỗ đại diện 6 Starter -->
+              <g font-family="VT323, monospace" font-size="24" fill="#252322" text-anchor="middle">
+                <g transform="translate(150, 340)"><polygon points="0,-24 62,0 0,24 -62,0" fill="#E3D1B6" stroke="#5C4738" stroke-width="3"/><circle cx="0" cy="-64" r="34" fill="#6D7B57" opacity="0.22"/><text y="58">FREUD</text></g>
+                <g transform="translate(330, 340)"><polygon points="0,-24 62,0 0,24 -62,0" fill="#E3D1B6" stroke="#5C4738" stroke-width="3"/><circle cx="0" cy="-64" r="34" fill="#D96B27" opacity="0.22"/><text y="58">JUNG</text></g>
+                <g transform="translate(510, 340)"><polygon points="0,-24 62,0 0,24 -62,0" fill="#E3D1B6" stroke="#5C4738" stroke-width="3"/><circle cx="0" cy="-64" r="34" fill="#6D7B57" opacity="0.22"/><text y="58">WATSON</text></g>
+                <g transform="translate(690, 340)"><polygon points="0,-24 62,0 0,24 -62,0" fill="#E3D1B6" stroke="#5C4738" stroke-width="3"/><circle cx="0" cy="-64" r="34" fill="#D96B27" opacity="0.22"/><text y="58">BECK</text></g>
+                <g transform="translate(870, 340)"><polygon points="0,-24 62,0 0,24 -62,0" fill="#E3D1B6" stroke="#5C4738" stroke-width="3"/><circle cx="0" cy="-64" r="34" fill="#6D7B57" opacity="0.22"/><text y="58">ROGERS</text></g>
+                <g transform="translate(1050, 340)"><polygon points="0,-24 62,0 0,24 -62,0" fill="#E3D1B6" stroke="#5C4738" stroke-width="3"/><circle cx="0" cy="-64" r="34" fill="#D96B27" opacity="0.22"/><text y="58">FRANKL</text></g>
+              </g>
+              <text x="600" y="458" text-anchor="middle" font-family="VT323, monospace" font-size="22" fill="#5C4738" letter-spacing="2">
+                PSYCHILL ARCHIVE • FALLBACK EDITION • ĐẶT ẢNH VÀO ASSETS/COVER.PNG
+              </text>
+            </svg>
+          </div>
+
+          <figcaption class="cover-caption">
+            <span class="stamp-mini">STARTER ROSTER</span>
+            6 gương mặt mở màn trên ảnh bìa — kéo xuống để mở khóa trọn bộ 15 thẻ nhân vật &amp; các bản cập nhật PATCH v1.1 / v1.2!
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PHẦN 2: BỘ SƯU TẬP THẺ NHÂN VẬT (ROSTER 15 THẺ)
+         ===================================================== -->
+    <section class="section" id="roster-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">CHOOSE YOUR THERAPIST • 15 HỒ SƠ</span>
+            <h2>Bộ Sưu Tập Nhà Tâm Lý</h2>
+            <p class="section-subtitle">
+              Chọn trường phái bạn tò mò và bấm vào bất kỳ thẻ nào để mở <strong>Hồ sơ mật</strong> — gồm tiểu sử ngắn, bộ kỹ năng lý thuyết và fun fact ngoài lề.
+            </p>
+          </div>
+          <div class="roster-summary" id="roster-summary">Đang tải hồ sơ...</div>
+        </div>
+
+        <!-- Bộ lọc trường phái tâm lý học -->
+        <div class="filter-panel" aria-label="Bộ lọc nhân vật">
+          <div class="filter-chips" id="school-filters" role="group" aria-label="Lọc theo trường phái tâm lý học">
+            <!-- JS render từ danh sách trường phái -->
+          </div>
+        </div>
+
+        <!-- Lưới 15 thẻ nhân vật -->
+        <div class="roster-grid" id="roster-grid" aria-live="polite">
+          <!-- JS render từ data/characters.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Dải phân cách kiểu báo cũ -->
+    <div class="container" aria-hidden="true">
+      <div class="editorial-divider">
+        <span>✦</span>
+        <span>BÀN BIÊN TẬP PSYCHILL</span>
+        <span>✦</span>
+      </div>
+    </div>
+
+    <!-- =====================================================
+         PHẦN 3: KHO BÀI VIẾT
+         ===================================================== -->
+    <section class="section" id="posts-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">BÀI VIẾT • ARCHIVE</span>
+            <h2>Kho Bài Viết</h2>
+            <p class="section-subtitle">
+              Tản mạn nhẹ nhàng, tóm tắt lý thuyết dễ nhớ, recap NCKH, góc phim &amp; game, và nhật ký các buổi trải nghiệm offline của thành viên.
+            </p>
+          </div>
+        </div>
+
+        <!-- Thanh công cụ tìm kiếm + con dấu chuyên mục -->
+        <div class="press-toolbar">
+          <div class="stamp-filters" id="category-filters" role="group" aria-label="Lọc chuyên mục bài viết">
+            <!-- JS render: Tất cả, Tản mạn, Lý thuyết, Recap NCKH, Phim & Game, Hoạt động trải nghiệm -->
+          </div>
+
+          <label class="search-field" aria-label="Tìm kiếm bài viết">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="post-search" placeholder="Tìm tiêu đề, từ khóa, tên nhân vật..." autocomplete="off">
+          </label>
+        </div>
+
+        <div class="posts-status" id="posts-status" aria-live="polite"></div>
+
+        <!-- Lưới bài viết -->
+        <div class="posts-grid" id="posts-grid">
+          <!-- JS render từ data/posts.json -->
+        </div>
+
+        <div class="empty-box" id="posts-empty" hidden>
+          <p class="pixel-meta">KHÔNG TÌM THẤY BẢN TIN</p>
+          <h3>Chưa có bài viết khớp với từ khóa này</h3>
+          <p>Thử gõ từ khóa ngắn hơn hoặc chọn lại con dấu "Tất cả" để xem toàn bộ số báo nhé.</p>
+          <button type="button" class="btn btn-outline" id="reset-posts-btn">Xem tất cả bài viết</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PHẦN 4: GIỚI THIỆU PSYCHILL
+         ===================================================== -->
+    <section class="section section-about" id="about-section">
+      <div class="container">
+        <div class="about-card">
+          <span class="deco-corner tl" aria-hidden="true"></span>
+          <span class="deco-corner tr" aria-hidden="true"></span>
+          <span class="deco-corner bl" aria-hidden="true"></span>
+          <span class="deco-corner br" aria-hidden="true"></span>
+
+          <div class="about-grid">
+            <div>
+              <span class="section-tag">GIỚI THIỆU • ABOUT US</span>
+              <h2>Chill cùng tâm lý học là ai?</h2>
+              <p>
+                <strong>PsyChill</strong> là góc nhỏ của những người yêu tâm lý học theo cách đời thường nhất: không quá nghiêm trọng hóa lý thuyết, không giáo điều, và luôn chừa chỗ cho sự tò mò lẫn tiếng cười nhẹ nhõm.
+              </p>
+              <p>
+                Tụi mình lấy cảm hứng từ không khí ấm áp của một tờ báo giấy cổ điển những năm 1930s pha chút dí dỏm kiểu game cozy — nơi mỗi nhà tâm lý giống như một nhân vật mang bộ kỹ năng thú vị để bạn khám phá dần qua từng "bản cập nhật".
+              </p>
+            </div>
+
+            <aside class="about-sidebar">
+              <h3>Liên hệ PsyChill</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:chillcungtamlyhoc@gmail.com">chillcungtamlyhoc@gmail.com</a>
+                </li>
+                <li>
+                  <span class="contact-label">Facebook</span>
+                  <a href="https://www.facebook.com/share/1MK9QJYfgT/" target="_blank" rel="noopener noreferrer">Fanpage Chill cùng tâm lý học ↗</a>
+                </li>
+                <li>
+                  <span class="contact-label">TikTok</span>
+                  <a href="https://www.tiktok.com/@chillcungtamly?_r=1&amp;_t=ZS-9CKssqj8oB5" target="_blank" rel="noopener noreferrer">@chillcungtamly ↗</a>
+                </li>
+              </ul>
+
+              <div class="disclaimer-box">
+                <strong>LƯU Ý RANH GIỚI KIẾN THỨC</strong>
+                <p>
+                  Mọi nội dung trên PsyChill phục vụ mục đích chia sẻ học thuật phổ thông và giải trí tinh thần, <strong>không thay thế</strong> chẩn đoán, tư vấn hoặc trị liệu tâm lý chuyên sâu từ chuyên gia.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name footer-wordmark">PsyChill</span>
+        <span class="brand-slogan">HỌC CÁCH CHILL - FEEL TÂM LÝ</span>
+        <p class="footer-note">
+          Chia sẻ kiến thức tâm lý học theo tinh thần gần gũi &amp; học thuật nhẹ nhàng. Không thay thế tư vấn hay trị liệu tâm lý chuyên sâu.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#roster-section">Nhân vật</a>
+        <a href="#posts-section">Bài viết</a>
+        <a href="#about-section">Giới thiệu</a>
+        <a href="mailto:chillcungtamlyhoc@gmail.com">Email</a>
+        <a href="https://www.facebook.com/share/1MK9QJYfgT/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://www.tiktok.com/@chillcungtamly?_r=1&amp;_t=ZS-9CKssqj8oB5" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span class="pixel-meta">© 2026 PSYCHILL • CHILL CÙNG TÂM LÝ HỌC • BLOG TÂM LÝ HỌC</span>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       MODAL 1: HỒ SƠ MẬT NHÂN VẬT (CLASSIFIED DOSSIER)
+       ===================================================== -->
+  <div class="modal-backdrop" id="dossier-modal" role="dialog" aria-modal="true" aria-labelledby="dossier-title" hidden>
+    <div class="modal-panel modal-dossier">
+      <button type="button" class="modal-close" data-close-modal="dossier-modal" aria-label="Đóng hồ sơ mật">✕</button>
+      <div class="modal-scroll" id="dossier-body">
+        <!-- JS render nội dung Hồ sơ mật -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       MODAL 2: TRÌNH ĐỌC BÀI VIẾT + THANH TIẾN ĐỘ CUỘN
+       ===================================================== -->
+  <div class="modal-backdrop" id="reader-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="modal-panel modal-reader">
+      <!-- Thanh tiến độ đọc -->
+      <div class="reading-progress" aria-hidden="true">
+        <div class="reading-progress-bar" id="reading-progress-bar"></div>
+      </div>
+
+      <div class="reader-topbar">
+        <span class="pixel-meta" id="reader-issue-meta">PSY-CHILL PRESS</span>
+        <button type="button" class="modal-close modal-close-static" data-close-modal="reader-modal" aria-label="Đóng bài viết">✕</button>
+      </div>
+
+      <div class="modal-scroll" id="reader-scroll">
+        <article class="reader-article" id="reader-body">
+          <!-- JS render nội dung bài viết -->
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
