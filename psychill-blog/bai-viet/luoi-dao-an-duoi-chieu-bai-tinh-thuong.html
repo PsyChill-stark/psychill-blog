@@ -342,6 +342,27 @@
           bar.style.width = pct + '%';
         }, { passive: true });
       }
+      function isSameOriginHomeReferrer() {
+        if (!document.referrer) return false;
+        try {
+          const ref = new URL(document.referrer);
+          if (ref.origin !== window.location.origin) return false;
+          return !//(bai-viet|nhan-vat)//.test(ref.pathname);
+        } catch {
+          return false;
+        }
+      }
+      document.querySelectorAll('.back-home-btn, a.brand[href="../index.html"]').forEach(link => {
+        link.addEventListener('click', e => {
+          try {
+            sessionStorage.setItem('psychill_from_detail', '1');
+          } catch {}
+          if (link.classList.contains('back-home-btn') && isSameOriginHomeReferrer() && window.history.length > 1) {
+            e.preventDefault();
+            window.history.back();
+          }
+        });
+      });
     })();
   </script>
 </body>

@@ -34,6 +34,10 @@
     'Hoạt động trải nghiệm'
   ];
 
+  // Key lưu trạng thái trang chủ trong sessionStorage
+  const HOME_STATE_KEY = 'psychill_home_state';
+  const FROM_DETAIL_KEY = 'psychill_from_detail';
+
   // Trạng thái ứng dụng
   const state = {
     characters: [],
@@ -42,6 +46,8 @@
     activeCategory: 'Tất cả',
     searchQuery: ''
   };
+
+  let pendingRestoreScrollY = null;
 
   // Tham chiếu các phần tử DOM
   const el = {
@@ -101,6 +107,120 @@
     if (patch.includes('1.1')) return 'patch-v11';
     if (patch.includes('1.2')) return 'patch-v12';
     return 'patch-starter';
+  }
+
+  function saveHomeState({ markFromDetail = false } = {}) {
+    try {
+      const payload = {
+        scrollY: window.scrollY || window.pageYOffset || 0,
+        activeSchool: state.activeSchool,
+        activeCategory: state.activeCategory,
+        searchQuery: state.searchQuery,
+        savedAt: Date.now()
+      };
+      sessionStorage.setItem(HOME_STATE_KEY, JSON.stringify(payload));
+      if (markFromDetail) {
+        sessionStorage.setItem(FROM_DETAIL_KEY, '1');
+      }
+    } catch {
+      // Bỏ qua nếu trình duyệt chặn sessionStorage
+    }
+  }
+
+  function readHomeState() {
+    try {
+      const raw = sessionStorage.getItem(HOME_STATE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function isBackForwardNavigation() {
+    try {
+      const entries = performance.getEntriesByType && performance.getEntriesByType('navigation');
+      if (entries && entries.length > 0) {
+        return entries[0].type === 'back_forward';
+      }
+      if (performance.navigation) {
+        return performance.navigation.type === 2;
+      }
+    } catch {
+      // Bỏ qua nếu trình duyệt không hỗ trợ Navigation Timing API
+    }
+    return false;
+  }
+
+  function prepareRestoreState() {
+    let fromDetail = false;
+    try {
+      fromDetail = sessionStorage.getItem(FROM_DETAIL_KEY) === '1';
+    } catch {
+      fromDetail = false;
+    }
+
+    const shouldRestore = fromDetail || isBackForwardNavigation();
+    if (!shouldRestore) {
+      try {
+        sessionStorage.removeItem(FROM_DETAIL_KEY);
+        sessionStorage.removeItem(HOME_STATE_KEY);
+      } catch {
+        // Bỏ qua nếu trình duyệt chặn sessionStorage
+      }
+      return;
+    }
+
+    const saved = readHomeState();
+    if (!saved) {
+      try {
+        sessionStorage.removeItem(FROM_DETAIL_KEY);
+      } catch {}
+      return;
+    }
+
+    if (typeof saved.activeSchool === 'string' && SCHOOL_FILTERS.includes(saved.activeSchool)) {
+      state.activeSchool = saved.activeSchool;
+    }
+    if (typeof saved.activeCategory === 'string' && CATEGORY_FILTERS.includes(saved.activeCategory)) {
+      state.activeCategory = saved.activeCategory;
+    }
+    if (typeof saved.searchQuery === 'string') {
+      state.searchQuery = saved.searchQuery;
+      if (el.postSearch) el.postSearch.value = saved.searchQuery;
+    }
+    if (typeof saved.scrollY === 'number' && saved.scrollY >= 0) {
+      pendingRestoreScrollY = saved.scrollY;
+      if ('scrollRestoration' in history) {
+        try {
+          history.scrollRestoration = 'manual';
+        } catch {}
+      }
+    }
+
+    try {
+      sessionStorage.removeItem(FROM_DETAIL_KEY);
+    } catch {}
+  }
+
+  function applyPendingScrollRestore() {
+    if (pendingRestoreScrollY === null) return;
+    const targetY = pendingRestoreScrollY;
+    pendingRestoreScrollY = null;
+
+    const doScroll = () => {
+      try {
+        window.scrollTo({ top: targetY, left: 0, behavior: 'instant' });
+      } catch {
+        window.scrollTo(0, targetY);
+      }
+    };
+
+    requestAnimationFrame(() => {
+      doScroll();
+      setTimeout(doScroll, 60);
+    });
   }
 
   /* -------------------------------------------------------------------
@@ -343,6 +463,10 @@
         </div>
       </a>
     `).join('');
+
+    el.rosterGrid.querySelectorAll('.char-card').forEach(card => {
+      card.addEventListener('click', () => saveHomeState({ markFromDetail: true }));
+    });
   }
 
   /* -------------------------------------------------------------------
@@ -424,6 +548,10 @@
         </a>
       `;
     }).join('');
+
+    el.postsGrid.querySelectorAll('.post-card').forEach(card => {
+      card.addEventListener('click', () => saveHomeState({ markFromDetail: true }));
+    });
   }
 
   /* -------------------------------------------------------------------
@@ -644,6 +772,50 @@
       });
     });
 
+    // Lưu lại vị trí cuộn cuối cùng khi rời trang chủ sang trang chi tiết
+    window.addEventListener('pagehide', () => {
+      try {
+        if (sessionStorage.getItem(FROM_DETAIL_KEY) === '1') {
+          saveHomeState({ markFromDetail: true });
+        }
+      } catch {
+        // Bỏ qua nếu trình duyệt chặn sessionStorage
+      }
+    });
+
+    // Khôi phục lại vị trí cuộn và trạng thái khi quay lại từ bfcache
+    window.addEventListener('pageshow', e => {
+      if (!e.persisted) return;
+      let fromDetail = false;
+      try {
+        fromDetail = sessionStorage.getItem(FROM_DETAIL_KEY) === '1';
+      } catch {}
+      const saved = readHomeState();
+      if (saved && (fromDetail || isBackForwardNavigation())) {
+        if (typeof saved.activeSchool === 'string' && SCHOOL_FILTERS.includes(saved.activeSchool)) {
+          state.activeSchool = saved.activeSchool;
+        }
+        if (typeof saved.activeCategory === 'string' && CATEGORY_FILTERS.includes(saved.activeCategory)) {
+          state.activeCategory = saved.activeCategory;
+        }
+        if (typeof saved.searchQuery === 'string') {
+          state.searchQuery = saved.searchQuery;
+          if (el.postSearch) el.postSearch.value = saved.searchQuery;
+        }
+        renderSchoolFilters();
+        renderRoster();
+        renderCategoryFilters();
+        renderPosts();
+        if (typeof saved.scrollY === 'number' && saved.scrollY >= 0) {
+          pendingRestoreScrollY = saved.scrollY;
+          applyPendingScrollRestore();
+        }
+        try {
+          sessionStorage.removeItem(FROM_DETAIL_KEY);
+        } catch {}
+      }
+    });
+
     // Đóng modal bằng phím Escape
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape') {
@@ -711,6 +883,7 @@
       renderRoster();
       renderCategoryFilters();
       renderPosts();
+      applyPendingScrollRestore();
     } catch (err) {
       state.characters = [];
       state.posts = [];
@@ -719,6 +892,7 @@
   }
 
   function init() {
+    prepareRestoreState();
     initTheme();
     initBarState();
     initCoverFallback();
