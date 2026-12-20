@@ -10,7 +10,7 @@ backend:
   branch: main
   # Nếu deploy trên Cloudflare Pages hoặc Vercel và dùng OAuth proxy riêng,
   # bỏ dấu # ở dòng dưới và điền URL proxy OAuth của bạn:
-  # base_url: https://your-oauth-proxy.example.com
+  # base_url: https://psychill-oauth.chillcungtamlyhoc.workers.dev
 
 # Bật dòng dưới khi chạy thử chỉnh sửa trực tiếp trên máy (local)
 # bằng lệnh: npx decap-server
