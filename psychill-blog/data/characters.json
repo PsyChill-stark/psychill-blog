@@ -15,7 +15,7 @@
       "featuredOnCover": true,
       "quote": "Những cảm xúc chưa được nói ra sẽ tìm cách quay lại theo những hình dạng bất ngờ nhất.",
       "extraQuotes": [],
-      "bio": "Bác sĩ thần kinh người Áo, người đặt nền móng cho Phân tâm học. Bạn có thể tự cập nhật tiểu sử chi tiết, bối cảnh lịch sử hoặc góc nhìn dí dỏm riêng của PsyChill tại trường `bio` này.",
+      "bio": "Freud dành phần lớn cuộc đời làm việc tại Vienna, Áo, trước khi phải rời thành phố năm 1938 để tránh cuộc đàn áp của Đức Quốc xã. Ông qua đời tại London, Anh, vào năm 1939 sau nhiều năm mắc ung thư vùng miệng và hàm.",
       "keyConcepts": [],
       "skills": [
         {
@@ -64,35 +64,35 @@
       ],
       "timeline": [
         {
-          "year": "1856 — Chào đời",
+          "year": "1856",
           "event": "Sinh ngày 6 tháng 5 tại Freiberg, Moravia, thuộc Đế quốc Áo."
         },
         {
-          "year": "1873 — Bắt đầu học y khoa",
+          "year": "1873",
           "event": "Theo học Đại học Vienna, nghiên cứu y học và sinh lý học."
         },
         {
-          "year": "1885–1886 — Học tập tại Paris",
-          "event": "Nghiên cứu thần kinh học và chứng hysteria dưới sự hướng dẫn của Jean-Martin Charcot."
+          "year": "1885–1886",
+          "event": "Học tập tại Paris: Nghiên cứu thần kinh học và chứng hysteria dưới sự hướng dẫn của Jean-Martin Charcot."
         },
         {
-          "year": "1895 — Xuất bản Studies on Hysteria",
-          "event": "Hợp tác với Josef Breuer, góp phần đặt nền móng cho phương pháp điều trị bằng lời nói."
+          "year": "1895",
+          "event": "Hợp tác với Josef Breuer xuất bản \"Studies on Hysteria\", góp phần đặt nền móng cho phương pháp điều trị bằng lời nói."
         },
         {
-          "year": "1900 — Xuất bản The Interpretation of Dreams",
-          "event": "Trình bày có hệ thống quan điểm về giấc mơ và hoạt động vô thức."
+          "year": "1900",
+          "event": "Xuất bản \"The Interpretation of Dreams\" trình bày có hệ thống quan điểm về giấc mơ và hoạt động vô thức."
         },
         {
-          "year": "1902–1910 — Phân tâm học phát triển thành phong trào",
+          "year": "1902–1910",
           "event": "Freud tập hợp các cộng sự, xây dựng hội chuyên môn và mở rộng ảnh hưởng quốc tế."
         },
         {
-          "year": "1923 — Xuất bản The Ego and the Id",
-          "event": "Phát triển mô hình cấu trúc nhân cách và được chẩn đoán ung thư vùng miệng, hàm."
+          "year": "1923",
+          "event": "Phát triển mô hình cấu trúc nhân cách, xuất bản \"The Ego and the Id\" và được chẩn đoán ung thư vùng miệng, hàm."
         },
         {
-          "year": "1938–1939 — Rời Vienna và qua đời tại London",
+          "year": "1938–1939",
           "event": "Chạy trốn cuộc đàn áp của Đức Quốc xã và qua đời ngày 23 tháng 9 năm 1939."
         }
       ],
