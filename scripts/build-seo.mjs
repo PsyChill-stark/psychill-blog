@@ -208,7 +208,7 @@ function renderBrandLogoSVG() {
   </svg>`;
 }
 
-function renderLayout({ title, description, url, ogType, ogImage, metaIssue, showProgress, bodyHTML }) {
+function renderLayout({ title, description, url, ogType, ogImage, metaIssue, showProgress, cardClass = '', bodyHTML }) {
   const safeTitle = escapeHTML(title);
   const safeDesc = escapeHTML(truncateText(description, 160));
   const safeUrl = escapeHTML(url);
@@ -368,6 +368,672 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
     ol.ref-list.ref-list-apa li:last-child {
       margin-bottom: 0;
     }
+    .standalone-card.is-dossier {
+      width: min(960px, 100%);
+    }
+    .standalone-back-row.is-dossier,
+    .standalone-bottom-nav.is-dossier {
+      width: min(960px, 100%);
+      margin-inline: auto;
+    }
+
+    /* ---------- Character Profile: Quick Facts (Hồ sơ trích ngang) ---------- */
+    .dossier-quick-facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px 16px;
+      margin: 16px 0 0;
+      padding: 12px 16px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .quick-fact-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .quick-fact-label {
+      font-family: var(--font-pixel);
+      font-size: 0.92rem;
+      letter-spacing: 0.06em;
+      color: var(--olive);
+      text-transform: uppercase;
+    }
+    .quick-fact-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    /* ---------- Quick Jump TOC ---------- */
+    .dossier-toc {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 18px 0 6px;
+      padding: 10px 12px;
+      background: var(--paper-alt);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .dossier-toc-label {
+      font-family: var(--font-pixel);
+      font-size: 0.92rem;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-right: 4px;
+    }
+    .dossier-toc-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border-radius: 999px;
+      background: var(--paper);
+      border: 1.5px solid var(--border-strong);
+      color: var(--ink);
+      transition: background-color var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .dossier-toc-pill:hover,
+    .dossier-toc-pill:focus-visible {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FDFBF7;
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .dossier-block[id] {
+      scroll-margin-top: 88px;
+    }
+
+    /* ---------- Extra Quotes ---------- */
+    .extra-quotes-list {
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+    }
+    .extra-quotes-list li {
+      padding: 9px 14px;
+      background: var(--bg);
+      border-left: 3px solid var(--olive);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    /* ---------- Key Concepts (Keywords) ---------- */
+    .concepts-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+    .concept-chip {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      background: var(--paper-alt);
+      border: 1.5px solid var(--border-strong);
+      color: var(--ink);
+      cursor: pointer;
+      transition: transform var(--transition), border-color var(--transition), background-color var(--transition), color var(--transition);
+    }
+    .concept-chip:hover,
+    .concept-chip:focus-visible,
+    .concept-chip.is-active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      transform: translateY(-1px);
+      outline: none;
+    }
+    .concept-chip.is-link {
+      background: var(--olive-soft);
+      border-color: var(--olive);
+      color: var(--ink);
+    }
+    .concept-chip.is-link:hover,
+    .concept-chip.is-link:focus-visible {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: #FDFBF7;
+    }
+    .concept-arrow {
+      font-size: 0.85em;
+      opacity: 0.85;
+    }
+    .concept-tooltip-box {
+      margin-top: 10px;
+      padding: 11px 14px;
+      background: var(--bg);
+      border: 1.5px dashed var(--accent);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .concept-tooltip-box strong {
+      color: var(--accent-dark);
+      margin-right: 6px;
+    }
+
+    /* ---------- Bio Sections ---------- */
+    .bio-sections-grid {
+      display: grid;
+      gap: 14px;
+    }
+    .bio-section-card {
+      padding: 14px 18px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .bio-section-card h4 {
+      font-family: var(--font-display);
+      font-size: 1.06rem;
+      margin: 0 0 6px;
+      color: var(--accent-dark);
+    }
+    .bio-section-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.7;
+      color: var(--ink);
+      white-space: pre-line;
+    }
+
+    /* ---------- Vertical Timeline ---------- */
+    .dossier-timeline {
+      position: relative;
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 4px 0 4px 26px;
+      display: grid;
+      gap: 12px;
+    }
+    .dossier-timeline::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: var(--border-strong);
+      opacity: 0.65;
+    }
+    .timeline-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      gap: 12px;
+      align-items: start;
+      padding: 10px 14px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -24px;
+      top: 16px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--paper);
+      box-shadow: 0 0 0 1.5px var(--border-strong);
+    }
+    .timeline-year {
+      font-family: var(--font-pixel);
+      font-size: 1.08rem;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+    .timeline-event {
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    /* ---------- Notable Works ---------- */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .work-card {
+      padding: 14px 16px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-sm);
+    }
+    .work-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .work-card strong {
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .work-year {
+      font-family: var(--font-pixel);
+      font-size: 0.96rem;
+      color: var(--olive);
+      flex-shrink: 0;
+    }
+    .work-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+
+    /* ---------- Evidence Board (Bảng điều tra quan hệ) ---------- */
+    .evidence-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin: 0 0 12px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+    }
+    .legend-pin {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 1.5px solid rgba(37, 35, 34, 0.45);
+    }
+    .pin-family { background: #C84B31; }
+    .pin-mentor { background: #D49A2A; }
+    .pin-ally   { background: #5B7B5C; }
+    .pin-rival  { background: #5C4B6E; }
+
+    .evidence-board {
+      position: relative;
+      padding: 28px 22px;
+      border-radius: var(--radius-md);
+      border: 10px solid #6E4A2E;
+      box-shadow:
+        inset 0 0 28px rgba(45, 28, 15, 0.28),
+        0 6px 18px rgba(37, 35, 34, 0.22);
+      background-color: #D2B48C;
+      background-image:
+        radial-gradient(rgba(92, 62, 34, 0.16) 1px, transparent 1px),
+        radial-gradient(rgba(255, 248, 232, 0.22) 1px, transparent 1px);
+      background-size: 18px 18px, 24px 24px;
+      background-position: 0 0, 9px 11px;
+      overflow: hidden;
+    }
+    [data-theme="noir"] .evidence-board {
+      border-color: #3E2F26;
+      box-shadow:
+        inset 0 0 32px rgba(0, 0, 0, 0.52),
+        0 8px 24px rgba(0, 0, 0, 0.48);
+      background-color: #2B2725;
+      background-image:
+        radial-gradient(rgba(196, 169, 142, 0.12) 1px, transparent 1px),
+        radial-gradient(rgba(0, 0, 0, 0.26) 1px, transparent 1px);
+      background-size: 18px 18px, 24px 24px;
+      background-position: 0 0, 9px 11px;
+    }
+
+    .evidence-strings {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .evidence-string-path {
+      fill: none;
+      stroke: #B8292F;
+      stroke-width: 2.4;
+      stroke-linecap: round;
+      opacity: 0.88;
+      filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.35));
+    }
+    [data-theme="noir"] .evidence-string-path {
+      stroke: #E04B48;
+      opacity: 0.92;
+    }
+
+    .evidence-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr minmax(175px, 210px) 1fr;
+      gap: 18px 28px;
+      align-items: center;
+    }
+    .evidence-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .evidence-center-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .evidence-center-card {
+      position: relative;
+      width: 100%;
+      max-width: 210px;
+      padding: 16px 12px 14px;
+      text-align: center;
+      background: #FCF7EC;
+      color: #252322;
+      border: 2px solid #5C4738;
+      border-radius: 4px;
+      box-shadow: 0 6px 14px rgba(37, 35, 34, 0.28);
+    }
+    [data-theme="noir"] .evidence-center-card {
+      background: #EAE2D3;
+      color: #1F1D1B;
+      border-color: #C4A98E;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+    }
+    .evidence-center-avatar {
+      width: 72px;
+      height: 72px;
+      margin: 4px auto 8px;
+      padding: 3px;
+      border: 1.5px solid #5C4738;
+      border-radius: 4px;
+      background: #EFE8D9;
+    }
+    .evidence-center-avatar svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .evidence-center-card strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      line-height: 1.2;
+      color: #252322;
+    }
+    .evidence-center-sub {
+      display: block;
+      margin-top: 3px;
+      font-family: var(--font-pixel);
+      font-size: 0.88rem;
+      color: #5C4738;
+      letter-spacing: 0.04em;
+    }
+
+    .evidence-pin {
+      position: absolute;
+      top: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+      z-index: 3;
+    }
+    .evidence-pin.pin-center {
+      background: #B8292F;
+      width: 18px;
+      height: 18px;
+      top: -9px;
+    }
+
+    .evidence-note {
+      position: relative;
+      background: #FCF7EA;
+      color: #252322;
+      border: 1.5px solid rgba(92, 71, 56, 0.55);
+      border-radius: 3px;
+      padding: 16px 13px 12px;
+      box-shadow: 2px 4px 10px rgba(37, 35, 34, 0.24);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    [data-theme="noir"] .evidence-note {
+      background: #EFE7D8;
+      color: #1F1D1B;
+      border-color: rgba(196, 169, 142, 0.65);
+      box-shadow: 3px 5px 14px rgba(0, 0, 0, 0.52);
+    }
+    .evidence-note.tilt-a { transform: rotate(-1.6deg); }
+    .evidence-note.tilt-b { transform: rotate(1.4deg); }
+    .evidence-note.tilt-c { transform: rotate(-0.9deg); }
+    .evidence-note.tilt-d { transform: rotate(1.9deg); }
+    .evidence-note:hover,
+    .evidence-note:focus-within,
+    .evidence-note.is-open {
+      transform: rotate(0deg) translateY(-2px);
+      box-shadow: 4px 8px 18px rgba(37, 35, 34, 0.34);
+      z-index: 4;
+    }
+
+    .evidence-note-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .evidence-note-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #252322;
+      line-height: 1.25;
+    }
+    .evidence-type-badge {
+      font-family: var(--font-pixel);
+      font-size: 0.82rem;
+      padding: 1px 6px;
+      border-radius: 3px;
+      color: #FDFBF7;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+    .evidence-type-badge.type-family { background: #C84B31; }
+    .evidence-type-badge.type-mentor { background: #B57D14; }
+    .evidence-type-badge.type-ally   { background: #4F6F50; }
+    .evidence-type-badge.type-rival  { background: #5C4B6E; }
+
+    .evidence-note-labels {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #5C4738;
+      margin: 0 0 6px;
+      line-height: 1.4;
+    }
+    .evidence-details summary {
+      cursor: pointer;
+      font-family: var(--font-pixel);
+      font-size: 0.92rem;
+      color: #B8292F;
+      letter-spacing: 0.04em;
+      list-style: none;
+      user-select: none;
+    }
+    .evidence-details summary::-webkit-details-marker {
+      display: none;
+    }
+    .evidence-details summary::before {
+      content: '▸ ';
+    }
+    .evidence-details[open] summary::before {
+      content: '▾ ';
+    }
+    .evidence-details p {
+      margin: 6px 0 0;
+      font-size: 0.83rem;
+      line-height: 1.5;
+      color: #36302B;
+    }
+    .evidence-profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #B55419;
+      border-bottom: 1px dashed #B55419;
+    }
+    .evidence-profile-link:hover {
+      color: #252322;
+      border-bottom-color: #252322;
+    }
+
+    /* ---------- Fun Facts Note & Modern Persona ---------- */
+    .funfacts-note-box {
+      padding: 15px 18px;
+      border-radius: var(--radius-sm);
+      background: var(--olive-soft);
+      border: 2px dashed var(--olive);
+    }
+    .funfacts-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 7px;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+    .modern-persona-box {
+      margin-top: 14px;
+      padding: 15px 18px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1.5px solid var(--accent);
+      border-left: 4px solid var(--accent);
+    }
+    .modern-persona-box h4 {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 1.04rem;
+      color: var(--accent-dark);
+    }
+    .modern-persona-box p {
+      margin: 0;
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: var(--ink);
+      white-space: pre-line;
+    }
+
+    /* ---------- Critiques & Legacy ---------- */
+    .critiques-box {
+      padding: 14px 18px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-left: 4px solid var(--ink-muted);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+    .critiques-box ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.93rem;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+    .critiques-box p {
+      margin: 0;
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: var(--ink);
+      white-space: pre-line;
+    }
+
+    @media (max-width: 760px) {
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .evidence-board {
+        padding: 16px 14px 18px 26px;
+        border-width: 6px;
+      }
+      .evidence-strings {
+        display: none;
+      }
+      .evidence-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding-left: 16px;
+        border-left: 3px solid #B8292F;
+      }
+      [data-theme="noir"] .evidence-grid {
+        border-left-color: #E04B48;
+      }
+      .evidence-col {
+        gap: 14px;
+      }
+      .evidence-center-card {
+        max-width: none;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-align: left;
+        padding: 12px 14px;
+      }
+      .evidence-center-avatar {
+        width: 54px;
+        height: 54px;
+        margin: 0;
+        flex-shrink: 0;
+      }
+      .evidence-note.tilt-a,
+      .evidence-note.tilt-b,
+      .evidence-note.tilt-c,
+      .evidence-note.tilt-d {
+        transform: rotate(0deg);
+      }
+      .evidence-note .evidence-pin {
+        left: -25px;
+        top: 18px;
+        transform: none;
+      }
+      .evidence-center-card .evidence-pin.pin-center {
+        left: -26px;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+    }
+
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -417,12 +1083,12 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
 
   <main class="standalone-main">
     <div class="container">
-      <div class="standalone-back-row" style="width:min(860px,100%);margin-inline:auto;">
+      <div class="standalone-back-row${cardClass ? ` ${escapeHTML(cardClass)}` : ''}">
         <a href="../index.html" class="back-home-btn">← Quay lại trang chủ</a>
         <span class="pixel-meta" style="color:var(--ink-muted);">${escapeHTML(metaIssue || 'PSYCHILL ARCHIVE')}</span>
       </div>
 
-      <div class="standalone-card">
+      <div class="standalone-card${cardClass ? ` ${escapeHTML(cardClass)}` : ''}">
         <span class="deco-corner tl" aria-hidden="true"></span>
         <span class="deco-corner tr" aria-hidden="true"></span>
         <span class="deco-corner bl" aria-hidden="true"></span>
@@ -430,7 +1096,7 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
         ${bodyHTML}
       </div>
 
-      <div class="standalone-bottom-nav">
+      <div class="standalone-bottom-nav${cardClass ? ` ${escapeHTML(cardClass)}` : ''}">
         <a href="../index.html" class="back-home-btn">← Quay lại trang chủ PsyChill</a>
       </div>
     </div>
@@ -509,6 +1175,79 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
           }
         });
       });
+
+      // Concept chips interactive tooltip box
+      const conceptBox = document.getElementById('concept-tooltip-box');
+      const conceptBtns = document.querySelectorAll('button.concept-chip[data-desc]');
+      if (conceptBox && conceptBtns.length) {
+        conceptBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const isSame = btn.classList.contains('is-active');
+            conceptBtns.forEach(b => b.classList.remove('is-active'));
+            if (isSame) {
+              conceptBox.hidden = true;
+              conceptBox.textContent = '';
+              return;
+            }
+            btn.classList.add('is-active');
+            const titleEl = document.createElement('strong');
+            titleEl.textContent = (btn.dataset.keyword || '') + ':';
+            conceptBox.textContent = '';
+            conceptBox.appendChild(titleEl);
+            conceptBox.appendChild(document.createTextNode(' ' + (btn.dataset.desc || '')));
+            conceptBox.hidden = false;
+          });
+        });
+      }
+
+      // Evidence Board SVG red strings
+      const board = document.getElementById('evidence-board');
+      const svg = document.getElementById('evidence-strings');
+      const centerCard = document.getElementById('evidence-center-card');
+      function drawEvidenceStrings() {
+        if (!board || !svg || !centerCard) return;
+        if (window.innerWidth <= 760) {
+          svg.innerHTML = '';
+          return;
+        }
+        const bRect = board.getBoundingClientRect();
+        const w = Math.max(1, Math.round(bRect.width));
+        const h = Math.max(1, Math.round(bRect.height));
+        svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+        svg.setAttribute('width', String(w));
+        svg.setAttribute('height', String(h));
+
+        const cRect = centerCard.getBoundingClientRect();
+        const cx = cRect.left - bRect.left + cRect.width / 2;
+        const cy = cRect.top - bRect.top + 8;
+
+        const notes = board.querySelectorAll('.evidence-note');
+        let paths = '';
+        notes.forEach((note, idx) => {
+          const pin = note.querySelector('.evidence-pin') || note;
+          const pRect = pin.getBoundingClientRect();
+          const tx = pRect.left - bRect.left + pRect.width / 2;
+          const ty = pRect.top - bRect.top + pRect.height / 2;
+          const mx = (cx + tx) / 2;
+          const sag = 18 + (idx % 3) * 10;
+          const my = (cy + ty) / 2 + sag;
+          paths += '<path class="evidence-string-path" d="M ' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ' Q ' + mx.toFixed(1) + ' ' + my.toFixed(1) + ' ' + tx.toFixed(1) + ' ' + ty.toFixed(1) + '"/>';
+        });
+        svg.innerHTML = paths;
+      }
+      if (board && svg && centerCard) {
+        drawEvidenceStrings();
+        window.addEventListener('resize', drawEvidenceStrings);
+        window.addEventListener('load', drawEvidenceStrings);
+        board.querySelectorAll('.evidence-details').forEach(det => {
+          det.addEventListener('toggle', () => {
+            const note = det.closest('.evidence-note');
+            if (note) note.classList.toggle('is-open', det.open);
+            requestAnimationFrame(drawEvidenceStrings);
+            setTimeout(drawEvidenceStrings, 240);
+          });
+        });
+      }
     })();
   </script>
 </body>
@@ -620,16 +1359,144 @@ function renderPostPage(post, charactersById) {
   });
 }
 
-function renderCharacterPage(char, posts) {
+const REL_TYPE_META = {
+  family: { label: 'Gia đình', pinClass: 'pin-family', badgeClass: 'type-family' },
+  mentor: { label: 'Thầy – Trò', pinClass: 'pin-mentor', badgeClass: 'type-mentor' },
+  ally:   { label: 'Cộng sự', pinClass: 'pin-ally', badgeClass: 'type-ally' },
+  rival:  { label: 'Đối lập', pinClass: 'pin-rival', badgeClass: 'type-rival' }
+};
+
+function normalizeTextList(val) {
+  if (Array.isArray(val)) return val.map(v => String(v || '').trim()).filter(Boolean);
+  if (typeof val === 'string' && val.trim()) return [val.trim()];
+  return [];
+}
+
+function renderEvidenceNoteCard(rel, idx, charactersById) {
+  const tilts = ['tilt-a', 'tilt-b', 'tilt-c', 'tilt-d'];
+  const tilt = tilts[idx % tilts.length];
+  const rawType = String(rel.type || 'ally').toLowerCase().trim();
+  const meta = REL_TYPE_META[rawType] || REL_TYPE_META.ally;
+  const targetSlug = rel.targetId ? toSafeSlug(rel.targetId) : '';
+  const hasPage = targetSlug && charactersById && charactersById.has(targetSlug);
+  const displayName = rel.targetName || (hasPage ? charactersById.get(targetSlug).name : targetSlug);
+  const labels = String(rel.labels || '').trim();
+  const detail = String(rel.detail || '').trim();
+
+  const detailHTML = (detail || hasPage) ? `
+                <details class="evidence-details">
+                  <summary>${detail ? 'Xem chi tiết' : 'Mở hồ sơ'}</summary>
+                  ${detail ? `<p>${escapeHTML(detail)}</p>` : ''}
+                  ${hasPage ? `<a class="evidence-profile-link" href="../nhan-vat/${escapeHTML(targetSlug)}.html">Xem hồ sơ ${escapeHTML(displayName)} →</a>` : ''}
+                </details>` : '';
+
+  return `
+              <div class="evidence-note ${tilt}">
+                <span class="evidence-pin ${meta.pinClass}" aria-hidden="true"></span>
+                <div class="evidence-note-head">
+                  <span class="evidence-note-name">${escapeHTML(displayName)}</span>
+                  <span class="evidence-type-badge ${meta.badgeClass}">${escapeHTML(meta.label)}</span>
+                </div>
+                ${labels ? `<p class="evidence-note-labels">${escapeHTML(labels)}</p>` : ''}
+                ${detailHTML}
+              </div>`;
+}
+
+function renderCharacterPage(char, posts, charactersById) {
   const slug = toSafeSlug(char.id);
   const url = `${SITE_DOMAIN}/nhan-vat/${slug}.html`;
 
-  const relatedPosts = posts.filter(p =>
-    (char.relatedPosts || []).includes(p.id) || (p.relatedCharacters || []).includes(char.id)
-  );
+  const postsById = new Map(posts.map(p => [p.id, p]));
+  const relatedMap = new Map();
+  const manualRelated = Array.isArray(char.relatedPosts) ? char.relatedPosts : [];
+  for (const item of manualRelated) {
+    if (typeof item === 'string') {
+      const p = postsById.get(item.trim());
+      if (p) {
+        relatedMap.set(p.id, { slug: toSafeSlug(p.id), title: p.title, meta: `${p.category || 'Tản mạn'} • ${formatDate(p.date)}` });
+      }
+    } else if (item && typeof item === 'object') {
+      const s = toSafeSlug(item.slug || item.id || '');
+      if (!s) continue;
+      const p = postsById.get(item.slug || item.id) || postsById.get(s);
+      relatedMap.set(s, {
+        slug: s,
+        title: item.title || (p ? p.title : s),
+        meta: p ? `${p.category || 'Tản mạn'} • ${formatDate(p.date)}` : 'Bài viết liên quan'
+      });
+    }
+  }
+  for (const p of posts) {
+    if ((p.relatedCharacters || []).includes(char.id)) {
+      const s = toSafeSlug(p.id);
+      if (!relatedMap.has(s)) {
+        relatedMap.set(s, { slug: s, title: p.title, meta: `${p.category || 'Tản mạn'} • ${formatDate(p.date)}` });
+      }
+    }
+  }
+  const relatedPosts = Array.from(relatedMap.values());
 
-  const refs = (char.references || []).filter(Boolean);
-  const skills = char.skills || [];
+  // Quick Facts (Hồ sơ trích ngang)
+  const birth = String(char.birthDate || '').trim();
+  const death = String(char.deathDate || '').trim();
+  const lifeRange = birth && death ? `${birth} – ${death}` : (birth || death);
+  const origin = String(char.origin || '').trim();
+  const occupation = String(char.occupation || '').trim();
+  const quickFacts = [];
+  if (lifeRange) quickFacts.push({ label: birth && death ? 'Sinh – Mất' : (birth ? 'Ngày sinh' : 'Ngày mất'), value: lifeRange });
+  if (origin) quickFacts.push({ label: 'Quê quán / Quốc tịch', value: origin });
+  if (occupation) quickFacts.push({ label: 'Nghề nghiệp / Vai trò', value: occupation });
+
+  const extraQuotes = normalizeTextList(char.extraQuotes);
+  const keyConcepts = (Array.isArray(char.keyConcepts) ? char.keyConcepts : [])
+    .filter(k => k && String(k.keyword || '').trim());
+  const skills = Array.isArray(char.skills) ? char.skills : [];
+  const bioSections = (Array.isArray(char.bioSections) ? char.bioSections : [])
+    .filter(b => b && (String(b.title || '').trim() || String(b.content || '').trim()));
+  const timeline = (Array.isArray(char.timeline) ? char.timeline : [])
+    .filter(t => t && (String(t.year || '').trim() || String(t.event || '').trim()));
+  const notableWorks = (Array.isArray(char.notableWorks) ? char.notableWorks : [])
+    .filter(w => w && String(w.title || '').trim());
+  const relationships = (Array.isArray(char.relationships) ? char.relationships : [])
+    .filter(r => r && (String(r.targetName || '').trim() || String(r.targetId || '').trim()));
+
+  const funFactsList = normalizeTextList(char.funFacts);
+  const legacyFunFact = String(char.funFact || '').trim();
+  const allFunFacts = funFactsList.length
+    ? (legacyFunFact && !funFactsList.includes(legacyFunFact) ? [legacyFunFact, ...funFactsList] : funFactsList)
+    : (legacyFunFact ? [legacyFunFact] : []);
+  const modernPersona = String(char.modernPersona || '').trim();
+  const critiquesList = normalizeTextList(char.critiques);
+  const refs = (Array.isArray(char.references) ? char.references : [])
+    .map(normalizeReferenceText)
+    .filter(Boolean);
+
+  // Build quick-jump TOC dynamically from sections that have data
+  const tocItems = [];
+  if (keyConcepts.length) tocItems.push({ id: 'sec-concepts', label: 'Keywords' });
+  if (skills.length) tocItems.push({ id: 'sec-skills', label: 'Kỹ năng' });
+  if (bioSections.length) tocItems.push({ id: 'sec-bio', label: 'Tiểu sử' });
+  if (timeline.length) tocItems.push({ id: 'sec-timeline', label: 'Timeline' });
+  if (notableWorks.length) tocItems.push({ id: 'sec-works', label: 'Tác phẩm' });
+  if (relationships.length) tocItems.push({ id: 'sec-relations', label: 'Bảng quan hệ' });
+  if (allFunFacts.length || modernPersona) tocItems.push({ id: 'sec-funfacts', label: 'Fun Facts' });
+  if (critiquesList.length) tocItems.push({ id: 'sec-critiques', label: 'Phê bình' });
+  if (relatedPosts.length) tocItems.push({ id: 'sec-posts', label: 'Bài viết' });
+  if (refs.length) tocItems.push({ id: 'sec-refs', label: 'Tham khảo' });
+
+  const tocHTML = tocItems.length >= 2 ? `
+      <nav class="dossier-toc" aria-label="Mục lục hồ sơ nhân vật">
+        <span class="dossier-toc-label">NHẢY NHANH:</span>
+        ${tocItems.map(item => `<a class="dossier-toc-pill" href="#${item.id}">${escapeHTML(item.label)}</a>`).join('\n        ')}
+      </nav>` : '';
+
+  // Split relationships left / right around central card on desktop
+  const leftRels = [];
+  const rightRels = [];
+  relationships.forEach((rel, idx) => {
+    if (idx % 2 === 0) leftRels.push({ rel, idx });
+    else rightRels.push({ rel, idx });
+  });
 
   const bodyHTML = `
     <article class="standalone-dossier">
@@ -649,14 +1516,49 @@ function renderCharacterPage(char, posts) {
         </div>
       </div>
 
-      ${char.bio ? `
+      ${quickFacts.length ? `
+      <div class="dossier-quick-facts" aria-label="Hồ sơ trích ngang">
+        ${quickFacts.map(f => `
+          <div class="quick-fact-item">
+            <span class="quick-fact-label">${escapeHTML(f.label)}</span>
+            <span class="quick-fact-value">${escapeHTML(f.value)}</span>
+          </div>`).join('')}
+      </div>` : ''}
+
+      ${tocHTML}
+
+      ${(char.bio || extraQuotes.length) ? `
       <div class="dossier-block">
-        <h3>Tiểu sử ngắn</h3>
-        <p style="margin:0;">${escapeHTML(char.bio)}</p>
+        ${char.bio ? `<h3>Tiểu sử ngắn</h3><p style="margin:0;">${escapeHTML(char.bio)}</p>` : ''}
+        ${extraQuotes.length ? `
+          <h4 style="margin:${char.bio ? '14px' : '0'} 0 8px;font-family:var(--font-display);font-size:1.02rem;color:var(--ink-muted);">Những câu nói nổi tiếng khác</h4>
+          <ul class="extra-quotes-list">
+            ${extraQuotes.map(q => `<li>“${escapeHTML(q)}”</li>`).join('\n            ')}
+          </ul>` : ''}
+      </div>` : ''}
+
+      ${keyConcepts.length ? `
+      <div class="dossier-block" id="sec-concepts">
+        <h3>Khái niệm cốt lõi (Keywords)</h3>
+        <div class="concepts-list">
+          ${keyConcepts.map(kc => {
+            const kw = String(kc.keyword || '').trim();
+            const desc = String(kc.shortDesc || '').trim();
+            const aSlug = toSafeSlug(kc.articleSlug || '');
+            if (aSlug) {
+              return `<a class="concept-chip is-link" href="../bai-viet/${escapeHTML(aSlug)}.html"${desc ? ` title="${escapeHTML(desc)}"` : ''}>${escapeHTML(kw)} <span class="concept-arrow" aria-hidden="true">↗</span></a>`;
+            }
+            if (desc) {
+              return `<button type="button" class="concept-chip" data-keyword="${escapeHTML(kw)}" data-desc="${escapeHTML(desc)}" title="${escapeHTML(desc)}">${escapeHTML(kw)}</button>`;
+            }
+            return `<span class="concept-chip">${escapeHTML(kw)}</span>`;
+          }).join('\n          ')}
+        </div>
+        <div id="concept-tooltip-box" class="concept-tooltip-box" hidden aria-live="polite"></div>
       </div>` : ''}
 
       ${skills.length ? `
-      <div class="dossier-block">
+      <div class="dossier-block" id="sec-skills">
         <h3>Bộ kỹ năng / Lý thuyết cốt lõi</h3>
         <div class="skills-grid">
           ${skills.map(sk => `
@@ -669,33 +1571,120 @@ function renderCharacterPage(char, posts) {
         </div>
       </div>` : ''}
 
-      ${char.funFact ? `
-      <div class="dossier-block">
-        <h3>Fun fact ngoài lề</h3>
-        <div class="funfact-box">${escapeHTML(char.funFact)}</div>
+      ${bioSections.length ? `
+      <div class="dossier-block" id="sec-bio">
+        <h3>Tiểu sử chi tiết</h3>
+        <div class="bio-sections-grid">
+          ${bioSections.map(sec => `
+            <div class="bio-section-card">
+              ${sec.title ? `<h4>${escapeHTML(sec.title)}</h4>` : ''}
+              ${sec.content ? `<p>${escapeHTML(sec.content)}</p>` : ''}
+            </div>
+          `).join('')}
+        </div>
       </div>` : ''}
 
-      ${refs.length ? `
-      <div class="dossier-block">
-        <h3>Nguồn tham khảo</h3>
-        <ul class="ref-list">
-          ${refs.map(ref => `<li>${escapeHTML(ref)}</li>`).join('')}
-        </ul>
+      ${timeline.length ? `
+      <div class="dossier-block" id="sec-timeline">
+        <h3>Dòng thời gian cuộc đời</h3>
+        <ol class="dossier-timeline">
+          ${timeline.map(item => `
+            <li class="timeline-item">
+              <span class="timeline-year">${escapeHTML(item.year || '')}</span>
+              <span class="timeline-event">${escapeHTML(item.event || '')}</span>
+            </li>
+          `).join('')}
+        </ol>
       </div>` : ''}
 
-      <div class="dossier-block">
+      ${notableWorks.length ? `
+      <div class="dossier-block" id="sec-works">
+        <h3>Tác phẩm tiêu biểu</h3>
+        <div class="works-grid">
+          ${notableWorks.map(work => `
+            <div class="work-card">
+              <div class="work-card-head">
+                <strong>${escapeHTML(work.title)}</strong>
+                ${work.year ? `<span class="work-year">${escapeHTML(work.year)}</span>` : ''}
+              </div>
+              ${work.summary ? `<p>${escapeHTML(work.summary)}</p>` : ''}
+            </div>
+          `).join('')}
+        </div>
+      </div>` : ''}
+
+      ${relationships.length ? `
+      <div class="dossier-block" id="sec-relations">
+        <h3>Bảng điều tra quan hệ nhân thân</h3>
+        <div class="evidence-legend" aria-label="Chú giải màu đinh ghim">
+          <span class="legend-item"><span class="legend-pin pin-family"></span>Gia đình</span>
+          <span class="legend-item"><span class="legend-pin pin-mentor"></span>Thầy – Trò</span>
+          <span class="legend-item"><span class="legend-pin pin-ally"></span>Cộng sự / Đồng minh</span>
+          <span class="legend-item"><span class="legend-pin pin-rival"></span>Đối lập / Tranh luận</span>
+        </div>
+        <div class="evidence-board" id="evidence-board">
+          <svg class="evidence-strings" id="evidence-strings" aria-hidden="true"></svg>
+          <div class="evidence-grid">
+            <div class="evidence-col evidence-col-left">
+              ${leftRels.map(({ rel, idx }) => renderEvidenceNoteCard(rel, idx, charactersById)).join('')}
+            </div>
+            <div class="evidence-center-wrap">
+              <div class="evidence-center-card" id="evidence-center-card">
+                <span class="evidence-pin pin-center" aria-hidden="true"></span>
+                <div class="evidence-center-avatar">${createAvatarSVG(char)}</div>
+                <div>
+                  <strong>${escapeHTML(char.name)}</strong>
+                  <span class="evidence-center-sub">${escapeHTML(char.school || 'Tâm lý học')}</span>
+                </div>
+              </div>
+            </div>
+            <div class="evidence-col evidence-col-right">
+              ${rightRels.map(({ rel, idx }) => renderEvidenceNoteCard(rel, idx, charactersById)).join('')}
+            </div>
+          </div>
+        </div>
+      </div>` : ''}
+
+      ${(allFunFacts.length || modernPersona) ? `
+      <div class="dossier-block" id="sec-funfacts">
+        <h3>Fun Facts &amp; Hồ sơ bên lề</h3>
+        ${allFunFacts.length === 1
+          ? `<div class="funfacts-note-box">${escapeHTML(allFunFacts[0])}</div>`
+          : (allFunFacts.length > 1
+            ? `<div class="funfacts-note-box"><ul class="funfacts-list">${allFunFacts.map(f => `<li>${escapeHTML(f)}</li>`).join('')}</ul></div>`
+            : '')}
+        ${modernPersona ? `
+        <div class="modern-persona-box">
+          <h4>Nếu ${escapeHTML(char.name)} sống ở thời hiện đại…</h4>
+          <p>${escapeHTML(modernPersona)}</p>
+        </div>` : ''}
+      </div>` : ''}
+
+      ${critiquesList.length ? `
+      <div class="dossier-block" id="sec-critiques">
+        <h3>Tranh luận &amp; Di sản hiện đại</h3>
+        <div class="critiques-box">
+          ${critiquesList.length === 1
+            ? `<p>${escapeHTML(critiquesList[0])}</p>`
+            : `<ul>${critiquesList.map(c => `<li>${escapeHTML(c)}</li>`).join('')}</ul>`}
+        </div>
+      </div>` : ''}
+
+      <div class="dossier-block" id="sec-posts">
         <h3>Bài viết liên quan</h3>
         ${relatedPosts.length
           ? `<div class="related-list">
               ${relatedPosts.map(p => `
-                <a class="related-link" href="../bai-viet/${escapeHTML(toSafeSlug(p.id))}.html">
-                  <span><strong>${escapeHTML(p.title)}</strong><br><small style="color:var(--ink-muted);">${escapeHTML(p.category || 'Tản mạn')} • ${escapeHTML(formatDate(p.date))}</small></span>
+                <a class="related-link" href="../bai-viet/${escapeHTML(p.slug)}.html">
+                  <span><strong>${escapeHTML(p.title)}</strong><br><small style="color:var(--ink-muted);">${escapeHTML(p.meta)}</small></span>
                   <span class="post-read-cta">→</span>
                 </a>
               `).join('')}
             </div>`
           : `<p style="margin:0;color:var(--ink-muted);font-size:0.9rem;">Chưa có bài viết gắn với ${escapeHTML(char.name)}.</p>`}
       </div>
+
+      ${refs.length ? `<div id="sec-refs" class="dossier-block">${renderReferencesBlock(char.references, 'NGUỒN & TÀI LIỆU THAM KHẢO')}</div>` : ''}
     </article>
   `;
 
@@ -709,6 +1698,7 @@ function renderCharacterPage(char, posts) {
     ogImage: resolveAbsoluteAsset(char.avatar),
     metaIssue: `HỒ SƠ MẬT • ${char.code || char.id.toUpperCase()}`,
     showProgress: false,
+    cardClass: 'is-dossier',
     bodyHTML
   });
 }
@@ -800,7 +1790,7 @@ function main() {
       console.warn(`Bỏ qua nhân vật thiếu id hợp lệ: ${char.name}`);
       continue;
     }
-    const html = renderCharacterPage(char, posts);
+    const html = renderCharacterPage(char, posts, charactersById);
     fs.writeFileSync(path.join(CHARS_OUT_DIR, `${slug}.html`), html, 'utf8');
     charCount++;
   }

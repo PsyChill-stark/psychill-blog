@@ -237,6 +237,30 @@ collections:
                 required: false
                 hint: "Ví dụ: 1856 – 1939 hoặc 1942 – nay"
 
+              - label: "Ngày tháng năm sinh"
+                name: "birthDate"
+                widget: "string"
+                required: false
+                hint: "Ví dụ: 06/05/1856"
+
+              - label: "Ngày tháng năm mất"
+                name: "deathDate"
+                widget: "string"
+                required: false
+                hint: "Ví dụ: 23/09/1939 (để trống nếu còn sống)"
+
+              - label: "Quê quán / Quốc tịch"
+                name: "origin"
+                widget: "string"
+                required: false
+                hint: "Ví dụ: Freiberg, Đế quốc Áo-Hung (Áo)"
+
+              - label: "Nghề nghiệp / Vai trò"
+                name: "occupation"
+                widget: "string"
+                required: false
+                hint: "Ví dụ: Bác sĩ thần kinh, Người sáng lập Phân tâm học"
+
               - label: "Trường phái"
                 name: "school"
                 widget: "select"
@@ -281,9 +305,44 @@ collections:
                 name: "quote"
                 widget: "text"
 
+              - label: "Những câu nói nổi tiếng khác"
+                name: "extraQuotes"
+                widget: "list"
+                required: false
+                default: []
+                hint: "Danh sách các câu trích dẫn ngắn gọn khác của nhân vật."
+                field:
+                  label: "Câu trích dẫn"
+                  name: "quoteItem"
+                  widget: "text"
+
               - label: "Tiểu sử ngắn"
                 name: "bio"
                 widget: "text"
+
+              - label: "Khái niệm cốt lõi / Keywords"
+                name: "keyConcepts"
+                widget: "list"
+                required: false
+                default: []
+                label_singular: "Khái niệm"
+                summary: "{{fields.keyword}}"
+                hint: "Các từ khóa cốt lõi gắn với nhân vật. Nếu có articleSlug, thẻ sẽ liên kết thẳng sang bài viết phân tích chi tiết."
+                fields:
+                  - label: "Tên khái niệm (Keyword)"
+                    name: "keyword"
+                    widget: "string"
+                    hint: "Ví dụ: Vô thức, Cơ chế phòng vệ"
+                  - label: "Giải thích ngắn (1–2 câu)"
+                    name: "shortDesc"
+                    widget: "text"
+                    required: false
+                    hint: "Hiển thị khi bấm/rê chuột nếu chưa có bài viết riêng."
+                  - label: "Slug bài viết chi tiết (tùy chọn)"
+                    name: "articleSlug"
+                    widget: "string"
+                    required: false
+                    hint: "Ví dụ: lich-su-phan-tam-hoc-co-dien (không gồm .html). Nếu có sẽ tạo link tới ../bai-viet/<slug>.html"
 
               - label: "Bộ kỹ năng / Lý thuyết cốt lõi"
                 name: "skills"
@@ -302,16 +361,136 @@ collections:
                     name: "desc"
                     widget: "text"
 
+              - label: "Tiểu sử chi tiết"
+                name: "bioSections"
+                widget: "list"
+                required: false
+                default: []
+                label_singular: "Mục tiểu sử"
+                summary: "{{fields.title}}"
+                hint: "Các phần như: Xuất thân, Quá trình theo đuổi ngành, Quan điểm cá nhân, Tính cách..."
+                fields:
+                  - label: "Tiêu đề mục"
+                    name: "title"
+                    widget: "string"
+                  - label: "Nội dung"
+                    name: "content"
+                    widget: "text"
+
+              - label: "Dòng thời gian cuộc đời"
+                name: "timeline"
+                widget: "list"
+                required: false
+                default: []
+                label_singular: "Mốc thời gian"
+                summary: "{{fields.year}} — {{fields.event}}"
+                fields:
+                  - label: "Năm"
+                    name: "year"
+                    widget: "string"
+                    hint: "Ví dụ: 1900"
+                  - label: "Sự kiện ngắn gọn"
+                    name: "event"
+                    widget: "text"
+
+              - label: "Tác phẩm tiêu biểu"
+                name: "notableWorks"
+                widget: "list"
+                required: false
+                default: []
+                label_singular: "Tác phẩm"
+                summary: "{{fields.year}} — {{fields.title}}"
+                fields:
+                  - label: "Tên tác phẩm"
+                    name: "title"
+                    widget: "string"
+                  - label: "Năm xuất bản"
+                    name: "year"
+                    widget: "string"
+                    required: false
+                  - label: "Mô tả ngắn"
+                    name: "summary"
+                    widget: "text"
+                    required: false
+
+              - label: "Bảng điều tra quan hệ nhân thân"
+                name: "relationships"
+                widget: "list"
+                required: false
+                default: []
+                label_singular: "Mối quan hệ"
+                summary: "[{{fields.type}}] {{fields.targetName}} — {{fields.labels}}"
+                fields:
+                  - label: "ID/slug nhân vật liên quan"
+                    name: "targetId"
+                    widget: "string"
+                    required: false
+                    hint: "Ví dụ: jung, anna-freud. Nếu nhân vật có trang trên web, sẽ tự gắn link tới hồ sơ."
+                  - label: "Tên hiển thị"
+                    name: "targetName"
+                    widget: "string"
+                  - label: "Loại quan hệ (màu ghim)"
+                    name: "type"
+                    widget: "select"
+                    options:
+                      - label: "Gia đình (family)"
+                        value: "family"
+                      - label: "Thầy – Trò (mentor)"
+                        value: "mentor"
+                      - label: "Cộng sự / Đồng minh (ally)"
+                        value: "ally"
+                      - label: "Đối lập / Tranh luận (rival)"
+                        value: "rival"
+                    default: "ally"
+                  - label: "Nhãn ngắn"
+                    name: "labels"
+                    widget: "string"
+                    required: false
+                    hint: "Ví dụ: Bố - Con, Thầy - Trò hoặc Cộng sự cũ, Bất đồng"
+                  - label: "Mô tả chi tiết mối quan hệ"
+                    name: "detail"
+                    widget: "text"
+                    required: false
+
               - label: "Fun fact ngoài lề"
                 name: "funFact"
                 widget: "text"
                 required: false
+
+              - label: "Góc Fun Facts / Hồ sơ bên lề (danh sách)"
+                name: "funFacts"
+                widget: "list"
+                required: false
+                default: []
+                hint: "Danh sách các câu/đoạn ngắn thú vị đời thường."
+                field:
+                  label: "Fun fact"
+                  name: "fact"
+                  widget: "text"
+
+              - label: "Nếu nhân vật sống ở thời hiện đại..."
+                name: "modernPersona"
+                widget: "text"
+                required: false
+                hint: "Đoạn văn ngắn dí dỏm, gần gũi tưởng tượng nhân vật ở thế kỷ 21."
+
+              - label: "Tranh luận & Phê bình hiện đại"
+                name: "critiques"
+                widget: "list"
+                required: false
+                default: []
+                hint: "Các góc nhìn phản biện, tranh luận khoa học và di sản ngày nay."
+                field:
+                  label: "Góc nhìn phản biện / Di sản"
+                  name: "critiqueItem"
+                  widget: "text"
 
               - label: "Nguồn tham khảo"
                 name: "references"
                 widget: "list"
                 required: false
                 default: []
+                hint: "Định dạng chuẩn APA 7th."
                 field:
                   label: "Tài liệu / Nguồn"
                   name: "ref"
@@ -322,6 +501,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                hint: "Nhập slug/ID bài viết (nếu bỏ trống vẫn tự động lọc bài viết có gắn tag nhân vật hiện tại)."
                 field:
                   label: "ID bài viết"
                   name: "postId"
