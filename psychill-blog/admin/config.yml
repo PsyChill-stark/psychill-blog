@@ -144,6 +144,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 field:
                   label: "Tài liệu / Nguồn"
                   name: "ref"
@@ -310,6 +311,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 hint: "Danh sách các câu trích dẫn ngắn gọn khác của nhân vật."
                 field:
                   label: "Câu trích dẫn"
@@ -325,6 +327,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 label_singular: "Khái niệm"
                 summary: "{{fields.keyword}}"
                 hint: "Các từ khóa cốt lõi gắn với nhân vật. Nếu có articleSlug, thẻ sẽ liên kết thẳng sang bài viết phân tích chi tiết."
@@ -347,6 +350,7 @@ collections:
               - label: "Bộ kỹ năng / Lý thuyết cốt lõi"
                 name: "skills"
                 widget: "list"
+                collapsed: true
                 label_singular: "Kỹ năng"
                 summary: "{{fields.key}}: {{fields.name}}"
                 fields:
@@ -366,6 +370,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 label_singular: "Mục tiểu sử"
                 summary: "{{fields.title}}"
                 hint: "Các phần như: Xuất thân, Quá trình theo đuổi ngành, Quan điểm cá nhân, Tính cách..."
@@ -382,6 +387,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 label_singular: "Mốc thời gian"
                 summary: "{{fields.year}} — {{fields.event}}"
                 fields:
@@ -398,6 +404,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 label_singular: "Tác phẩm"
                 summary: "{{fields.year}} — {{fields.title}}"
                 fields:
@@ -418,6 +425,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 label_singular: "Mối quan hệ"
                 summary: "[{{fields.type}}] {{fields.targetName}} — {{fields.labels}}"
                 fields:
@@ -462,6 +470,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 hint: "Danh sách các câu/đoạn ngắn thú vị đời thường."
                 field:
                   label: "Fun fact"
@@ -479,6 +488,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 hint: "Các góc nhìn phản biện, tranh luận khoa học và di sản ngày nay."
                 field:
                   label: "Góc nhìn phản biện / Di sản"
@@ -490,6 +500,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 hint: "Định dạng chuẩn APA 7th."
                 field:
                   label: "Tài liệu / Nguồn"
@@ -501,6 +512,7 @@ collections:
                 widget: "list"
                 required: false
                 default: []
+                collapsed: true
                 hint: "Nhập slug/ID bài viết (nếu bỏ trống vẫn tự động lọc bài viết có gắn tag nhân vật hiện tại)."
                 field:
                   label: "ID bài viết"

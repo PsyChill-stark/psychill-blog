@@ -244,6 +244,16 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;0,6..72,800;1,6..72,500&family=VT323&display=swap" rel="stylesheet">
 
   <link rel="icon" type="image/svg+xml" href="${FAVICON_DATA_URI}">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('psychill_theme');
+        if (saved === 'noir' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch {}
+    })();
+  </script>
   <link rel="stylesheet" href="../style.css">
   <style>
     .standalone-main {
@@ -1034,6 +1044,26 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
       }
     }
 
+    [data-theme="noir"] .standalone-card {
+      background: var(--paper);
+      border-color: var(--border-strong);
+    }
+    [data-theme="noir"] .reader-prose blockquote,
+    [data-theme="noir"] .dossier-quote {
+      background: #1B1D24;
+      color: var(--ink);
+    }
+    [data-theme="noir"] ol.ref-list.ref-list-apa {
+      color: #D7C6B2;
+    }
+    [data-theme="noir"] .reader-refs {
+      background: #1B1D24;
+      border-color: var(--border-strong);
+    }
+    [data-theme="noir"] .concept-chip.is-active,
+    [data-theme="noir"] .concept-chip:not(.is-link):hover {
+      color: var(--accent-dark);
+    }
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -1132,12 +1162,17 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
       const themeToggle = document.getElementById('theme-toggle');
       const themeLabel = document.getElementById('theme-label');
       function applyTheme(t) {
-        document.documentElement.setAttribute('data-theme', t);
-        try { localStorage.setItem('psychill_theme', t); } catch {}
-        if (themeLabel) themeLabel.textContent = t === 'noir' ? 'Giấy báo ấm' : 'Đêm Noir';
+        const next = t === 'noir' ? 'noir' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('psychill_theme', next); } catch {}
+        if (themeLabel) themeLabel.textContent = next === 'noir' ? 'Giấy báo ấm' : 'Đêm Noir';
+        if (themeToggle) {
+          themeToggle.setAttribute('aria-pressed', next === 'noir' ? 'true' : 'false');
+          themeToggle.setAttribute('title', next === 'noir' ? 'Chuyển sang Giấy báo ấm' : 'Chuyển sang Đêm Noir');
+        }
       }
       let saved = 'light';
-      try { saved = localStorage.getItem('psychill_theme') || 'light'; } catch {}
+      try { saved = localStorage.getItem('psychill_theme') || document.documentElement.getAttribute('data-theme') || 'light'; } catch {}
       applyTheme(saved);
       if (themeToggle) {
         themeToggle.addEventListener('click', () => {
@@ -1145,6 +1180,11 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
           applyTheme(cur === 'noir' ? 'light' : 'noir');
         });
       }
+      window.addEventListener('storage', e => {
+        if (e.key === 'psychill_theme' && (e.newValue === 'noir' || e.newValue === 'light')) {
+          applyTheme(e.newValue);
+        }
+      });
       const bar = document.getElementById('page-progress-bar');
       if (bar) {
         window.addEventListener('scroll', () => {
