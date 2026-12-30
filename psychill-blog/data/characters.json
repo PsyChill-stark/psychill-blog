@@ -1022,6 +1022,171 @@
         "[Thêm tài liệu tham khảo của bạn tại đây]"
       ],
       "relatedPosts": []
+    },
+    {
+      "name": "Alfred Adler",
+      "id": "adler",
+      "code": "Adler",
+      "era": "1870 – 1937",
+      "birthDate": "07/02/1870",
+      "deathDate": "28/05/1937",
+      "origin": "Rudolfsheim, vùng ngoại ô Vienna, Áo–Hung (thuộc nước Áo ngày nay)",
+      "occupation": "Bác sĩ, nhà tâm thần học, nhà trị liệu tâm lý, nhà lý luận tâm lý học; người sáng lập Tâm lý học cá nhân (Individual Psychology)",
+      "school": "Tâm lý học cá nhân",
+      "patch": "PATCH v1.2",
+      "avatar": "/assets/uploads/Gemini_Generated_Image_d8c0c65ea8948784.png",
+      "featuredOnCover": true,
+      "quote": "Sự nhạy cảm thái quá là một biểu hiện của cảm giác tự ti",
+      "extraQuotes": [],
+      "bio": "Là người sáng lập Tâm lý học cá nhân (Individual Psychology), Adler cho rằng muốn hiểu một người, chúng ta không thể chỉ nhìn vào triệu chứng, quá khứ hay những ham muốn riêng lẻ. Cần nhìn cả cách họ cảm nhận vị trí của mình trong thế giới, những mục tiêu họ theo đuổi và cách họ kết nối với người khác. Ông cũng là một trong những người tiên phong đưa tư vấn tâm lý đến gần trường học, gia đình và cộng đồng hơn.",
+      "keyConcepts": [],
+      "skills": [
+        {
+          "key": "Nội tại",
+          "name": "Phức cảm tự ti",
+          "desc": "Trạng thái cảm thấy bản thân kém cỏi dai dẳng, khiến người ta khó đối diện thử thách hoặc tìm cách bù đắp theo hướng không lành mạnh. Cảm giác yếu kém đôi khi cũng là động lực để học hỏi và phát triển."
+        },
+        {
+          "key": "Q",
+          "name": "Cảm thức cộng đồng",
+          "desc": "Là năng lực cảm nhận mình thuộc về cộng đồng, hợp tác và quan tâm đến lợi ích của người khác."
+        },
+        {
+          "key": "W",
+          "name": "Phong cách sống",
+          "desc": "Là mô hình tương đối nhất quán trong cách một người nhìn nhận bản thân, diễn giải thế giới, đặt mục tiêu và ứng xử với khó khăn."
+        },
+        {
+          "key": "E",
+          "name": "Thứ tự sinh",
+          "desc": "Vị trí của một người trong gia đình, cùng cách họ trải nghiệm sự chú ý, trách nhiệm và quan hệ giữa anh chị em, có thể góp phần định hình phong cách sống."
+        },
+        {
+          "key": "R",
+          "name": "Mục tiêu tối hậu",
+          "desc": "Việc theo đuổi một mục tiêu mang tính cá nhân nhưng hài hòa với xã hội là yếu tố then chốt để đạt được sức khỏe tâm lý."
+        }
+      ],
+      "bioSections": [
+        {
+          "title": "1. Xuất thân và thời niên thiếu",
+          "content": "Alfred Adler sinh ngày 7/2/1870 tại Rudolfsheim, khu vực ngoại ô Vienna, trong một gia đình Do Thái nói tiếng Đức. Cha ông, Leopold Adler, kinh doanh ngũ cốc; mẹ ông là Pauline Beer. Adler lớn lên trong một gia đình đông con, với những trải nghiệm thời thơ ấu mà các nhà viết tiểu sử thường xem là bối cảnh quan trọng để hiểu mối quan tâm sau này của ông đối với cảm giác yếu kém và khả năng vượt khó.\n\nKhi còn nhỏ, Adler mắc nhiều bệnh, trong đó có còi xương và một đợt viêm phổi nghiêm trọng. Ông cũng trải qua cái chết của em trai mình khi còn rất trẻ. Theo lời kể được ghi lại trong các tài liệu tiểu sử, trải nghiệm suýt chết vì bệnh đã góp phần khiến ông quyết tâm trở thành bác sĩ.\n\nNăm 1888, Adler bắt đầu học y tại Đại học Vienna và nhận bằng y khoa năm 1895. Ông khởi đầu sự nghiệp với nhãn khoa, sau đó chuyển sang y học tổng quát. Quá trình khám chữa bệnh cho những người lao động có điều kiện sống khó khăn giúp ông chú ý đến mối liên hệ giữa sức khỏe, hoàn cảnh xã hội và đời sống tâm lý. Đây là một trong những nền tảng cho cách tiếp cận sau này: muốn hiểu con người, phải đặt họ trong môi trường sống và các mối quan hệ cụ thể."
+        },
+        {
+          "title": "2. Thời kỳ cộng tác với Sigmund Freud và cuộc rạn nứt năm 1911",
+          "content": "Năm 1902, Adler được Sigmund Freud mời tham gia nhóm thảo luận tâm lý học tổ chức các buổi gặp vào tối thứ Tư tại Vienna. Nhóm này phát triển thành Vienna Psychoanalytic Society, một tổ chức quan trọng trong lịch sử phân tâm học. Adler sau đó trở thành chủ tịch đầu tiên của hội.\n\nDù thường được mô tả là học trò của Freud, quan hệ giữa hai người chính xác hơn nên được hiểu là đồng nghiệp cùng tham gia một phong trào trí thức, nhưng ngày càng bất đồng về nền tảng lý thuyết. Adler không đồng ý với việc giải thích quá nhiều hiện tượng tâm lý thông qua xung năng tính dục và cho rằng các yếu tố xã hội, cảm giác tự ti, mục tiêu sống cùng cách cá nhân bù đắp những hạn chế của mình cần được xem xét độc lập.\n\nBất đồng không chỉ nằm ở một khái niệm cụ thể. Hai người ngày càng khác nhau về cách giải thích động lực hành vi, bản chất của triệu chứng thần kinh và hướng phát triển của phân tâm học. Năm 1911, Adler cùng một nhóm đồng nghiệp rời Vienna Psychoanalytic Society. Sau đó, ông phát triển hệ thống lý thuyết riêng, ban đầu được gọi là phân tâm học tự do, rồi định hình thành Individual Psychology.\n\nKhông nên đơn giản hóa sự kiện này thành chuyện Freud “đuổi học trò” hay hai người chỉ bất hòa vì tính cách. Đây là sự phân ly về lý thuyết và tổ chức, diễn ra trong bối cảnh phong trào phân tâm học đang hình thành và tranh luận về quyền định nghĩa lĩnh vực này."
+        },
+        {
+          "title": "3. Sự ra đời của Tâm lý học cá nhân và các phòng khám tư vấn trẻ em ở Vienna",
+          "content": "Năm 1912, Adler thành lập tổ chức phát triển thành Society for Individual Psychology và xuất bản Über den nervösen Charakter (The Neurotic Constitution). Từ đây, hệ thống lý thuyết của ông dần có cấu trúc riêng, nhấn mạnh tính thống nhất của nhân cách, mục tiêu hướng đích và mối quan hệ giữa cá nhân với cộng đồng.\n\nTên gọi Individual Psychology đôi khi khiến người đọc hiểu nhầm rằng Adler chỉ nghiên cứu cá nhân tách biệt khỏi xã hội. Thực tế, “individual” ở đây nhấn mạnh tính toàn vẹn và không thể chia cắt của một con người: suy nghĩ, cảm xúc, hành động và mục tiêu cần được hiểu như những phần có liên hệ với nhau.\n\nSau khi phục vụ trong quân đội Áo–Hung trong Thế chiến thứ nhất, Adler ngày càng quan tâm đến giáo dục, sức khỏe tâm thần cộng đồng và phòng ngừa khó khăn tâm lý ở trẻ em. Đầu thập niên 1920, ông thúc đẩy các phòng khám hướng dẫn trẻ em (child guidance clinics) tại Vienna, kết nối công việc của bác sĩ, nhà giáo dục và phụ huynh.\n\nĐiểm tiến bộ của mô hình này nằm ở việc không xem trẻ là người duy nhất cần “sửa chữa”. Những hành vi khó khăn được xem xét trong bối cảnh gia đình, lớp học và cách người lớn phản ứng với trẻ. Tư vấn vì thế không chỉ hướng đến đứa trẻ mà còn hỗ trợ phụ huynh và giáo viên điều chỉnh môi trường giáo dục. Cách tiếp cận này có những điểm tương đồng với tư vấn gia đình, tư vấn học đường và can thiệp dựa trên hệ thống sau này, dù không nên đồng nhất hoàn toàn các lĩnh vực ấy với mô hình của Adler."
+        },
+        {
+          "title": "4. Quan điểm cốt lõi và ảnh hưởng đối với tâm lý học hiện đại",
+          "content": "Đóng góp nổi bật của Adler là chuyển trọng tâm từ việc chỉ truy tìm nguyên nhân trong quá khứ sang việc xem xét cá nhân đang hướng tới mục tiêu nào và mục tiêu đó có ý nghĩa gì trong cuộc sống của họ. Ông cho rằng hành vi cần được hiểu trong bối cảnh toàn bộ phong cách sống, thay vì tách riêng từng triệu chứng.\n\nÔng cũng đặt nặng cảm giác thuộc về cộng đồng. Một người có thể cố gắng học tập, làm việc hoặc đạt thành tựu để phát triển năng lực và đóng góp cho người khác; nhưng cũng có thể theo đuổi thành công nhằm che giấu cảm giác thua kém, tìm kiếm sự công nhận hoặc chứng minh ưu thế. Bề ngoài có thể giống nhau, nhưng mục tiêu tâm lý và cách cá nhân liên hệ với người khác lại khác biệt.\n\nTrong giáo dục, Adler đề cao sự khích lệ, tinh thần hợp tác và cơ hội để trẻ phát triển cảm giác có năng lực. Trong trị liệu, ông chú trọng hiểu phong cách sống, nhận diện những mục tiêu không hữu ích và giúp thân chủ thử những cách ứng xử mới.\n\nTư tưởng Adlerian thường được xem là một trong những tiền thân quan trọng của các cách tiếp cận tâm lý học chú trọng nhận thức, mục tiêu, năng lực cá nhân và quan hệ xã hội. Tuy nhiên, nói rằng Adler trực tiếp tạo ra toàn bộ CBT hay tâm lý học nhân văn sẽ là quá lời: ảnh hưởng lịch sử có thật, nhưng các trường phái này phát triển từ nhiều nguồn lý thuyết và bằng chứng khác nhau."
+        },
+        {
+          "title": "5. Tính cách và đời sống cá nhân",
+          "content": "Adler kết hôn với Raissa Timofeyevna Epstein năm 1897. Bà là người Nga, có tư tưởng xã hội chủ nghĩa và quan tâm đến phong trào nữ quyền. Hai người có bốn người con: Valentine, Alexandra, Kurt và Cornelia (Nelly). Alexandra và Kurt sau này trở thành bác sĩ tâm thần, tiếp tục hoạt động trong lĩnh vực tâm lý học và sức khỏe tâm thần.\n\nRaissa không chỉ là người bạn đời của Adler mà còn thuộc một môi trường trí thức có ảnh hưởng đến đời sống tư tưởng của ông. Tuy nhiên, quan hệ của họ không nên được lãng mạn hóa thành một cuộc hôn nhân hoàn toàn đồng thuận: các tư liệu lưu trữ về Raissa cho thấy bà có hoạt động chính trị và quan điểm giải phóng phụ nữ riêng, đồng thời có những căng thẳng với kỳ vọng gia đình truyền thống mà Adler đặt lên vai bà.\n\nVề phong cách làm việc, Adler nổi tiếng với khả năng diễn thuyết và phổ biến tâm lý học đến công chúng. Ông không giới hạn hoạt động trong giới chuyên môn mà thường giảng dạy cho giáo viên, phụ huynh và các nhóm cộng đồng. Từ năm 1926, ông thường xuyên sang Hoa Kỳ giảng bài; năm 1932, ông đảm nhiệm vị trí giáo sư thỉnh giảng về tâm lý học y khoa tại Long Island College of Medicine.\n\nNgày 28/5/1937, Adler qua đời đột ngột tại Aberdeen, Scotland, trong một chuyến diễn thuyết. Ông được hỏa táng ở Edinburgh; tro cốt sau đó thất lạc trong nhiều thập niên, trước khi được tìm thấy và đưa về Vienna an táng năm 2011."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1870",
+          "event": "Chào đời tại Rudolfsheim, gần Vienna. Sinh trưởng trong một gia đình Do Thái có cha làm nghề kinh doanh ngũ cốc."
+        },
+        {
+          "year": "1895",
+          "event": "Tốt nghiệp y khoa tại Đại học Vienna. Bắt đầu con đường hành nghề y trước khi phát triển các quan tâm về tâm lý học."
+        },
+        {
+          "year": "1902",
+          "event": "Tham gia nhóm thảo luận của Sigmund Freud. Trở thành một nhân vật quan trọng trong phong trào phân tâm học ở Vienna."
+        },
+        {
+          "year": "1907",
+          "event": "Xuất bản nghiên cứu về sự tự ti của cơ quan và bù trừ tâm lý. Công trình Study of Organ Inferiority and Its Psychical Compensation là một dấu mốc trong quá trình hình thành lý thuyết riêng."
+        },
+        {
+          "year": "1911 - 1912",
+          "event": "Tách khỏi nhóm Freud, phát triển Individual Psychology. Rời Vienna Psychoanalytic Society năm 1911 và định hình trường phái riêng trong năm tiếp theo."
+        },
+        {
+          "year": "1921",
+          "event": "Thúc đẩy phòng khám hướng dẫn trẻ em tại Vienna. Tư tưởng Adlerian được áp dụng rộng rãi hơn trong tư vấn trẻ em, gia đình và nhà trường."
+        },
+        {
+          "year": "1926 - 1932",
+          "event": "Mở rộng hoạt động giảng dạy tại Hoa Kỳ. Đi diễn thuyết quốc tế và đảm nhiệm vị trí giáo sư thỉnh giảng tại Long Island College of Medicine."
+        },
+        {
+          "year": "1937",
+          "event": "Qua đời tại Aberdeen, Scotland. Kết thúc cuộc đời trong một chuyến diễn thuyết."
+        }
+      ],
+      "notableWorks": [
+        {
+          "title": "Bản chất thần kinh — Über den nervösen Charakter (The Neurotic Constitution)",
+          "year": "1912",
+          "summary": "Tác phẩm trình bày hệ thống ban đầu của Tâm lý học cá nhân, bao gồm cảm giác tự ti, sự bù trừ, khát vọng vượt trội và cách các mục tiêu cá nhân liên quan đến triệu chứng thần kinh. Đây là dấu mốc cho thấy Adler đã phát triển một hướng tiếp cận riêng sau khi rời nhóm Freud."
+        },
+        {
+          "title": "Tìm hiểu bản chất con người — Menschenkenntnis (Understanding Human Nature)",
+          "year": "1927 (bản tiếng Anh)",
+          "summary": "Cuốn sách giải thích cách con người hình thành quan niệm về bản thân, quan hệ xã hội và cách ứng xử từ thời thơ ấu. Tác phẩm hướng đến độc giả phổ thông, giúp đưa các khái niệm Adlerian ra khỏi phạm vi chuyên môn và áp dụng vào đời sống, giáo dục."
+        },
+        {
+          "title": "Khoa học sống — The Science of Living",
+          "year": "1929 (bản tiếng Anh)",
+          "summary": "Adler trình bày cách hiểu con người thông qua phong cách sống, cảm giác tự ti, mục tiêu và khả năng hợp tác. Cuốn sách cho thấy ông không xem tâm lý học chỉ là công cụ điều trị bệnh lý, mà còn là phương tiện giúp con người học cách sống và xây dựng quan hệ tốt hơn."
+        },
+        {
+          "title": "Cuộc sống nên có ý nghĩa gì đối với bạn? — What Life Should Mean to You",
+          "year": "1931",
+          "summary": "Đây là một trong những tác phẩm dễ tiếp cận nhất của Adler, bàn về gia đình, giáo dục, công việc, tình yêu và trách nhiệm xã hội. Tác phẩm đặt ra câu hỏi liệu mục tiêu cá nhân có giúp chúng ta sống có ích và gắn kết hơn với người khác hay không."
+        },
+        {
+          "title": "Quan tâm xã hội: Thách thức đối với nhân loại — Der Sinn des Lebens / Social Interest: A Challenge to Mankind",
+          "year": "1933 (bản gốc tiếng Đức)",
+          "summary": "Tác phẩm phát triển quan niệm rằng ý nghĩa cuộc sống không thể tách khỏi sự hợp tác và đóng góp cho cộng đồng. Nó nhấn mạnh quan điểm đạo đức–xã hội trong lý thuyết Adlerian: phát triển bản thân không chỉ là chiến thắng người khác mà còn là học cách sống cùng người khác."
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "freud",
+          "targetName": "Sigmund Freud",
+          "type": "rival",
+          "labels": "Đồng nghiệp cũ; Bất đồng lý thuyết",
+          "detail": "Freud mời Adler tham gia nhóm thảo luận năm 1902, và Adler sau đó giữ vai trò chủ tịch Vienna Psychoanalytic Society. Hai người ngày càng bất đồng về vai trò của tính dục, động lực hành vi và cách giải thích triệu chứng tâm lý. Năm 1911, Adler rời hội cùng một nhóm đồng nghiệp để phát triển trường phái riêng. Quan hệ này phản ánh sự phân hóa lý thuyết trong lịch sử phân tâm học hơn là một cuộc đối đầu cá nhân đơn thuần."
+        },
+        {
+          "targetId": "frankl",
+          "targetName": "Viktor Frankl",
+          "type": "ally",
+          "labels": "Người cùng thời; ảnh hưởng trí thức có giới hạn",
+          "detail": "Frankl là nhà tâm thần học người Áo, sáng lập liệu pháp ý nghĩa (logotherapy). Ông từng tiếp xúc với giới tâm lý học Vienna và chịu ảnh hưởng từ nhiều truyền thống tâm lý học, trong đó có những cuộc thảo luận về mục đích sống và ý nghĩa cá nhân. Tuy nhiên, không nên mô tả Frankl đơn giản là học trò trực tiếp hoặc người kế tục Adler: Frankl phát triển một hệ thống trị liệu riêng, có nền tảng triết học và lý thuyết khác biệt. Điểm giao nhau nổi bật nằm ở việc cả hai đều coi định hướng sống và ý nghĩa là những yếu tố quan trọng khi hiểu con người."
+        }
+      ],
+      "funFact": "Adler đưa tâm lý học đến trường học trước khi “tâm lý học học đường” trở thành một lĩnh vực phổ biến.",
+      "funFacts": [],
+      "modernPersona": "",
+      "critiques": [
+        "Thứ tự sinh chưa đủ sức dự đoán tính cách: Nghiên cứu hiện đại quy mô lớn của Rohrer, Egloff và Schmukle (2015) không tìm thấy ảnh hưởng đáng kể, nhất quán của thứ tự sinh lên năm đặc điểm tính cách Big Five. Vì vậy, các mô tả như “con cả luôn nghiêm túc” hay “con út luôn nổi loạn” không nên được xem là kết luận khoa học đã được xác lập.",
+        "Một số khái niệm khó kiểm định trực tiếp: Các khái niệm như mục đích hư cấu, phong cách sống và khát vọng vượt trội có giá trị diễn giải, nhưng một số cách định nghĩa cổ điển còn rộng và khó chuyển thành biến số đo lường rõ ràng. Nếu không được vận hành hóa cẩn thận, chúng có thể dẫn đến việc giải thích hành vi sau khi sự việc đã xảy ra mà khó đưa ra dự đoán có thể bác bỏ.",
+        "Nguy cơ diễn giải quá mức từ tuổi thơ: Adler nhấn mạnh những trải nghiệm sớm, nhưng không nên dùng lý thuyết của ông để kết luận rằng một sự kiện thời thơ ấu tất yếu tạo ra một kiểu tính cách ở tuổi trưởng thành. Sự phát triển tâm lý chịu ảnh hưởng từ nhiều yếu tố, bao gồm khí chất, quan hệ, môi trường và những trải nghiệm về sau.",
+        "Di sản lịch sử không đồng nghĩa với bằng chứng hiệu quả: Việc Adler có ảnh hưởng đến trị liệu và giáo dục không tự động chứng minh mọi kỹ thuật Adlerian đều có hiệu quả như nhau. Những can thiệp cụ thể cần được đánh giá bằng nghiên cứu thực nghiệm phù hợp, thay vì chỉ dựa vào sức hấp dẫn của lý thuyết hoặc sự thành công trong một số trường hợp."
+      ],
+      "references": [
+        "Adler, A. (1927). Understanding human nature (W. B. Wolfe, Trans.). Greenberg.",
+        "Adler, A. (1929). The science of living. Garden City Publishing Company.",
+        "Adler, A. (1931). What life should mean to you. Little, Brown, and Company.",
+        "Ansbacher, H. L., & Ansbacher, R. R. (Eds.). (1956). The individual psychology of Alfred Adler: A systematic presentation in selections from his writings. Basic Books.",
+        "Hoffman, E. (1994). The drive for self: Alfred Adler and the founding of individual psychology. Addison-Wesley.",
+        "Rohrer, J. M., Egloff, B., & Schmukle, S. C. (2015). Examining the effects of birth order on personality. Proceedings of the National Academy of Sciences, 112(46), 14224–14229. https://doi.org/10.1073/pnas.1506451112",
+        "University of Vienna. (n.d.). Alfred Adler. https://geschichte.univie.ac.at/en/node/27765"
+      ],
+      "relatedPosts": [
+        "tam-ly-hoc-ca-nhan-alfred-adler"
+      ]
     }
   ]
 }
