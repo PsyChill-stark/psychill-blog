@@ -158,56 +158,152 @@
       "id": "jung",
       "code": "JUNG",
       "era": "1875 – 1961",
-      "birthDate": "",
-      "deathDate": "",
-      "origin": "",
-      "occupation": "",
+      "birthDate": "26/07/1875",
+      "deathDate": "06/06/1961",
+      "origin": "Kesswil, bang Thurgau, Thụy Sĩ",
+      "occupation": "Bác sĩ tâm thần (psychiatrist), nhà tâm lý học, nhà lý thuyết tâm lý học, người sáng lập Tâm lý học phân tích (Analytical Psychology)",
       "school": "Tâm lý học phân tích",
       "patch": "STARTER",
       "avatar": "",
       "featuredOnCover": true,
       "quote": "Đặc quyền của cả một đời người là trở thành chính con người thật của bạn.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Bác sĩ tâm thần người Thụy Sĩ, người sáng lập Tâm lý học phân tích. Khám phá thế giới nguyên mẫu, biểu tượng và hành trình cá nhân hóa. Bạn có thể cập nhật thêm tại đây.",
+      "bio": "Bác sĩ tâm thần người Thụy Sĩ, người sáng lập Tâm lý học phân tích. Khám phá thế giới nguyên mẫu, biểu tượng và hành trình cá nhân hóa.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Vô thức tập thể",
-          "desc": "[Placeholder] Kết nối những mô thức biểu tượng chung xuất hiện xuyên văn hóa."
+          "desc": "Kết nối những mô thức biểu tượng chung xuất hiện xuyên văn hóa."
         },
         {
           "key": "Q",
           "name": "Đối diện cái bóng (Shadow)",
-          "desc": "[Placeholder] Làm bạn với phần tính cách thường bị cất kỹ hoặc chối bỏ."
+          "desc": "Làm bạn với phần tính cách thường bị cất kỹ hoặc chối bỏ."
         },
         {
           "key": "W",
           "name": "Chiếc mặt nạ (Persona)",
-          "desc": "[Placeholder] Phân biệt vai diễn xã hội với bản chất sâu bên trong."
+          "desc": "Phân biệt vai diễn xã hội với bản chất sâu bên trong."
         },
         {
           "key": "E",
           "name": "Cá nhân hóa (Individuation)",
-          "desc": "[Placeholder] Hành trình hợp nhất các mảnh ghép để sống trọn vẹn hơn."
+          "desc": "Hành trình hợp nhất các mảnh ghép để sống trọn vẹn hơn."
+        },
+        {
+          "key": "R",
+          "name": "Nguyên mẫu (Archetypes)",
+          "desc": "Những khuôn mẫu tâm lý nền tảng mà Jung cho rằng định hình cách con người trải nghiệm và tổ chức ý nghĩa."
         }
       ],
-      "bioSections": [],
-      "timeline": [],
-      "notableWorks": [],
-      "relationships": [],
-      "funFact": "[Placeholder] Thuật ngữ 'hướng nội' (Introvert) và 'hướng ngoại' (Extrovert) được Jung phổ biến rộng rãi từ tác phẩm Psychological Types (1921).",
+      "bioSections": [
+        {
+          "title": "1. Xuất thân và thời niên thiếu",
+          "content": "Carl Gustav Jung sinh ngày 26 tháng 7 năm 1875 tại Kesswil, một ngôi làng ven hồ Constance thuộc bang Thurgau, Thụy Sĩ. Cha ông, Paul Achilles Jung, là mục sư của Giáo hội Tin Lành Cải cách Thụy Sĩ; mẹ ông, Emilie Preiswerk Jung, xuất thân từ một gia đình có truyền thống tôn giáo.\n\nJung lớn lên trong môi trường mà tôn giáo, những câu hỏi về đức tin và đời sống nội tâm có vị trí đáng kể. Ông sớm quan tâm đến giấc mơ, biểu tượng và những trải nghiệm mà bản thân khó diễn đạt bằng ngôn ngữ thông thường. Trong hồi ký, Jung kể rằng ông cảm thấy mình có những khía cạnh bản thân rất khác nhau, một trải nghiệm sau này được ông nhìn lại qua lăng kính lý thuyết tâm lý.\n\nTuy nhiên, cần phân biệt hồi ký tự thuật với hồ sơ lịch sử độc lập. Những trải nghiệm thời thơ ấu có ý nghĩa lớn trong cách Jung giải thích cuộc đời mình, nhưng không nên mặc nhiên xem chúng là bằng chứng xác nhận các khái niệm ông phát triển khi trưởng thành.\n\nNăm 1895, Jung vào học y khoa tại Đại học Basel. Ông quan tâm đến nhiều lĩnh vực, từ khoa học tự nhiên và triết học đến tôn giáo và các hiện tượng tâm linh. Năm 1900, ông hoàn thành chương trình y khoa và lựa chọn chuyên ngành tâm thần học — một quyết định đưa ông đến với công việc nghiên cứu tâm trí trong môi trường bệnh viện."
+        },
+        {
+          "title": "2. Từ bác sĩ tâm thần tại Burghölzli đến cộng sự của Freud",
+          "content": "Cuối năm 1900, Jung bắt đầu làm việc tại Bệnh viện Tâm thần Burghölzli thuộc Đại học Zürich dưới sự lãnh đạo của bác sĩ tâm thần Eugen Bleuler. Tại đây, ông tham gia nghiên cứu các bệnh lý tâm thần và phát triển những phương pháp thực nghiệm để tìm hiểu các liên tưởng ngôn ngữ.\n\nMột hướng nghiên cứu quan trọng của Jung là trắc nghiệm liên tưởng từ (Word Association Test). Người tham gia được yêu cầu phản hồi nhanh với các từ kích thích; những phản ứng chậm, ngập ngừng hoặc có biểu hiện cảm xúc bất thường được Jung và cộng sự xem là manh mối cho các complexes — những nhóm liên tưởng có gắn kết cảm xúc mạnh. Công trình này giúp Jung được chú ý trong giới tâm thần học châu Âu.\n\nNăm 1906, Jung bắt đầu trao đổi thư từ với Sigmund Freud; hai người gặp trực tiếp vào năm 1907 và nhanh chóng xây dựng quan hệ cộng tác chặt chẽ. Jung ủng hộ nhiều ý tưởng của Phân tâm học, góp phần đưa phương pháp này vào môi trường tâm thần học và trở thành chủ tịch đầu tiên của Hiệp hội Phân tâm học Quốc tế vào năm 1910, chính thức đảm nhiệm chức vụ từ năm 1911.\n\nDù từng được xem là người có khả năng kế nhiệm Freud, Jung dần bất đồng với ông về bản chất của libido, vai trò của tính dục và cách giải thích biểu tượng. Jung không muốn giới hạn libido trong năng lượng tính dục, còn Freud lo ngại rằng cách mở rộng này làm suy yếu nền tảng của Phân tâm học. Sự rạn nứt ngày càng rõ trong giai đoạn 1912–1913, khiến hai người chấm dứt quan hệ cộng tác."
+        },
+        {
+          "title": "3. Khủng hoảng tinh thần và sự ra đời của Tâm lý học phân tích",
+          "content": "Sau khi chia tay Freud, Jung trải qua một giai đoạn bất ổn nội tâm mà ông mô tả trong các hồi ký và ghi chép cá nhân. Từ năm 1913, ông ghi lại những giấc mơ, hình ảnh tưởng tượng và trải nghiệm nội tâm sống động trong các cuốn sổ mà về sau được biết đến với tên Black Books.\n\nJung chủ động đối diện với những hình ảnh này thông qua một quá trình ông gọi là active imagination — tưởng tượng chủ động. Ông ghi chép, đối thoại với các hình tượng xuất hiện trong trí tưởng tượng và chuyển nhiều nội dung thành tranh vẽ, văn bản cùng các hình thức biểu tượng. Quá trình đó góp phần hình thành bản thảo có tên Liber Novus, thường được gọi là The Red Book.\n\nĐiều đáng chú ý là Jung không công bố cuốn sách này trong thời gian dài. Tác phẩm được hoàn thiện không trọn vẹn và chỉ xuất bản rộng rãi vào năm 2009, gần nửa thế kỷ sau khi ông qua đời. Nhờ bản thảo gốc, giới nghiên cứu có thêm tư liệu để tìm hiểu mối liên hệ giữa trải nghiệm cá nhân của Jung và sự phát triển các ý tưởng về biểu tượng, vô thức và cá thể hóa.\n\nTrong những thập niên tiếp theo, Jung phát triển Tâm lý học phân tích (Analytical Psychology) như một hệ thống riêng, bao gồm các khái niệm về vô thức tập thể, nguyên mẫu, kiểu tâm lý và cá thể hóa. Đây không chỉ là một sự điều chỉnh Phân tâm học của Freud, mà là nỗ lực xây dựng một cách tiếp cận rộng hơn đối với đời sống tâm lý, trong đó các biểu tượng và trải nghiệm văn hóa có vai trò quan trọng.\n\nDù vậy, những trải nghiệm nội tâm của Jung không nên được dùng để tự động kết luận ông mắc một rối loạn tâm thần cụ thể. Các tư liệu lịch sử cho thấy một giai đoạn sáng tác và tự khảo sát tâm lý mãnh liệt, nhưng không đủ để đưa ra chẩn đoán hồi cứu chắc chắn."
+        },
+        {
+          "title": "4. Quan điểm cốt lõi và hành trình nghiên cứu văn hóa – biểu tượng thế giới",
+          "content": "Jung cho rằng tâm trí cần được hiểu không chỉ thông qua những trải nghiệm cá nhân mà còn thông qua các hình tượng, mô-típ và biểu tượng xuất hiện trong văn hóa. Từ đó, ông đề xuất khái niệm vô thức tập thể và nguyên mẫu, đồng thời nghiên cứu thần thoại, tôn giáo, giả kim thuật và các truyền thống triết học phương Đông.\n\nKhác với Freud, Jung không xem tôn giáo chỉ như một hiện tượng cần được giải thích bằng xung đột hoặc ham muốn tâm lý. Ông quan tâm đến chức năng tâm lý của trải nghiệm tôn giáo và cách các biểu tượng thiêng liêng có thể giúp con người tổ chức ý nghĩa, đối diện với khủng hoảng và hiểu về bản thân.\n\nMột trong những hướng nghiên cứu đáng chú ý của Jung là giả kim thuật châu Âu. Ông diễn giải các hình ảnh và quá trình giả kim như những biểu tượng có thể tương ứng với sự biến đổi tâm lý, đặc biệt là quá trình cá thể hóa. Cách đọc này có ảnh hưởng đến lịch sử tư tưởng và nghiên cứu biểu tượng, nhưng không có nghĩa các nhà giả kim thực sự đang mô tả những cơ chế tâm lý theo nghĩa khoa học hiện đại.\n\nJung cũng quan tâm đến các truyền thống như Kinh Dịch, Phật giáo và Đạo giáo. Ông tìm cách đặt những hệ thống biểu tượng khác nhau vào cuộc đối thoại với tâm lý học phương Tây. Tuy nhiên, các cách diễn giải của ông đôi khi bị phê bình vì khái quát hóa những nền văn hóa khác biệt hoặc đọc chúng qua khung lý thuyết của chính mình.\n\nNăm 1952, Jung công bố công trình về đồng bộ tính, đề xuất rằng một số sự kiện có thể được trải nghiệm như có mối liên hệ ý nghĩa dù không có quan hệ nhân quả thông thường. Ông thảo luận chủ đề này với nhà vật lý Wolfgang Pauli, người quan tâm đến các vấn đề nền tảng của vật lý lượng tử. Cuộc đối thoại này là một trường hợp đặc biệt trong lịch sử tư tưởng liên ngành, nhưng không chứng minh rằng vật lý lượng tử xác nhận các khẳng định của Jung về đồng bộ tính."
+        },
+        {
+          "title": "5. Tính cách và đời sống cá nhân",
+          "content": "Năm 1903, Jung kết hôn với Emma Rauschenbach, người xuất thân từ một gia đình công nghiệp giàu có ở Thụy Sĩ. Hai người có năm người con và duy trì quan hệ gia đình trong nhiều thập niên. Emma không chỉ là bạn đời mà còn quan tâm đến tâm lý học phân tích, tham gia các hoạt động học thuật và về sau phát triển nghiên cứu riêng về huyền thoại Chén Thánh.\n\nĐời sống tình cảm của Jung phức tạp hơn hình ảnh một nhà khoa học trầm tư thường thấy trong các bức chân dung. Toni Wolff, ban đầu là người đến tìm Jung để được phân tích, sau đó trở thành cộng sự quan trọng và có quan hệ tình cảm lâu dài với ông. Mối quan hệ này diễn ra trong bối cảnh Jung vẫn duy trì gia đình với Emma, tạo nên một tình thế cá nhân gây tranh luận về ranh giới giữa vai trò trị liệu, cộng tác và đời sống riêng.\n\nJung có nhiều sở thích vượt ra ngoài công việc lâm sàng. Ông thích vẽ, nghiên cứu biểu tượng, sưu tầm tư liệu và tham gia các chuyến đi khảo sát văn hóa. Ông còn tự tay xây dựng một tháp đá ở Bollingen bên hồ Zürich, nơi ông dành thời gian suy ngẫm và làm việc. Tuy nhiên, tháp Bollingen chỉ là một phần trong đời sống của ông; điều đáng chú ý hơn là cách Jung kết hợp hoạt động sáng tạo, nghiên cứu và tự quan sát trong quá trình phát triển lý thuyết.\n\nJung qua đời ngày 6 tháng 6 năm 1961 tại Küsnacht, gần Zürich, ở tuổi 85. Sau khi ông mất, nhiều bản thảo, thư từ và tài liệu cá nhân tiếp tục được biên tập và xuất bản, giúp giới nghiên cứu hiểu rõ hơn về quá trình hình thành Tâm lý học phân tích."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1875",
+          "event": "Sinh ngày 26 tháng 7 tại Kesswil, trong gia đình có truyền thống mục sư Tin Lành Cải cách."
+        },
+        {
+          "year": "1900",
+          "event": "Gia nhập bệnh viện tâm thần ở Zürich, nghiên cứu các liên tưởng từ ngữ và những phức cảm gắn với cảm xúc."
+        },
+        {
+          "year": "1907",
+          "event": "Bắt đầu giai đoạn cộng tác thân thiết với người sáng lập Phân tâm học."
+        },
+        {
+          "year": "1910 - 1911",
+          "event": "Đảm nhiệm vai trò chủ tịch đầu tiên, góp phần mở rộng ảnh hưởng của phong trào Phân tâm học."
+        },
+        {
+          "year": "1913",
+          "event": "Chấm dứt quan hệ cộng tác và bắt đầu giai đoạn tự khảo sát nội tâm sâu sắc, đặt nền móng cho hướng lý thuyết riêng."
+        },
+        {
+          "year": "1921",
+          "event": "Hệ thống hóa các kiểu tâm lý, bao gồm hướng nội, hướng ngoại và các chức năng tâm lý."
+        },
+        {
+          "year": "1952",
+          "event": "Phát triển khái niệm synchronicity và đối thoại liên ngành với nhà vật lý Wolfgang Pauli."
+        },
+        {
+          "year": "1961",
+          "event": "Jung mất ngày 6 tháng 6, để lại hệ thống Tâm lý học phân tích và một kho tư liệu nghiên cứu đồ sộ."
+        }
+      ],
+      "notableWorks": [
+        {
+          "title": "Các kiểu tâm lý (Psychological Types)",
+          "year": "1921",
+          "summary": "Jung xây dựng hệ thống phân loại khuynh hướng tâm lý, nổi bật là hướng nội (introversion) và hướng ngoại (extraversion), cùng các chức năng tư duy, cảm xúc, cảm giác và trực giác. Tác phẩm ảnh hưởng đến nhiều mô hình phân loại tính cách về sau, trong đó có Myers–Briggs Type Indicator (MBTI), nhưng không đồng nghĩa với việc Jung đã xây dựng MBTI hay xác nhận độ tin cậy của công cụ này."
+        },
+        {
+          "title": "Hai tiểu luận về Tâm lý học phân tích (Two Essays on Analytical Psychology)",
+          "year": "1917 và 1928 (các phiên bản được sửa đổi, mở rộng)",
+          "summary": "Tập hợp các bài viết quan trọng về quan hệ giữa ý thức, vô thức cá nhân và vô thức tập thể, đồng thời phát triển quan điểm của Jung về quá trình biến đổi tâm lý. Tác phẩm cho thấy sự chuyển dịch từ cách giải thích thiên về xung đột cá nhân sang một mô hình chú trọng hơn đến biểu tượng và sự phát triển của toàn bộ nhân cách."
+        },
+        {
+          "title": "Các nguyên mẫu và vô thức tập thể (The Archetypes and the Collective Unconscious)",
+          "year": "1959",
+          "summary": "Trình bày những ý tưởng quan trọng nhất của Jung về nguyên mẫu và vô thức tập thể. Ông sử dụng thần thoại, tôn giáo, giấc mơ và các hình tượng văn hóa để minh họa những mô-típ tâm lý mà ông cho là có tính phổ quát. Đây là nguồn tham khảo trung tâm khi nghiên cứu Tâm lý học phân tích, nhưng các khẳng định về nguyên mẫu như cấu trúc bẩm sinh vẫn gây tranh luận khoa học."
+        },
+        {
+          "title": "Aion: Nghiên cứu về hiện tượng học của Bản Ngã (Aion: Researches into the Phenomenology of the Self)",
+          "year": "1951",
+          "summary": "Jung nghiên cứu biểu tượng của Self — thường được dịch là Bản Ngã hay Cái Toàn Thể — cùng các chủ đề về Shadow, hình ảnh Kitô giáo và những mô-típ văn hóa – tôn giáo. Tác phẩm cho thấy cách ông sử dụng biểu tượng lịch sử để giải thích những tiến trình tâm lý sâu hơn, đồng thời cũng minh họa sự khó khăn khi kiểm chứng độc lập nhiều cách diễn giải của mình."
+        },
+        {
+          "title": "Sách Đỏ (The Red Book: Liber Novus)",
+          "year": "2009 (xuất bản lần đầu sau khi Jung qua đời)",
+          "summary": "Tác phẩm kết hợp ghi chép nội tâm, văn bản viết tay, hình ảnh và các biểu tượng do Jung sáng tạo trong giai đoạn khủng hoảng và tự khảo sát tâm lý, chủ yếu từ năm 1913 đến 1916. Sách cung cấp tư liệu đặc biệt quan trọng để nghiên cứu sự hình thành tư tưởng Jung, nhưng không phải một công trình thực nghiệm hay sách giáo khoa lâm sàng."
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "freud",
+          "targetName": "Sigmund Freud",
+          "type": "rival",
+          "labels": "Cộng sự cũ, Thầy - Trò, Bất đồng lý thuyết",
+          "detail": "Jung bắt đầu trao đổi thư từ với Freud năm 1906 và gặp ông lần đầu vào năm 1907; hai người nhanh chóng trở thành những nhân vật chủ chốt của phong trào Phân tâm học. Freud từng xem Jung là người có thể giúp đưa Phân tâm học vượt ra ngoài phạm vi Vienna, còn Jung coi các công trình của Freud là bước đột phá trong nghiên cứu tâm trí. Tuy nhiên, họ bất đồng về vai trò của libido, tính dục và cách diễn giải biểu tượng, dẫn đến sự chia tay vào khoảng năm 1913. Sau đó, Jung phát triển Tâm lý học phân tích, trong khi Freud tiếp tục xây dựng trường phái Phân tâm học của mình."
+        }
+      ],
+      "funFact": "Thuật ngữ 'hướng nội' (Introvert) và 'hướng ngoại' (Extrovert) được Jung phổ biến rộng rãi từ tác phẩm Psychological Types (1921).",
       "funFacts": [],
       "modernPersona": "",
-      "critiques": [],
+      "critiques": [
+        "Khó kiểm chứng giả thuyết về nguyên mẫu và vô thức tập thể\n\nJung đưa ra những khẳng định rộng về các khuôn mẫu tâm lý có tính phổ quát và nguồn gốc bẩm sinh. Tuy nhiên, sự xuất hiện của những hình tượng tương tự trong nhiều nền văn hóa không tự động chứng minh chúng bắt nguồn từ một cấu trúc tâm lý di truyền chung; ảnh hưởng của học tập, truyền bá văn hóa và những hoàn cảnh xã hội tương tự cũng cần được xem xét. Các nhà nghiên cứu hiện nay vẫn tranh luận về cách định nghĩa và kiểm tra khái niệm nguyên mẫu bằng phương pháp thực nghiệm.",
+        "Đồng bộ tính không phải một cơ chế nhân quả đã được xác nhận\n\nNhững sự trùng hợp có ý nghĩa chủ quan có thể rất đáng nhớ, nhưng con người cũng có xu hướng chú ý đến sự kiện nổi bật, tìm kiếm mô hình và bỏ qua những lần không có sự trùng hợp. Chưa có cơ sở đủ mạnh để xem đồng bộ tính là một cơ chế khách quan nối các sự kiện không có quan hệ nhân quả. Việc Jung trao đổi với Pauli cũng không biến khái niệm này thành một hệ quả được vật lý lượng tử xác nhận.",
+        "Một số quan điểm về giới mang tính lịch sử\n\nCách Jung mô tả Anima và Animus gắn với những giả định nhị nguyên về nam tính và nữ tính. Những giả định này không phản ánh đầy đủ sự đa dạng giới, bản sắc và trải nghiệm tâm lý của con người hiện đại. Các cách tiếp cận đương đại cần xem xét giới trong tương tác với bối cảnh văn hóa, xã hội và trải nghiệm cá nhân thay vì áp đặt một khuôn mẫu cố định.",
+        "Nguy cơ diễn giải biểu tượng quá linh hoạt\n\nMột hình ảnh trong giấc mơ có thể được giải thích theo nhiều cách khác nhau. Nếu không có tiêu chí độc lập để phân biệt diễn giải phù hợp với diễn giải không phù hợp, nhà phân tích có thể vô tình đưa những giả định của mình vào câu chuyện của thân chủ. Vì vậy, diễn giải Jungian nên được sử dụng như giả thuyết cần trao đổi và kiểm tra, không phải kết luận chắc chắn về vô thức của một người.",
+        "Bằng chứng về hiệu quả trị liệu cần được đánh giá riêng\n\nKhông nên suy ra rằng trị liệu Jungian hiệu quả chỉ vì lý thuyết có ảnh hưởng hoặc được nhiều người thấy hấp dẫn. Nghiên cứu về trị liệu tâm lý phân tích Jungian còn cần các thiết kế thực nghiệm đủ mạnh, mẫu nghiên cứu phù hợp và đánh giá kết quả độc lập. Đồng thời, thiếu bằng chứng cho một số giả thuyết về nguyên mẫu không đồng nghĩa mọi hình thức trị liệu dựa trên truyền thống Jungian đều vô hiệu."
+      ],
       "references": [
         "Jung, C. G. (1921). Psychological Types.",
-        "Jung, C. G. (1964). Man and His Symbols.",
-        "[Thêm tài liệu tham khảo của bạn tại đây]"
+        "Jung, C. G. (1964). Man and His Symbols."
       ],
-      "relatedPosts": [
-        "tu-chiec-ghe-dai-den-chiec-bong"
-      ]
+      "relatedPosts": []
     },
     {
       "name": "John B. Watson",
