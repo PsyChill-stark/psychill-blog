@@ -320,35 +320,35 @@
       "featuredOnCover": true,
       "quote": "Hành vi không phải bí ẩn vô hình; nó là phản hồi có thể quan sát và rèn luyện.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà tâm lý học người Mỹ, gương mặt tiêu biểu khởi xướng Chủ nghĩa hành vi (Behaviorism). Tập trung vào những yếu tố đo lường được từ môi trường và thói quen.",
+      "bio": "Nhà tâm lý học người Mỹ, gương mặt tiêu biểu khởi xướng Chủ nghĩa hành vi (Behaviorism). Tập trung vào những yếu tố đo lường được từ môi trường và thói quen.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Quan sát thực nghiệm",
-          "desc": "[Placeholder] Tập trung vào dữ liệu hành vi cụ thể thay vì suy đoán mơ hồ."
+          "desc": "Tập trung vào dữ liệu hành vi cụ thể thay vì suy đoán mơ hồ."
         },
         {
           "key": "Q",
           "name": "Kích thích – Phản hồi (S-R)",
-          "desc": "[Placeholder] Lần dấu tín hiệu môi trường đang kích hoạt một phản xạ quen thuộc."
+          "desc": "Lần dấu tín hiệu môi trường đang kích hoạt một phản xạ quen thuộc."
         },
         {
           "key": "W",
           "name": "Điều kiện hóa",
-          "desc": "[Placeholder] Xây dựng hoặc tháo gỡ liên kết giữa bối cảnh và hành vi."
+          "desc": "Xây dựng hoặc tháo gỡ liên kết giữa bối cảnh và hành vi."
         },
         {
           "key": "E",
           "name": "Thiết kế môi trường",
-          "desc": "[Placeholder] Thay đổi bố trí không gian để hành vi tốt trở nên dễ làm hơn."
+          "desc": "Thay đổi bố trí không gian để hành vi tốt trở nên dễ làm hơn."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Sau khi rời giảng đường đại học, Watson từng bước vào ngành quảng cáo và áp dụng nguyên lý hành vi vào các chiến dịch truyền thông kinh điển.",
+      "funFact": "Sau khi rời giảng đường đại học, Watson từng bước vào ngành quảng cáo và áp dụng nguyên lý hành vi vào các chiến dịch truyền thông kinh điển.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -374,35 +374,35 @@
       "featuredOnCover": true,
       "quote": "Nếu suy nghĩ của ta bóp méo thực tế, cảm xúc cũng sẽ phản chiếu đúng vết méo đó.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Bác sĩ tâm thần người Mỹ, cha đẻ của Liệu pháp nhận thức (CT) và là nền tảng lớn của CBT hiện đại. Chuyên gia gỡ rối overthinking bằng tư duy kiểm chứng.",
+      "bio": "Bác sĩ tâm thần người Mỹ, cha đẻ của Liệu pháp nhận thức (CT) và là nền tảng lớn của CBT hiện đại. Chuyên gia gỡ rối overthinking bằng tư duy kiểm chứng.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Mô hình nhận thức",
-          "desc": "[Placeholder] Kết nối bộ ba Suy nghĩ – Cảm xúc – Hành vi trong từng tình huống."
+          "desc": "Kết nối bộ ba Suy nghĩ – Cảm xúc – Hành vi trong từng tình huống."
         },
         {
           "key": "Q",
           "name": "Bắt suy nghĩ tự động",
-          "desc": "[Placeholder] Chụp lại những câu tự thoại vụt qua khi tâm trạng chùng xuống."
+          "desc": "Chụp lại những câu tự thoại vụt qua khi tâm trạng chùng xuống."
         },
         {
           "key": "W",
           "name": "Soi bẫy tư duy",
-          "desc": "[Placeholder] Phát hiện thảm họa hóa, trắng–đen, đọc suy nghĩ và khái quát hóa."
+          "desc": "Phát hiện thảm họa hóa, trắng–đen, đọc suy nghĩ và khái quát hóa."
         },
         {
           "key": "E",
           "name": "Tái cấu trúc nhận thức",
-          "desc": "[Placeholder] Viết lại góc nhìn cân bằng và có bằng chứng thực tế hơn."
+          "desc": "Viết lại góc nhìn cân bằng và có bằng chứng thực tế hơn."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Ban đầu Beck nghiên cứu phân tâm học, nhưng chính những kết quả không như dự đoán trong nghiên cứu về trầm cảm đã dẫn ông đến Liệu pháp nhận thức.",
+      "funFact": "Ban đầu Beck nghiên cứu phân tâm học, nhưng chính những kết quả không như dự đoán trong nghiên cứu về trầm cảm đã dẫn ông đến Liệu pháp nhận thức.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -411,9 +411,7 @@
         "Beck, J. S. (2020). Cognitive Behavior Therapy: Basics and Beyond.",
         "[Thêm tài liệu tham khảo của bạn tại đây]"
       ],
-      "relatedPosts": [
-        "ban-tin-khan-luc-1-gio-sang-cung-beck"
-      ]
+      "relatedPosts": []
     },
     {
       "name": "Carl Rogers",
@@ -430,35 +428,35 @@
       "featuredOnCover": true,
       "quote": "Khi tôi chấp nhận mình đúng như tôi đang là, thì tôi mới thật sự có thể thay đổi.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà tâm lý học người Mỹ, trụ cột của Tâm lý học nhân văn và phương pháp trị liệu thân chủ làm trung tâm. Mang đến không gian lắng nghe ấm áp, không phán xét.",
+      "bio": "Nhà tâm lý học người Mỹ, trụ cột của Tâm lý học nhân văn và phương pháp trị liệu thân chủ làm trung tâm. Mang đến không gian lắng nghe ấm áp, không phán xét.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Khuynh hướng hiện thực hóa",
-          "desc": "[Placeholder] Tin rằng mỗi người đều có sẵn động lực phát triển khi ở môi trường an toàn."
+          "desc": "Tin rằng mỗi người đều có sẵn động lực phát triển khi ở môi trường an toàn."
         },
         {
           "key": "Q",
           "name": "Chấp nhận vô điều kiện",
-          "desc": "[Placeholder] Tôn trọng giá trị con người tách rời khỏi thành tích nhất thời."
+          "desc": "Tôn trọng giá trị con người tách rời khỏi thành tích nhất thời."
         },
         {
           "key": "W",
           "name": "Thấu cảm chân thành",
-          "desc": "[Placeholder] Bước vào lăng kính của người đối diện mà không áp đặt lời khuyên."
+          "desc": "Bước vào lăng kính của người đối diện mà không áp đặt lời khuyên."
         },
         {
           "key": "E",
           "name": "Tính nhất quán (Congruence)",
-          "desc": "[Placeholder] Thu hẹp khoảng cách giữa cái tôi lý tưởng và cái tôi thực tại."
+          "desc": "Thu hẹp khoảng cách giữa cái tôi lý tưởng và cái tôi thực tại."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Rogers là một trong những nhà trị liệu tiên phong ghi âm (với sự đồng ý của thân chủ) các phiên tham vấn để nghiên cứu cách lắng nghe hiệu quả.",
+      "funFact": "Rogers là một trong những nhà trị liệu tiên phong ghi âm (với sự đồng ý của thân chủ) các phiên tham vấn để nghiên cứu cách lắng nghe hiệu quả.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -467,10 +465,7 @@
         "Rogers, C. R. (1980). A Way of Being.",
         "[Thêm tài liệu tham khảo của bạn tại đây]"
       ],
-      "relatedPosts": [
-        "recap-nckh-tu-trac-an-mua-do-an",
-        "workshop-01-mot-tach-tra-chiec-hop-cam-xuc"
-      ]
+      "relatedPosts": []
     },
     {
       "name": "Viktor Frankl",
@@ -487,35 +482,35 @@
       "featuredOnCover": true,
       "quote": "Người có lý do 'vì sao' để sống có thể đi qua hầu như mọi cách 'như thế nào'.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Bác sĩ tâm thần và thần kinh học người Áo, sáng lập Liệu pháp ý nghĩa (Logotherapy). Nhấn mạnh tự do lựa chọn thái độ và tìm kiếm giá trị giữa nghịch cảnh.",
+      "bio": "Bác sĩ tâm thần và thần kinh học người Áo, sáng lập Liệu pháp ý nghĩa (Logotherapy). Nhấn mạnh tự do lựa chọn thái độ và tìm kiếm giá trị giữa nghịch cảnh.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Ý chí hướng về ý nghĩa",
-          "desc": "[Placeholder] Coi tìm kiếm ý nghĩa sống là động lực cốt lõi của con người."
+          "desc": "Coi tìm kiếm ý nghĩa sống là động lực cốt lõi của con người."
         },
         {
           "key": "Q",
           "name": "Khoảng trống lựa chọn",
-          "desc": "[Placeholder] Tạo nhịp dừng giữa kích thích và phản ứng để chọn thái độ."
+          "desc": "Tạo nhịp dừng giữa kích thích và phản ứng để chọn thái độ."
         },
         {
           "key": "W",
           "name": "Ba cánh cửa ý nghĩa",
-          "desc": "[Placeholder] Qua công việc tạo giá trị, trải nghiệm/yêu thương, và thái độ trước nghịch cảnh."
+          "desc": "Qua công việc tạo giá trị, trải nghiệm/yêu thương, và thái độ trước nghịch cảnh."
         },
         {
           "key": "E",
           "name": "Ý định nghịch lý",
-          "desc": "[Placeholder] Dùng khiếu hài hước và góc nhìn đảo chiều để giảm áp lực lo âu."
+          "desc": "Dùng khiếu hài hước và góc nhìn đảo chiều để giảm áp lực lo âu."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Frankl từng mê leo núi suốt đời và vẫn còn giữ thói quen leo núi, lái máy bay nhỏ ở tuổi ngoài 60.",
+      "funFact": "Frankl từng mê leo núi suốt đời và vẫn còn giữ thói quen leo núi, lái máy bay nhỏ ở tuổi ngoài 60.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -524,10 +519,7 @@
         "Frankl, V. E. (1969). The Will to Meaning.",
         "[Thêm tài liệu tham khảo của bạn tại đây]"
       ],
-      "relatedPosts": [
-        "giai-ma-inside-out-va-game-cozy",
-        "sinh-hoat-tram-sac-y-nghia-frankl"
-      ]
+      "relatedPosts": []
     },
     {
       "name": "Erik Erikson",
@@ -544,35 +536,35 @@
       "featuredOnCover": false,
       "quote": "Bản sắc không phải là món quà nhận sẵn; đó là hành trình được vẽ qua từng giai đoạn sống.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà tâm lý học phát triển nổi tiếng với học thuyết 8 giai đoạn phát triển tâm lý xã hội suốt đời, từ sơ sinh đến tuổi xế chiều.",
+      "bio": "Nhà tâm lý học phát triển nổi tiếng với học thuyết 8 giai đoạn phát triển tâm lý xã hội suốt đời, từ sơ sinh đến tuổi xế chiều.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Bản đồ 8 giai đoạn",
-          "desc": "[Placeholder] Theo dõi những khủng hoảng đặc trưng mà mỗi độ tuổi cần đi qua."
+          "desc": "Theo dõi những khủng hoảng đặc trưng mà mỗi độ tuổi cần đi qua."
         },
         {
           "key": "Q",
           "name": "Bản sắc vs. Lẫn lộn vai trò",
-          "desc": "[Placeholder] Định vị 'mình là ai' trong giai đoạn thanh niên và đầu trưởng thành."
+          "desc": "Định vị 'mình là ai' trong giai đoạn thanh niên và đầu trưởng thành."
         },
         {
           "key": "W",
           "name": "Niềm tin cơ bản",
-          "desc": "[Placeholder] Hiểu cách cảm giác an toàn đầu đời ảnh hưởng đến quan hệ về sau."
+          "desc": "Hiểu cách cảm giác an toàn đầu đời ảnh hưởng đến quan hệ về sau."
         },
         {
           "key": "E",
           "name": "Tính sinh tạo (Generativity)",
-          "desc": "[Placeholder] Nuôi dưỡng mong muốn đóng góp và dìu dắt thế hệ tiếp theo."
+          "desc": "Nuôi dưỡng mong muốn đóng góp và dìu dắt thế hệ tiếp theo."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Erikson xuất thân là một họa sĩ vẽ chân dung và không có bằng cử nhân đại học truyền thống, nhưng vẫn trở thành giáo sư tại Harvard.",
+      "funFact": "Erikson xuất thân là một họa sĩ vẽ chân dung và không có bằng cử nhân đại học truyền thống, nhưng vẫn trở thành giáo sư tại Harvard.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -581,9 +573,7 @@
         "Erikson, E. H. (1968). Identity: Youth and Crisis.",
         "[Thêm tài liệu tham khảo của bạn tại đây]"
       ],
-      "relatedPosts": [
-        "sinh-hoat-tram-sac-y-nghia-frankl"
-      ]
+      "relatedPosts": []
     },
     {
       "name": "Anna Freud",
@@ -600,35 +590,35 @@
       "featuredOnCover": false,
       "quote": "Hiểu cơ chế tự vệ của tâm trí là bước đầu tiên để ta đối xử dịu dàng hơn với trẻ em và chính mình.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà phân tâm học trẻ em tiên phong, người hệ thống hóa toàn diện các cơ chế phòng vệ của Cái Tôi (Ego) và mở rộng phân tâm học sang lứa tuổi thiếu nhi.",
+      "bio": "Nhà phân tâm học trẻ em tiên phong, người hệ thống hóa toàn diện các cơ chế phòng vệ của Cái Tôi (Ego) và mở rộng phân tâm học sang lứa tuổi thiếu nhi.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Phân tâm học cái tôi",
-          "desc": "[Placeholder] Nhấn mạnh vai trò thích nghi và bảo vệ của Ego trước áp lực."
+          "desc": "Nhấn mạnh vai trò thích nghi và bảo vệ của Ego trước áp lực."
         },
         {
           "key": "Q",
           "name": "Danh mục phòng vệ",
-          "desc": "[Placeholder] Hệ thống hóa dồn nén, thoái lui, phản ứng ngược, thăng hoa..."
+          "desc": "Hệ thống hóa dồn nén, thoái lui, phản ứng ngược, thăng hoa..."
         },
         {
           "key": "W",
           "name": "Đọc ngôn ngữ trẻ nhỏ",
-          "desc": "[Placeholder] Hiểu thế giới nội tâm trẻ em qua tranh vẽ và trò chơi."
+          "desc": "Hiểu thế giới nội tâm trẻ em qua tranh vẽ và trò chơi."
         },
         {
           "key": "E",
           "name": "Đường phát triển",
-          "desc": "[Placeholder] Đánh giá mức độ trưởng thành theo từng khía cạnh cảm xúc – xã hội."
+          "desc": "Đánh giá mức độ trưởng thành theo từng khía cạnh cảm xúc – xã hội."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Trước khi trở thành nhà phân tâm học nổi tiếng, Anna Freud từng là một giáo viên tiểu học rất được học trò yêu mến tại Vienna.",
+      "funFact": "Trước khi trở thành nhà phân tâm học nổi tiếng, Anna Freud từng là một giáo viên tiểu học rất được học trò yêu mến tại Vienna.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -654,35 +644,35 @@
       "featuredOnCover": false,
       "quote": "Vô thức được cấu trúc giống như một ngôn ngữ.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà phân tâm học và bác sĩ tâm thần người Pháp, nổi bật với cách đọc lại Freud qua lăng kính ngôn ngữ học, triết học và cấu trúc luận.",
+      "bio": "Nhà phân tâm học và bác sĩ tâm thần người Pháp, nổi bật với cách đọc lại Freud qua lăng kính ngôn ngữ học, triết học và cấu trúc luận.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Ba cõi RSI",
-          "desc": "[Placeholder] Quan sát sự đan xen giữa Thực (Real), Tưởng tượng (Imaginary) và Biểu tượng (Symbolic)."
+          "desc": "Quan sát sự đan xen giữa Thực (Real), Tưởng tượng (Imaginary) và Biểu tượng (Symbolic)."
         },
         {
           "key": "Q",
           "name": "Giai đoạn gương",
-          "desc": "[Placeholder] Giải thích cách hình ảnh về 'cái tôi' được hình thành từ ánh nhìn phản chiếu."
+          "desc": "Giải thích cách hình ảnh về 'cái tôi' được hình thành từ ánh nhìn phản chiếu."
         },
         {
           "key": "W",
           "name": "Dấu hiệu & Ý nghĩa",
-          "desc": "[Placeholder] Lắng nghe các khoảng lặng, ẩn dụ và sự lặp lại trong lời nói."
+          "desc": "Lắng nghe các khoảng lặng, ẩn dụ và sự lặp lại trong lời nói."
         },
         {
           "key": "E",
           "name": "Khát khao của Người Khác",
-          "desc": "[Placeholder] Khám phá mong muốn được nhìn nhận ẩn sau các lựa chọn đời thường."
+          "desc": "Khám phá mong muốn được nhìn nhận ẩn sau các lựa chọn đời thường."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Các buổi hội thảo (Seminars) của Lacan tại Paris nổi tiếng đến mức thu hút cả triết gia, nhà văn, nghệ sĩ và sinh viên ngồi kín khán phòng.",
+      "funFact": "Các buổi hội thảo (Seminars) của Lacan tại Paris nổi tiếng đến mức thu hút cả triết gia, nhà văn, nghệ sĩ và sinh viên ngồi kín khán phòng.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -708,35 +698,35 @@
       "featuredOnCover": false,
       "quote": "Tất cả những gì ta thật sự có mặt để chạm vào đều nằm ở 'đây và lúc này'.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Bác sĩ tâm thần người Đức, đồng sáng lập Liệu pháp Gestalt. Đề cao nhận thức cơ thể, trải nghiệm trực tiếp ở hiện tại và sự trọn vẹn của cái toàn thể.",
+      "bio": "Bác sĩ tâm thần người Đức, đồng sáng lập Liệu pháp Gestalt. Đề cao nhận thức cơ thể, trải nghiệm trực tiếp ở hiện tại và sự trọn vẹn của cái toàn thể.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Ở đây và lúc này",
-          "desc": "[Placeholder] Đưa sự chú ý từ quá khứ/tương lai quay về cảm giác cơ thể hiện tại."
+          "desc": "Đưa sự chú ý từ quá khứ/tương lai quay về cảm giác cơ thể hiện tại."
         },
         {
           "key": "Q",
           "name": "Chiếc ghế trống",
-          "desc": "[Placeholder] Đối thoại với một phần của bản thân hoặc người chưa kịp nói lời chia sẻ."
+          "desc": "Đối thoại với một phần của bản thân hoặc người chưa kịp nói lời chia sẻ."
         },
         {
           "key": "W",
           "name": "Việc chưa hoàn tất",
-          "desc": "[Placeholder] Gọi tên những cảm xúc còn treo lơ lửng để khép lại trọn vẹn."
+          "desc": "Gọi tên những cảm xúc còn treo lơ lửng để khép lại trọn vẹn."
         },
         {
           "key": "E",
           "name": "Nhận biết trọn vẹn",
-          "desc": "[Placeholder] Quan sát giọng điệu, nhịp thở và tư thế như tín hiệu chân thật."
+          "desc": "Quan sát giọng điệu, nhịp thở và tư thế như tín hiệu chân thật."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Từ 'Gestalt' trong tiếng Đức có nghĩa gần với 'hình thái' hay 'tổng thể' — nhấn mạnh rằng cái toàn thể lớn hơn tổng các mảnh rời rạc.",
+      "funFact": "Từ 'Gestalt' trong tiếng Đức có nghĩa gần với 'hình thái' hay 'tổng thể' — nhấn mạnh rằng cái toàn thể lớn hơn tổng các mảnh rời rạc.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -764,35 +754,35 @@
       "featuredOnCover": false,
       "quote": "Mục tiêu chính của giáo dục là tạo nên những con người có khả năng làm điều mới.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà tâm lý học phát triển người Thụy Sĩ, nổi tiếng với 4 giai đoạn phát triển nhận thức ở trẻ em và cách con người tự kiến tạo tri thức về thế giới.",
+      "bio": "Nhà tâm lý học phát triển người Thụy Sĩ, nổi tiếng với 4 giai đoạn phát triển nhận thức ở trẻ em và cách con người tự kiến tạo tri thức về thế giới.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Lược đồ nhận thức (Schema)",
-          "desc": "[Placeholder] Những 'thư mục tư duy' giúp ta sắp xếp thông tin mới."
+          "desc": "Những 'thư mục tư duy' giúp ta sắp xếp thông tin mới."
         },
         {
           "key": "Q",
           "name": "Đồng hóa & Điều ứng",
-          "desc": "[Placeholder] Gộp kiến thức mới vào khung cũ, hoặc nâng cấp khung cũ khi cần."
+          "desc": "Gộp kiến thức mới vào khung cũ, hoặc nâng cấp khung cũ khi cần."
         },
         {
           "key": "W",
           "name": "4 giai đoạn nhận thức",
-          "desc": "[Placeholder] Từ cảm giác–vận động đến tư duy hình thức trừu tượng."
+          "desc": "Từ cảm giác–vận động đến tư duy hình thức trừu tượng."
         },
         {
           "key": "E",
           "name": "Cân bằng nhận thức",
-          "desc": "[Placeholder] Biến trạng thái bối rối khi gặp điều mới thành bước nhảy học hỏi."
+          "desc": "Biến trạng thái bối rối khi gặp điều mới thành bước nhảy học hỏi."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Piaget xuất bản bài báo khoa học đầu tiên từ khi mới 10 tuổi — về một con chim sẻ bạch tạng ông nhìn thấy trong công viên.",
+      "funFact": "Piaget xuất bản bài báo khoa học đầu tiên từ khi mới 10 tuổi — về một con chim sẻ bạch tạng ông nhìn thấy trong công viên.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -818,35 +808,35 @@
       "featuredOnCover": false,
       "quote": "Những gì trẻ làm được cùng người hỗ trợ hôm nay, ngày mai trẻ sẽ tự làm được.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà tâm lý học người Nga đặt nền móng cho thuyết văn hóa – xã hội về phát triển nhận thức, nhấn mạnh vai trò của ngôn ngữ và tương tác cộng đồng.",
+      "bio": "Nhà tâm lý học người Nga đặt nền móng cho thuyết văn hóa – xã hội về phát triển nhận thức, nhấn mạnh vai trò của ngôn ngữ và tương tác cộng đồng.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Học qua tương tác",
-          "desc": "[Placeholder] Nhấn mạnh văn hóa và giao tiếp là môi trường nuôi dưỡng tư duy."
+          "desc": "Nhấn mạnh văn hóa và giao tiếp là môi trường nuôi dưỡng tư duy."
         },
         {
           "key": "Q",
           "name": "Vùng phát triển gần (ZPD)",
-          "desc": "[Placeholder] Xác định khoảng thử thách vừa sức khi có người đồng hành."
+          "desc": "Xác định khoảng thử thách vừa sức khi có người đồng hành."
         },
         {
           "key": "W",
           "name": "Giàn giáo hỗ trợ (Scaffolding)",
-          "desc": "[Placeholder] Đỡ đúng lúc, rồi rút dần khi người học đã tự vững."
+          "desc": "Đỡ đúng lúc, rồi rút dần khi người học đã tự vững."
         },
         {
           "key": "E",
           "name": "Độc thoại nội tâm",
-          "desc": "[Placeholder] Chuyển ngôn ngữ bên ngoài thành giọng nói hướng dẫn bên trong."
+          "desc": "Chuyển ngôn ngữ bên ngoài thành giọng nói hướng dẫn bên trong."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Dù qua đời ở tuổi 37, khối lượng công trình Vygotsky để lại vẫn ảnh hưởng sâu rộng đến giáo dục học và thiết kế trò chơi học tập hiện đại.",
+      "funFact": "Dù qua đời ở tuổi 37, khối lượng công trình Vygotsky để lại vẫn ảnh hưởng sâu rộng đến giáo dục học và thiết kế trò chơi học tập hiện đại.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -872,35 +862,35 @@
       "featuredOnCover": false,
       "quote": "Người duy nhất bạn có thể thật sự điều khiển là chính mình.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Bác sĩ tâm thần người Mỹ, sáng lập Liệu pháp thực tại (Reality Therapy) và Thuyết lựa chọn (Choice Theory). Thực tế, rõ ràng, chú trọng trách nhiệm cá nhân và kết nối.",
+      "bio": "Bác sĩ tâm thần người Mỹ, sáng lập Liệu pháp thực tại (Reality Therapy) và Thuyết lựa chọn (Choice Theory). Thực tế, rõ ràng, chú trọng trách nhiệm cá nhân và kết nối.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "5 nhu cầu cơ bản",
-          "desc": "[Placeholder] Sinh tồn, yêu thương–thuộc về, năng lực, tự do và niềm vui."
+          "desc": "Sinh tồn, yêu thương–thuộc về, năng lực, tự do và niềm vui."
         },
         {
           "key": "Q",
           "name": "Thuyết lựa chọn",
-          "desc": "[Placeholder] Nhìn nhận hành vi như một lựa chọn nhằm đáp ứng nhu cầu hiện tại."
+          "desc": "Nhìn nhận hành vi như một lựa chọn nhằm đáp ứng nhu cầu hiện tại."
         },
         {
           "key": "W",
           "name": "Bộ câu hỏi WDEP",
-          "desc": "[Placeholder] Muốn gì (W) – Đang làm gì (D) – Tự đánh giá (E) – Kế hoạch (P)."
+          "desc": "Muốn gì (W) – Đang làm gì (D) – Tự đánh giá (E) – Kế hoạch (P)."
         },
         {
           "key": "E",
           "name": "Hành vi kết nối",
-          "desc": "[Placeholder] Thay thế đổ lỗi, cằn nhằn bằng lắng nghe, ủng hộ và tôn trọng."
+          "desc": "Thay thế đổ lỗi, cằn nhằn bằng lắng nghe, ủng hộ và tôn trọng."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Glasser từng áp dụng Reality Therapy vào cải tiến môi trường trường học thông qua khái niệm 'Quality School' khuyến khích học sinh tự chịu trách nhiệm.",
+      "funFact": "Glasser từng áp dụng Reality Therapy vào cải tiến môi trường trường học thông qua khái niệm 'Quality School' khuyến khích học sinh tự chịu trách nhiệm.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -909,9 +899,7 @@
         "Glasser, W. (1998). Choice Theory.",
         "[Thêm tài liệu tham khảo của bạn tại đây]"
       ],
-      "relatedPosts": [
-        "workshop-01-mot-tach-tra-chiec-hop-cam-xuc"
-      ]
+      "relatedPosts": []
     },
     {
       "name": "Martin Seligman",
@@ -928,35 +916,35 @@
       "featuredOnCover": false,
       "quote": "Tâm lý học không chỉ sửa chữa điều gãy vỡ, mà còn nuôi dưỡng những điều làm đời đáng sống.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Nhà tâm lý học người Mỹ, gương mặt dẫn dắt phong trào Tâm lý học tích cực hiện đại. Tập trung vào hạnh phúc bền vững, điểm mạnh tính cách và khả năng phục hồi.",
+      "bio": "Nhà tâm lý học người Mỹ, gương mặt dẫn dắt phong trào Tâm lý học tích cực hiện đại. Tập trung vào hạnh phúc bền vững, điểm mạnh tính cách và khả năng phục hồi.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Mô hình PERMA",
-          "desc": "[Placeholder] 5 trụ cột hưng thịnh: Cảm xúc tích cực, Gắn kết, Quan hệ, Ý nghĩa, Thành tựu."
+          "desc": "5 trụ cột hưng thịnh: Cảm xúc tích cực, Gắn kết, Quan hệ, Ý nghĩa, Thành tựu."
         },
         {
           "key": "Q",
           "name": "Bất lực tập nhiễm",
-          "desc": "[Placeholder] Nhận ra niềm tin 'mình không làm được gì' để tháo gỡ kịp thời."
+          "desc": "Nhận ra niềm tin 'mình không làm được gì' để tháo gỡ kịp thời."
         },
         {
           "key": "W",
           "name": "Lạc quan học được",
-          "desc": "[Placeholder] Kiểm tra phong cách giải thích sự kiện theo hướng thực tế hơn."
+          "desc": "Kiểm tra phong cách giải thích sự kiện theo hướng thực tế hơn."
         },
         {
           "key": "E",
           "name": "3 điều tốt mỗi ngày",
-          "desc": "[Placeholder] Rèn sự chú ý để ghi nhận những niềm vui nhỏ và nguyên nhân tạo nên chúng."
+          "desc": "Rèn sự chú ý để ghi nhận những niềm vui nhỏ và nguyên nhân tạo nên chúng."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Trước khi nổi tiếng với Tâm lý học tích cực, Seligman dành nhiều năm nghiên cứu về trầm cảm và cảm giác bất lực — chính hành trình đó thúc đẩy ông hỏi câu ngược lại: 'Điều gì khiến con người hạnh phúc?'",
+      "funFact": "Trước khi nổi tiếng với Tâm lý học tích cực, Seligman dành nhiều năm nghiên cứu về trầm cảm và cảm giác bất lực — chính hành trình đó thúc đẩy ông hỏi câu ngược lại: 'Điều gì khiến con người hạnh phúc?'",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
@@ -965,9 +953,7 @@
         "Seligman, M. E. P. (2002). Authentic Happiness.",
         "[Thêm tài liệu tham khảo của bạn tại đây]"
       ],
-      "relatedPosts": [
-        "recap-nckh-tu-trac-an-mua-do-an"
-      ]
+      "relatedPosts": []
     },
     {
       "name": "Murray Bowen",
@@ -984,35 +970,35 @@
       "featuredOnCover": false,
       "quote": "Không ai là một hòn đảo tách biệt; ta luôn nằm trong mạng lưới cảm xúc của cả gia đình.",
       "extraQuotes": [],
-      "bio": "[Placeholder] Bác sĩ tâm thần người Mỹ, người tiên phong xây dựng Lý thuyết hệ thống gia đình Bowen. Nhìn mỗi cá nhân trong bức tranh tương tác nhiều thế hệ.",
+      "bio": "Bác sĩ tâm thần người Mỹ, người tiên phong xây dựng Lý thuyết hệ thống gia đình Bowen. Nhìn mỗi cá nhân trong bức tranh tương tác nhiều thế hệ.",
       "keyConcepts": [],
       "skills": [
         {
           "key": "Nội tại",
           "name": "Hệ thống cảm xúc gia đình",
-          "desc": "[Placeholder] Quan sát cách lo âu và mô thức ứng xử lan truyền giữa các thành viên."
+          "desc": "Quan sát cách lo âu và mô thức ứng xử lan truyền giữa các thành viên."
         },
         {
           "key": "Q",
           "name": "Phân biệt bản thân",
-          "desc": "[Placeholder] Giữ vững suy nghĩ riêng mà vẫn duy trì kết nối ấm áp với gia đình."
+          "desc": "Giữ vững suy nghĩ riêng mà vẫn duy trì kết nối ấm áp với gia đình."
         },
         {
           "key": "W",
           "name": "Tam giác hóa (Triangulation)",
-          "desc": "[Placeholder] Nhận diện khi 2 người kéo người thứ 3 vào để giảm căng thẳng."
+          "desc": "Nhận diện khi 2 người kéo người thứ 3 vào để giảm căng thẳng."
         },
         {
           "key": "E",
           "name": "Cây phả hệ cảm xúc (Genogram)",
-          "desc": "[Placeholder] Vẽ lại bản đồ liên thế hệ để hiểu những quy luật lặp lại."
+          "desc": "Vẽ lại bản đồ liên thế hệ để hiểu những quy luật lặp lại."
         }
       ],
       "bioSections": [],
       "timeline": [],
       "notableWorks": [],
       "relationships": [],
-      "funFact": "[Placeholder] Ông từng thực hiện những nghiên cứu táo bạo khi mời cả gia đình bệnh nhân vào sống cùng trong khu nghiên cứu để quan sát tương tác thật theo thời gian thực.",
+      "funFact": "Ông từng thực hiện những nghiên cứu táo bạo khi mời cả gia đình bệnh nhân vào sống cùng trong khu nghiên cứu để quan sát tương tác thật theo thời gian thực.",
       "funFacts": [],
       "modernPersona": "",
       "critiques": [],
