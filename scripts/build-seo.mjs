@@ -1064,6 +1064,58 @@ function renderLayout({ title, description, url, ogType, ogImage, metaIssue, sho
     [data-theme="noir"] .concept-chip:not(.is-link):hover {
       color: var(--accent-dark);
     }
+    /* ---------- Skills MOBA Kit (P, Q, W, E, R) ---------- */
+    .skill-key-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .skill-key-row .skill-key {
+      margin-bottom: 0;
+    }
+    .skill-slot.is-passive .skill-key {
+      background: var(--olive);
+      color: #FDFBF7;
+    }
+    .skill-slot.is-ultimate {
+      grid-column: 1 / -1;
+      border-color: var(--accent);
+      border-width: 2px;
+      background: linear-gradient(135deg, var(--accent-soft), var(--bg));
+      box-shadow: 3px 3px 0 rgba(217, 107, 39, 0.22);
+    }
+    .skill-slot.is-ultimate .skill-key {
+      background: var(--accent);
+      color: #FDFBF7;
+    }
+    .skill-ult-tag {
+      font-family: var(--font-pixel);
+      font-size: 0.86rem;
+      letter-spacing: 0.08em;
+      padding: 1px 7px;
+      border-radius: 3px;
+      border: 1.5px solid var(--accent);
+      color: var(--accent-dark);
+      background: var(--paper);
+      line-height: 1.15;
+    }
+    [data-theme="noir"] .skill-slot.is-ultimate {
+      background: linear-gradient(135deg, rgba(226, 122, 53, 0.22), #1B1D24);
+      box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
+    }
+    [data-theme="noir"] .skill-ult-tag {
+      background: #202229;
+      color: #F29552;
+      border-color: #E27A35;
+    }
+    @media (max-width: 700px) {
+      .skill-slot.is-ultimate {
+        grid-column: auto;
+      }
+    }
+
     @media (max-width: 640px) {
       .dossier-head {
         grid-template-columns: 1fr;
@@ -1599,15 +1651,24 @@ function renderCharacterPage(char, posts, charactersById) {
 
       ${skills.length ? `
       <div class="dossier-block" id="sec-skills">
-        <h3>Bộ kỹ năng / Lý thuyết cốt lõi</h3>
+        <h3>Bộ kỹ năng đặc trưng</h3>
         <div class="skills-grid">
-          ${skills.map(sk => `
-            <div class="skill-slot">
-              <span class="skill-key">${escapeHTML(sk.key)}</span>
+          ${skills.map(sk => {
+            const rawKey = String(sk.key || '').trim();
+            const upperKey = rawKey.toUpperCase();
+            const isUlt = /^R(\b|\s|[-–:])/.test(upperKey) || upperKey.includes('ULTIMATE') || upperKey.includes('CHIÊU CUỐI');
+            const isPassive = /^P(\b|\s|[-–:])/.test(upperKey) || upperKey.includes('NỘI TẠI') || upperKey.includes('PASSIVE');
+            const slotCls = ['skill-slot', isUlt ? 'is-ultimate' : '', isPassive ? 'is-passive' : ''].filter(Boolean).join(' ');
+            return `
+            <div class="${slotCls}">
+              <div class="skill-key-row">
+                <span class="skill-key">${escapeHTML(rawKey)}</span>
+                ${isUlt ? '<span class="skill-ult-tag">ULTIMATE</span>' : ''}
+              </div>
               <strong>${escapeHTML(sk.name)}</strong>
               <p>${escapeHTML(sk.desc)}</p>
-            </div>
-          `).join('')}
+            </div>`;
+          }).join('')}
         </div>
       </div>` : ''}
 

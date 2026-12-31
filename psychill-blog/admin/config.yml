@@ -348,18 +348,19 @@ collections:
                     required: false
                     hint: "Ví dụ: lich-su-phan-tam-hoc-co-dien (không gồm .html). Nếu có sẽ tạo link tới ../bai-viet/<slug>.html"
 
-              - label: "Bộ kỹ năng / Lý thuyết cốt lõi"
+              - label: "Bộ kỹ năng đặc trưng (P, Q, W, E, R)"
                 name: "skills"
                 widget: "list"
                 collapsed: true
                 label_singular: "Kỹ năng"
                 summary: "{{fields.key}}: {{fields.name}}"
+                hint: "Dùng cho kỹ thuật trị liệu đặc trưng, phương pháp làm việc hoặc thói quen/đặc trưng hành nghề kiểu MOBA (Nội tại/P, Q, W, E, R). Khác với mục 'Khái niệm cốt lõi / Keywords' vốn dành cho lý thuyết."
                 fields:
                   - label: "Phím / Nhãn kỹ năng"
                     name: "key"
                     widget: "string"
-                    hint: "Ví dụ: Nội tại, Q, W, E, R"
-                  - label: "Tên kỹ năng / Khái niệm"
+                    hint: "Ví dụ: Nội tại (P), Q, W, E, R (chiêu cuối / Ultimate)"
+                  - label: "Tên kỹ năng / Kỹ thuật"
                     name: "name"
                     widget: "string"
                   - label: "Mô tả ngắn"
