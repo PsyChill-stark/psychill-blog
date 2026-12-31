@@ -547,52 +547,199 @@
       "id": "beck",
       "code": "BECK",
       "era": "1921 – 2021",
-      "birthDate": "",
-      "deathDate": "",
-      "origin": "",
-      "occupation": "",
+      "birthDate": "18/07/1921",
+      "deathDate": "01/11/2021",
+      "origin": "Providence, Rhode Island, Hoa Kỳ",
+      "occupation": "Bác sĩ tâm thần (psychiatrist), nhà nghiên cứu và nhà trị liệu tâm lý; Giáo sư danh dự ngành Tâm thần học tại Perelman School of Medicine, University of Pennsylvania; người sáng lập Liệu pháp Nhận thức (Cognitive Therapy)",
       "school": "Nhận thức",
       "patch": "STARTER",
       "avatar": "",
       "featuredOnCover": true,
       "quote": "Nếu suy nghĩ của ta bóp méo thực tế, cảm xúc cũng sẽ phản chiếu đúng vết méo đó.",
-      "extraQuotes": [],
+      "extraQuotes": [
+        "“The stronger person is not the one making the most noise but the one who can quietly direct the conversation toward defining and solving problems.”\n\nTạm dịch: Người mạnh mẽ hơn không nhất thiết là người gây ồn ào nhất, mà là người có thể bình tĩnh hướng cuộc trò chuyện đến việc xác định và giải quyết vấn đề.",
+        "“How you think about a problem is more important than the problem itself.”\n\nTạm dịch: Cách bạn suy nghĩ về một vấn đề có thể quan trọng hơn chính vấn đề đó.",
+        "“To be human is to deal with problems.”\n\nTạm dịch: Làm người nghĩa là phải đối diện với những vấn đề."
+      ],
       "bio": "Bác sĩ tâm thần người Mỹ, cha đẻ của Liệu pháp nhận thức (CT) và là nền tảng lớn của CBT hiện đại. Chuyên gia gỡ rối overthinking bằng tư duy kiểm chứng.",
-      "keyConcepts": [],
+      "keyConcepts": [
+        {
+          "keyword": "Tam giác nhận thức — Cognitive Triad",
+          "shortDesc": "Theo mô hình trầm cảm của Beck, người đang trầm cảm có thể hình thành những cách nhìn tiêu cực về bản thân, thế giới và tương lai. Ba hướng suy nghĩ này có thể củng cố lẫn nhau, khiến người đó cảm thấy vô dụng, bất lực và không còn hy vọng.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Suy nghĩ tự động — Automatic Thoughts",
+          "shortDesc": "Là những suy nghĩ hoặc hình ảnh xuất hiện nhanh trong tâm trí khi một tình huống xảy ra, thường được tin là đúng trước khi ta kịp kiểm tra. Chẳng hạn, nhận được phản hồi sửa bài và lập tức nghĩ: “Mình đúng là chẳng có năng lực gì”.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Bóp méo nhận thức — Cognitive Distortions",
+          "shortDesc": "Những kiểu xử lý thông tin dễ dẫn đến kết luận thiếu cân bằng, chẳng hạn tư duy tất cả hoặc không có gì (all-or-nothing thinking), khái quát hóa quá mức (overgeneralization) và thảm họa hóa (catastrophizing). Đây không phải bằng chứng rằng một người “suy nghĩ sai toàn bộ”, mà là những khuynh hướng cần được xem xét trong bối cảnh cụ thể.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Niềm tin cốt lõi và lược đồ — Core Beliefs and Schemas",
+          "shortDesc": "Là những niềm tin tương đối sâu về bản thân, người khác và thế giới, chẳng hạn “Mình không đủ tốt” hoặc “Không thể tin ai”. Chúng ảnh hưởng đến cách một người chọn lọc, diễn giải và ghi nhớ thông tin; các giả định trung gian như “Nếu mắc lỗi, người khác sẽ coi thường mình” có thể phát triển từ đó.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Mô hình nhận thức — Cognitive Model",
+          "shortDesc": "Không chỉ sự kiện khách quan mà cả cách diễn giải sự kiện cũng góp phần hình thành cảm xúc, phản ứng cơ thể và hành vi. Ví dụ, cùng nhận điểm thấp, một sinh viên có thể xem đó là phản hồi để cải thiện, trong khi người khác kết luận rằng mình hoàn toàn thất bại.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Hợp tác thực nghiệm — Collaborative Empiricism",
+          "shortDesc": "Nhà trị liệu và thân chủ cùng xem xét suy nghĩ như những giả thuyết cần kiểm tra, thay vì mặc định chúng là sự thật hoặc để nhà trị liệu phán quyết đúng sai. Hai bên tìm bằng chứng, xem xét cách giải thích thay thế và thử nghiệm những hành vi mới để đánh giá kết quả.",
+          "articleSlug": ""
+        }
+      ],
       "skills": [
         {
           "key": "Nội tại",
-          "name": "Mô hình nhận thức",
-          "desc": "Kết nối bộ ba Suy nghĩ – Cảm xúc – Hành vi trong từng tình huống."
+          "name": "Đồng Đội Chứ Không Phán Xét (Collaborative Empiricism)",
+          "desc": "Beck không đóng vai người nắm giữ chân lý tuyệt đối. Nhà trị liệu cùng thân chủ lập giả thuyết, xem xét bằng chứng và đánh giá kết quả như hai cộng sự trong một cuộc điều tra. Thân chủ là người tham gia chủ động, không phải mục tiêu để nhà trị liệu “sửa lỗi”."
         },
         {
           "key": "Q",
-          "name": "Bắt suy nghĩ tự động",
-          "desc": "Chụp lại những câu tự thoại vụt qua khi tâm trạng chùng xuống."
+          "name": "Socratic Questioning",
+          "desc": "Thay vì bảo “Bạn đang nghĩ sai rồi”, nhà trị liệu hỏi: “Bằng chứng nào ủng hộ kết luận đó?”, “Có cách giải thích nào khác không?” và “Bạn sẽ nói gì với một người bạn ở hoàn cảnh tương tự?”. Mục tiêu là giúp thân chủ tự phát hiện những giả định chưa được kiểm chứng."
         },
         {
           "key": "W",
-          "name": "Soi bẫy tư duy",
-          "desc": "Phát hiện thảm họa hóa, trắng–đen, đọc suy nghĩ và khái quát hóa."
+          "name": "Ghi chép và kiểm tra suy nghĩ",
+          "desc": "Thân chủ ghi lại tình huống, cảm xúc, suy nghĩ tự động, bằng chứng ủng hộ và phản bác, rồi xây dựng cách nhìn cân bằng hơn. Từ một cảm giác mơ hồ như “Mọi người ghét mình”, cuộc điều tra chuyển thành những câu hỏi cụ thể có thể kiểm chứng."
         },
         {
           "key": "E",
-          "name": "Tái cấu trúc nhận thức",
-          "desc": "Viết lại góc nhìn cân bằng và có bằng chứng thực tế hơn."
+          "name": "Tái cấu trúc nhận thức (Cognitive Restructuring)",
+          "desc": "Nhà trị liệu giúp thân chủ nhận diện suy nghĩ thiếu cân bằng, kiểm tra bằng chứng và hình thành cách diễn giải thực tế hơn. Tiếp đó, thân chủ có thể thử một hành động cụ thể — chẳng hạn chủ động hỏi lại đồng nghiệp thay vì mặc định mình bị ghét — để xem dự đoán ban đầu có đúng không."
+        },
+        {
+          "key": "R",
+          "name": "Liệu pháp Nhận thức / CBT",
+          "desc": "Kết hợp đặt mục tiêu, nhận diện suy nghĩ, giải quyết vấn đề, bài tập hành vi và thực hành giữa các buổi trị liệu thành một kế hoạch có cấu trúc. Không phải “xóa sạch suy nghĩ tiêu cực”, mà là giúp thân chủ nhận biết các vòng lặp duy trì khó khăn và phát triển cách ứng phó linh hoạt, bền vững hơn."
         }
       ],
-      "bioSections": [],
-      "timeline": [],
-      "notableWorks": [],
-      "relationships": [],
-      "funFact": "Ban đầu Beck nghiên cứu phân tâm học, nhưng chính những kết quả không như dự đoán trong nghiên cứu về trầm cảm đã dẫn ông đến Liệu pháp nhận thức.",
-      "funFacts": [],
+      "bioSections": [
+        {
+          "title": "1. Xuất thân và thời niên thiếu",
+          "content": "Aaron Temkin Beck sinh ngày 18/7/1921 tại Providence, Rhode Island, trong một gia đình Do Thái nhập cư có nguồn gốc từ Ukraine. Ông là con út trong số ba người con còn sống của gia đình; những mất mát liên tiếp của người thân từng ảnh hưởng sâu sắc đến bầu không khí gia đình và sức khỏe tinh thần của mẹ ông.\n\nKhi khoảng 7–8 tuổi, Beck bị gãy tay sau một tai nạn, sau đó nhiễm trùng nghiêm trọng và phải nằm viện khoảng một tháng. Ông phát triển nỗi sợ máu, thương tích và những tình huống liên quan đến tổn thương cơ thể. Thời gian nằm viện cũng khiến ông gắn bó hơn với việc đọc và viết.\n\nMột chi tiết đáng chú ý là Beck học cách đối phó với nỗi sợ bằng cách hướng sự chú ý sang những thứ khác. Đây không phải bằng chứng rằng ông đã tự thực hiện một liệu pháp CBT hoàn chỉnh từ nhỏ, nhưng câu chuyện cho thấy một trải nghiệm cá nhân có thật: cách ta hướng sự chú ý có thể ảnh hưởng đến trải nghiệm lo âu. Về sau, ông theo học Đại học Brown, tốt nghiệp năm 1942, trước khi nhận bằng bác sĩ tại Yale năm 1946."
+        },
+        {
+          "title": "2. Từ phân tâm học đến cú quay xe của một nhà nghiên cứu",
+          "content": "Ban đầu, Beck không phải người phản đối phân tâm học. Ông được đào tạo trong truyền thống này, từng trải qua phân tích cá nhân và muốn sử dụng phương pháp nghiên cứu khoa học để xác nhận những giả thuyết phân tâm học về trầm cảm.\n\nMột trong những giả thuyết ông kiểm tra là retroflexed hostility — ý tưởng rằng sự thù địch không thể hướng ra ngoài sẽ quay ngược vào bản thân, biểu hiện thành tự chỉ trích và trầm cảm. Beck cùng cộng sự nghiên cứu giấc mơ của bệnh nhân trầm cảm để tìm bằng chứng cho giả thuyết này.\n\nNhưng dữ liệu không diễn ra như dự đoán. Trong nghiên cứu được công bố năm 1961, các giấc mơ của bệnh nhân trầm cảm thường mô tả họ là người phải chịu tổn thương, bị từ chối hoặc thất vọng, thay vì cho thấy mức độ thù địch như giả thuyết ban đầu dự đoán.\n\nChính sự không khớp giữa lý thuyết và dữ liệu đã thúc đẩy Beck xem xét một hướng giải thích khác: thay vì mặc định triệu chứng là biểu hiện của xung đột vô thức, hãy nghiên cứu cách người bệnh đang diễn giải chính mình và những trải nghiệm của họ. Đây không phải khoảnh khắc ông lập tức bác bỏ toàn bộ phân tâm học; đó là một quá trình nghiên cứu và thay đổi quan điểm kéo dài."
+        },
+        {
+          "title": "3. Cognitive Therapy ra đời và trầm cảm được đo lường",
+          "content": "Từ những nghiên cứu về nhận thức trong trầm cảm, Beck dần phát triển một phương pháp trị liệu có cấu trúc, hướng đến vấn đề hiện tại và sử dụng hợp tác thực nghiệm. Năm 1963, ông công bố bài Thinking and Depression, tiếp tục trình bày cách suy nghĩ có liên hệ với trải nghiệm trầm cảm; đến năm 1967, ông hệ thống hóa nhiều phát hiện trong cuốn Depression: Clinical, Experimental, and Theoretical Aspects.\n\nMột đóng góp quan trọng khác xuất hiện từ năm 1961: cùng các cộng sự, Beck phát triển Beck Depression Inventory (BDI), bảng tự báo cáo gồm 21 mục nhằm đánh giá các biểu hiện và thái độ đặc trưng của trầm cảm. BDI tạo điều kiện để triệu chứng được đo lường có hệ thống hơn, thay vì chỉ dựa vào ấn tượng chủ quan của người đánh giá.\n\nHai hướng công việc này bổ trợ cho nhau: Cognitive Therapy cung cấp phương pháp can thiệp, còn các công cụ đo lường giúp nghiên cứu và theo dõi triệu chứng. Tuy nhiên, BDI là công cụ đánh giá chứ không phải công cụ tự xác lập chẩn đoán độc lập."
+        },
+        {
+          "title": "4. Beck Institute và hành trình nghiên cứu không có nút nghỉ hưu",
+          "content": "Năm 1994, Beck cùng con gái Judith S. Beck thành lập Beck Institute for Cognitive Behavior Therapy nhằm đào tạo chuyên gia sức khỏe tâm thần, mở rộng thực hành CBT và thúc đẩy nghiên cứu. Viện trở thành một đầu mối quan trọng trong việc chuẩn hóa đào tạo và phổ biến phương pháp trị liệu nhận thức – hành vi.\n\nSau nhiều thập niên tập trung vào trầm cảm và các rối loạn tâm lý khác, Beck tiếp tục mở rộng công việc sang những vấn đề phức tạp như loạn thần và tâm thần phân liệt. Một hướng phát triển đáng chú ý là Recovery-Oriented Cognitive Therapy (CT-R), nhấn mạnh điểm mạnh, hy vọng, mục tiêu sống và khả năng phục hồi, thay vì chỉ tập trung vào triệu chứng.\n\nNgay cả ở tuổi cao, ông vẫn tham gia nghiên cứu và viết học thuật. Bài tổng kết A 60-Year Evolution of Cognitive Theory and Therapy được xuất bản năm 2019, khi ông đã 98 tuổi. Beck qua đời ngày 1/11/2021 ở tuổi 100, nhưng di sản của ông tiếp tục được phát triển thông qua các nhà nghiên cứu và thế hệ trị liệu viên sau này."
+        },
+        {
+          "title": "5. Tính cách và đời sống cá nhân",
+          "content": "Beck được đồng nghiệp và gia đình nhớ đến như một người ham học hỏi, thích đọc và luôn quan tâm đến những lĩnh vực ngoài tâm thần học, từ khoa học tự nhiên, lịch sử, chính trị đến văn hóa đại chúng. Ông từng chơi tennis thường xuyên cho đến cuối tuổi 80.\n\nÔng kết hôn với Phyllis Whitman Beck năm 1950. Phyllis theo đuổi sự nghiệp luật, sau này trở thành nữ thẩm phán đầu tiên được bổ nhiệm vào Pennsylvania Superior Court. Hai người có bốn người con; Judith S. Beck tiếp nối công việc của cha trong lĩnh vực tâm lý học và đào tạo CBT.\n\nKhi thị lực suy giảm theo tuổi tác, Beck dành nhiều thời gian nghe sách nói và trao đổi những kiến thức mới với người xung quanh. Hình ảnh ấy khá nhất quán với phong cách làm việc của ông: tò mò, bền bỉ và vẫn muốn tìm hiểu thêm, ngay cả khi đã trở thành một nhân vật có ảnh hưởng lớn trong ngành."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1921",
+          "event": "Sinh tại Providence, Rhode Island, Hoa Kỳ."
+        },
+        {
+          "year": "1942 - 1946",
+          "event": "Tốt nghiệp Brown University năm 1942 và Yale Medical School năm 1946."
+        },
+        {
+          "year": "1954",
+          "event": "Gia nhập University of Pennsylvania, bắt đầu công việc tại khoa Tâm thần học, kết hợp nghiên cứu và điều trị bệnh nhân."
+        },
+        {
+          "year": "1961",
+          "event": "Cùng cộng sự công bố nghiên cứu về giấc mơ trong trầm cảm và bài báo giới thiệu Beck Depression Inventory."
+        },
+        {
+          "year": "1963 - 1967",
+          "event": "Công bố các công trình về suy nghĩ và trầm cảm; xuất bản sách hệ thống hóa mô hình nhận thức về trầm cảm."
+        },
+        {
+          "year": "1979",
+          "event": "Xuất bản Cognitive Therapy of Depression"
+        },
+        {
+          "year": "1994",
+          "event": "Cùng Judith Beck thành lập viện chuyên về đào tạo và phát triển CBT."
+        },
+        {
+          "year": "2019 -",
+          "event": "Xuất bản bài tổng kết 60 năm phát triển lý thuyết và liệu pháp nhận thức năm 2019; qua đời ngày 1/11/2021, hưởng thọ 100 tuổi."
+        }
+      ],
+      "notableWorks": [
+        {
+          "title": "Trầm cảm: Các khía cạnh lâm sàng, thực nghiệm và lý thuyết (Depression: Clinical, Experimental, and Theoretical Aspects)",
+          "year": "1967",
+          "summary": "Tác phẩm tổng hợp những quan sát lâm sàng và nghiên cứu thực nghiệm giúp Beck xây dựng cách giải thích trầm cảm dựa trên nhận thức. Cuốn sách là một cột mốc quan trọng trong quá trình chuyển từ những giả thuyết phân tâm học sang mô hình nhận thức có thể được kiểm tra bằng dữ liệu."
+        },
+        {
+          "title": "Một bảng kiểm để đo lường trầm cảm (An Inventory for Measuring Depression)",
+          "year": "1961",
+          "summary": "Bài báo của Beck, Ward, Mendelson, Mock và Erbaugh giới thiệu phiên bản đầu tiên của Beck Depression Inventory. Công trình đặt nền móng cho việc đánh giá triệu chứng trầm cảm bằng một thang tự báo cáo có cấu trúc và trở thành tài liệu quan trọng trong lịch sử đo lường tâm lý lâm sàng."
+        },
+        {
+          "title": "Liệu pháp Nhận thức trong điều trị trầm cảm (Cognitive Therapy of Depression)",
+          "year": "1979",
+          "summary": "Đồng tác giả Aaron T. Beck, A. John Rush, Brian F. Shaw và Gary Emery hệ thống hóa nguyên tắc, kỹ thuật trị liệu và các ví dụ lâm sàng. Đây là một trong những tác phẩm nền tảng giúp chuyển liệu pháp nhận thức từ một mô hình lý thuyết thành phương pháp can thiệp có thể đào tạo, thực hành và nghiên cứu có hệ thống."
+        },
+        {
+          "title": "Liệu pháp Nhận thức: Những nguyên tắc cơ bản và hơn thế nữa (Cognitive Therapy: Basics and Beyond)",
+          "year": "1995",
+          "summary": "Đây là sách của Judith S. Beck, không phải sách do Aaron T. Beck đứng tên tác giả chính. Tác phẩm có lời tựa của ông và trình bày có hệ thống cách xây dựng khái niệm hóa ca, tổ chức buổi trị liệu, sử dụng kỹ thuật nhận thức – hành vi và duy trì quan hệ hợp tác với thân chủ. Nó cho thấy di sản của Beck được chuyển tiếp thành tài liệu đào tạo thực hành."
+        },
+        {
+          "title": "Sáu thập niên phát triển của lý thuyết và liệu pháp nhận thức (A 60-Year Evolution of Cognitive Theory and Therapy)",
+          "year": "2019",
+          "summary": "Bài viết hồi tưởng quá trình Beck phát triển mô hình nhận thức từ những nghiên cứu ban đầu về trầm cảm đến các hướng ứng dụng mới. Tác phẩm có giá trị lịch sử vì cho thấy lý thuyết của ông không đứng yên ở mô hình ban đầu mà tiếp tục được điều chỉnh, kiểm nghiệm và mở rộng sang những vấn đề sức khỏe tâm thần phức tạp."
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "ellis",
+          "targetName": "Albert Ellis",
+          "type": "ally",
+          "labels": "Đồng nghiệp",
+          "detail": "Ellis phát triển Rational Therapy, sau này được gọi là Rational Emotive Behavior Therapy (REBT), trước khi liệu pháp nhận thức của Beck trở nên nổi tiếng rộng rãi. Khi biết đến các bài viết của Beck đầu thập niên 1960, Ellis đã liên hệ và chia sẻ công trình của mình; Beck sau đó mời Ellis trình bày với các bác sĩ tâm thần nội trú tại University of Pennsylvania. Hai người có những điểm khác biệt về phong cách và cách tiếp cận trị liệu, nhưng mối quan hệ của họ không đơn thuần là đối đầu: họ còn trao đổi và tranh luận công khai về các mô hình nhận thức."
+        },
+        {
+          "targetId": "freud",
+          "targetName": "Sigmund Freud",
+          "type": "mentor",
+          "labels": "Tiền bối lý thuyết, Ảnh hưởng ban đầu",
+          "detail": "Freud là nhân vật có ảnh hưởng lớn đến truyền thống phân tâm học mà Beck từng được đào tạo và thực hành. Beck ban đầu muốn kiểm nghiệm các giả thuyết phân tâm học về trầm cảm bằng phương pháp thực nghiệm, chứ không khởi đầu với mục tiêu bác bỏ Freud. Khi kết quả nghiên cứu không ủng hộ giả thuyết ông kiểm tra, Beck dần phát triển một mô hình khác, tập trung vào nhận thức và cách người bệnh diễn giải trải nghiệm. Quan hệ này là ảnh hưởng trí tuệ mang tính lịch sử, không phải quan hệ thầy trò trực tiếp giữa hai người."
+        }
+      ],
+      "funFact": "Beck không chỉ làm việc với sách và dữ liệu. Ông chơi tennis thường xuyên đến tận cuối tuổi 80",
+      "funFacts": [
+        "Những bức chân dung lưu trữ của Beck thường cho thấy ông mặc vest và đeo nơ bướm. Chiếc nơ bướm gần như thành một phần thương hiệu cá nhân"
+      ],
       "modernPersona": "",
-      "critiques": [],
+      "critiques": [
+        "Nếu áp dụng một cách máy móc, CBT có thể bị giản lược thành việc tìm lỗi logic và thay suy nghĩ tiêu cực bằng suy nghĩ tích cực. Cách làm này bỏ qua thực tế rằng cảm xúc có thể phức tạp, không dễ diễn đạt thành lời và không nhất thiết thay đổi ngay khi một người nhận ra suy nghĩ của mình thiếu căn cứ.",
+        "Không phải mọi khó khăn đều nằm ở cách diễn giải. Sang chấn, nghèo đói, phân biệt đối xử, bất ổn trong các mối quan hệ và những điều kiện xã hội kéo dài có thể trực tiếp góp phần gây đau khổ tâm lý. Điều chỉnh nhận thức có thể hữu ích, nhưng không thay thế nhu cầu giải quyết các vấn đề thực tế hoặc thay đổi môi trường gây hại.",
+        "Các liệu pháp như Acceptance and Commitment Therapy (ACT), Dialectical Behavior Therapy (DBT) và Mindfulness-Based Cognitive Therapy (MBCT) phát triển những cách tiếp cận khác nhau đối với chấp nhận trải nghiệm, điều hòa cảm xúc, chánh niệm và hành vi. Không nên xem chúng đơn giản là phản ứng phủ định Beck: một số hướng phát triển có thể bổ sung hoặc kết hợp với những nguyên tắc nhận thức – hành vi.",
+        "CBT có cơ sở nghiên cứu đáng kể, nhưng kết quả phụ thuộc vào vấn đề được điều trị, đặc điểm thân chủ, chất lượng thực hành, mức độ phù hợp của can thiệp và điều kiện triển khai. BDI cũng không phải công cụ chẩn đoán độc lập, và không nên gọi CBT là “tiêu chuẩn vàng cho mọi rối loạn” một cách không phân biệt."
+      ],
       "references": [
-        "Beck, A. T. (1976). Cognitive Therapy and the Emotional Disorders.",
-        "Beck, J. S. (2020). Cognitive Behavior Therapy: Basics and Beyond.",
-        "[Thêm tài liệu tham khảo của bạn tại đây]"
+        "American Psychological Association. (n.d.). Beck Depression Inventory (BDI). https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/beck-depression",
+        "Beck, A. T. (1967). Depression: Clinical, experimental, and theoretical aspects. Harper & Row.",
+        "Beck, A. T. (2019). A 60-year evolution of cognitive theory and therapy. Perspectives on Psychological Science, 14(1), 16–20. https://doi.org/10.1177/1745691618804187",
+        "Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). Cognitive therapy of depression. Guilford Press.",
+        "Beck, A. T., Ward, C. H., Mendelson, M., Mock, J., & Erbaugh, J. (1961). An inventory for measuring depression. Archives of General Psychiatry, 4(6), 561–571. https://doi.org/10.1001/archpsyc.1961.01710120031004",
+        "Beck, J. S. (1995). Cognitive therapy: Basics and beyond. Guilford Press.",
+        "Beck Institute for Cognitive Behavior Therapy. (n.d.). Aaron T. Beck. https://beckinstitute.org/about/dr-aaron-t-beck/",
+        "Thase, M. E. (2022). In memoriam: Aaron T. Beck, MD, 1921–2021. The Journal of Clinical Psychiatry, 83(1), Article 20f14370. https://doi.org/10.4088/JCP.20f14370"
       ],
       "relatedPosts": []
     },
