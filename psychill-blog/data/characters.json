@@ -748,52 +748,205 @@
       "id": "rogers",
       "code": "ROGERS",
       "era": "1902 – 1987",
-      "birthDate": "",
-      "deathDate": "",
-      "origin": "",
-      "occupation": "",
+      "birthDate": "08/01/1902",
+      "deathDate": "04/02/1987",
+      "origin": "Chicago, Illinois, Hoa Kỳ",
+      "occupation": "Nhà tâm lý học lâm sàng (Clinical Psychologist); nhà trị liệu tâm lý (Psychotherapist); nhà nghiên cứu và giảng viên; đồng sáng lập phong trào Tâm lý học Nhân văn (Humanistic Psychology); người phát triển Person-Centered Approach.",
       "school": "Nhân văn",
       "patch": "STARTER",
       "avatar": "",
       "featuredOnCover": true,
-      "quote": "Khi tôi chấp nhận mình đúng như tôi đang là, thì tôi mới thật sự có thể thay đổi.",
-      "extraQuotes": [],
+      "quote": "Nghịch lý thú vị là khi tôi chấp nhận chính mình như vốn có, tôi mới có thể thay đổi",
+      "extraQuotes": [
+        "Nếu tôi thực sự cho phép mình hiểu một người khác, chính sự thấu hiểu ấy có thể làm thay đổi tôi.",
+        "Con người tôi vốn đã đủ tốt, nếu tôi dám công khai sống đúng với con người ấy",
+        "Khi được lắng nghe và thực sự được thấu hiểu, tôi có thể nhìn thế giới của mình theo một cách mới và tiếp tục bước đi."
+      ],
       "bio": "Nhà tâm lý học người Mỹ, trụ cột của Tâm lý học nhân văn và phương pháp trị liệu thân chủ làm trung tâm. Mang đến không gian lắng nghe ấm áp, không phán xét.",
-      "keyConcepts": [],
+      "keyConcepts": [
+        {
+          "keyword": "Khuynh hướng hiện thực hóa — Actualizing Tendency",
+          "shortDesc": "Xu hướng cơ bản của cơ thể sống hướng đến duy trì, phát triển và sử dụng những năng lực của mình. Với Rogers, con người không chỉ phản ứng thụ động với môi trường mà còn có tiềm năng chủ động trưởng thành khi điều kiện thuận lợi.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Khái niệm bản thân — Self-Concept",
+          "shortDesc": "Self-concept là cách một người nhìn nhận và đánh giá chính mình. Sự chênh lệch giữa con người mà họ cảm nhận mình đang là và con người mà họ mong muốn trở thành có thể tạo ra căng thẳng tâm lý; tuy nhiên, Real Self và Ideal Self là cách diễn giải phổ biến, không nên xem như hai thực thể tách biệt.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Tính tương hợp và bất tương hợp — Congruence and Incongruence",
+          "shortDesc": "Congruence là mức độ phù hợp giữa trải nghiệm thực tế, nhận thức về bản thân và cách một người thể hiện mình. Incongruence xuất hiện khi những trải nghiệm quan trọng không phù hợp với hình ảnh bản thân, có thể dẫn đến lo âu, phòng vệ hoặc khó khăn trong việc chấp nhận chính mình.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Điều kiện giá trị — Conditions of Worth",
+          "shortDesc": "Một người học rằng mình chỉ xứng đáng được yêu thương hoặc công nhận khi đáp ứng những tiêu chuẩn nhất định. Chẳng hạn, trẻ có thể tin rằng mình chỉ đáng tự hào khi đạt điểm cao, từ đó ưu tiên kỳ vọng bên ngoài hơn trải nghiệm và nhu cầu thực sự của bản thân.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Ba điều kiện tạo thuận lợi cho trị liệu — Core Therapeutic Conditions",
+          "shortDesc": "Rogers nhấn mạnh sự chân thành của nhà trị liệu, thái độ chấp nhận tích cực vô điều kiện và khả năng thấu hiểu thế giới chủ quan của thân chủ. Khi những điều kiện này được thể hiện một cách chân thực trong mối quan hệ trị liệu, thân chủ có cơ hội khám phá bản thân mà không phải liên tục phòng vệ trước sự phán xét.",
+          "articleSlug": "pham-chat-cua-mot-nha-tam-ly-theo-carl-rogers"
+        },
+        {
+          "keyword": "Con người vận hành trọn vẹn — Fully Functioning Person",
+          "shortDesc": "Đây là hình ảnh về một người cởi mở với trải nghiệm, sống linh hoạt trong hiện tại, tin tưởng có cân nhắc vào trải nghiệm của mình và có khả năng lựa chọn, phát triển. Khái niệm này không chỉ một trạng thái hoàn hảo hay đích đến cố định, mà là một quá trình trở thành chính mình ngày càng đầy đủ hơn.",
+          "articleSlug": ""
+        }
+      ],
       "skills": [
         {
           "key": "Nội tại",
-          "name": "Khuynh hướng hiện thực hóa",
-          "desc": "Tin rằng mỗi người đều có sẵn động lực phát triển khi ở môi trường an toàn."
+          "name": "Hãy tin vào quá trình",
+          "desc": "Rogers không mặc định mình là người nắm giữ đáp án cho cuộc đời thân chủ. Thay vì lập tức chỉ đường hoặc áp đặt lời khuyên, ông tạo điều kiện để thân chủ tự khám phá trải nghiệm, nhận diện lựa chọn và chịu trách nhiệm với quyết định của mình. Không chỉ đạo không có nghĩa là bỏ mặc: nhà trị liệu vẫn hiện diện tích cực và hỗ trợ có chủ đích."
         },
         {
           "key": "Q",
-          "name": "Chấp nhận vô điều kiện",
-          "desc": "Tôn trọng giá trị con người tách rời khỏi thành tích nhất thời."
+          "name": "Đồng Cảm — Empathy",
+          "desc": "Rogers lắng nghe không chỉ nội dung câu chuyện mà còn cả ý nghĩa và cảm xúc nằm bên dưới. Ông phản hồi lại điều mình hiểu, kiểm tra xem có đúng với trải nghiệm của thân chủ không và sẵn sàng điều chỉnh nếu hiểu sai. Đây không phải khả năng đọc suy nghĩ, mà là nỗ lực liên tục để nhìn thế giới từ góc nhìn của người đối diện."
         },
         {
           "key": "W",
-          "name": "Thấu cảm chân thành",
-          "desc": "Bước vào lăng kính của người đối diện mà không áp đặt lời khuyên."
+          "name": "Không Đeo Mặt Nạ — Real Talk",
+          "desc": "Nhà trị liệu cố gắng hiện diện chân thật, nhất quán giữa những gì mình trải nghiệm và cách mình tương tác. Rogers không cổ vũ việc phơi bày mọi suy nghĩ cá nhân một cách thiếu cân nhắc; sự chân thành cần đi cùng trách nhiệm nghề nghiệp và lợi ích của thân chủ."
         },
         {
           "key": "E",
-          "name": "Tính nhất quán (Congruence)",
-          "desc": "Thu hẹp khoảng cách giữa cái tôi lý tưởng và cái tôi thực tại."
+          "name": "Sự quan tâm tích cực vô điều kiện",
+          "desc": "Thân chủ được đón nhận như một con người có giá trị, ngay cả khi họ chia sẻ những cảm xúc, lựa chọn hoặc suy nghĩ khó nói. Chấp nhận con người không đồng nghĩa với tán thành mọi hành vi; nhà trị liệu vẫn có thể thảo luận về hậu quả, ranh giới và trách nhiệm mà không hạ thấp phẩm giá của thân chủ."
+        },
+        {
+          "key": "R",
+          "name": "Mối quan hệ trị liệu: Thân chủ trọng tâm",
+          "desc": "Khi sự thấu cảm, chân thành và chấp nhận được duy trì trong một mối quan hệ đáng tin cậy, thân chủ có thể dần hạ thấp phòng vệ, khám phá những trải nghiệm bị né tránh và tự hình thành cách hiểu mới về bản thân. Ở quy mô nhóm, tinh thần này còn được Rogers phát triển qua Encounter Groups và các workshop giao tiếp liên văn hóa. Hiệu quả không phải phép màu tức thì mà phụ thuộc vào con người, hoàn cảnh và quá trình trị liệu."
         }
       ],
-      "bioSections": [],
-      "timeline": [],
-      "notableWorks": [],
-      "relationships": [],
+      "bioSections": [
+        {
+          "title": "1. Xuất thân và thời niên thiếu",
+          "content": "Carl Ransom Rogers sinh ngày 8 tháng 1 năm 1902 tại Oak Park, Illinois, gần Chicago, trong một gia đình Kitô giáo có quan điểm đạo đức và tôn giáo bảo thủ. Cha ông, Walter Rogers, là kỹ sư xây dựng; mẹ ông, Julia Cushing Rogers, đề cao đời sống gia đình và các chuẩn mực tôn giáo. Rogers lớn lên trong môi trường coi trọng học tập, kỷ luật và trách nhiệm, đồng thời có nhiều thời gian sống gần thiên nhiên, quan sát và tìm hiểu thế giới vật chất.\n\nNăm 1922, khi đang học tại University of Wisconsin–Madison, Rogers tham gia chuyến đi quốc tế tới Trung Quốc cùng đoàn đại biểu của phong trào sinh viên Kitô giáo. Những cuộc gặp gỡ với con người thuộc các nền văn hóa và quan điểm tôn giáo khác nhau khiến ông nhận ra rằng những người chân thành, có học thức vẫn có thể nhìn thế giới rất khác nhau. Trải nghiệm ấy góp phần làm ông xem xét lại các niềm tin được tiếp nhận từ gia đình, đặc biệt là quan điểm tôn giáo mà trước đó ông từng coi là hiển nhiên.\n\nĐiều đáng chú ý không phải là Rogers đột nhiên từ bỏ mọi niềm tin sau chuyến đi, mà là ông bắt đầu nghiêm túc chấp nhận khả năng rằng người khác có thể nhìn nhận cuộc sống khác mình mà vẫn có lý do chính đáng. Tinh thần cởi mở trước trải nghiệm này về sau trở thành một nét quan trọng trong cách ông tiếp cận con người."
+        },
+        {
+          "title": "2. Từ nông nghiệp và thần học đến tâm lý học lâm sàng",
+          "content": "Rogers ban đầu theo học nông nghiệp tại University of Wisconsin–Madison, sau đó chuyển sang lịch sử và quan tâm đến con đường mục vụ. Năm 1924, ông tốt nghiệp đại học và kết hôn với Helen Elliott, người bạn đồng hành lâu dài trong cuộc đời ông. Sau đó, ông theo học tại Union Theological Seminary ở New York, nơi ông có cơ hội tiếp xúc với những cách tiếp cận cởi mở hơn đối với tôn giáo và các vấn đề của con người.\n\nTrong thời gian này, các khóa học về tâm lý học và trải nghiệm tiếp xúc với công việc hỗ trợ con người tại Teachers College, Columbia University khiến ông nhận ra rằng mình quan tâm đến việc hiểu và giúp đỡ con người cụ thể hơn là theo đuổi con đường giáo sĩ. Ông chuyển sang nghiên cứu tâm lý học lâm sàng và giáo dục, nhận bằng tiến sĩ tại Columbia năm 1931.\n\nTừ năm 1928, Rogers làm việc với trẻ em và gia đình tại Rochester Society for the Prevention of Cruelty to Children. Những năm tiếp xúc với trẻ em có vấn đề về hành vi, khó khăn gia đình và các tình huống mà chuyên gia không dễ tìm ra câu trả lời đã ảnh hưởng sâu sắc đến cách ông nhìn nhận công việc trị liệu. Ông ngày càng hoài nghi ý tưởng rằng nhà chuyên môn luôn có thể hiểu vấn đề của thân chủ tốt hơn chính người đang sống trong hoàn cảnh ấy."
+        },
+        {
+          "title": "3. Từ Liệu pháp Không chỉ đạo đến Liệu pháp Tập trung vào Thân chủ",
+          "content": "Năm 1942, Rogers xuất bản Counseling and Psychotherapy, trình bày cách tiếp cận trong đó nhà trị liệu không cần kiểm soát cuộc trò chuyện hay diễn giải mọi trải nghiệm thay cho người được hỗ trợ. Thay vào đó, nhà trị liệu xây dựng một mối quan hệ giúp thân chủ tự khám phá những xung đột, cảm xúc và khả năng giải quyết vấn đề của mình. Đây là giai đoạn cách tiếp cận của ông thường được gọi là Non-directive Therapy — Liệu pháp Không chỉ đạo.\n\nĐến năm 1951, với Client-Centered Therapy, Rogers phát triển hệ thống lý thuyết rõ ràng hơn về bản thân, sự phát triển nhân cách, mối quan hệ trị liệu và điều kiện tạo thuận lợi cho thay đổi. Trọng tâm không còn đơn thuần là hạn chế sự chỉ đạo của nhà trị liệu, mà là hiểu thế giới chủ quan của thân chủ và xem thân chủ là người tham gia tích cực vào quá trình trưởng thành của chính mình.\n\nNăm 1957, bài báo của Rogers về những điều kiện cần thiết và đầy đủ của thay đổi nhân cách thông qua trị liệu đã hệ thống hóa vai trò của mối quan hệ trị liệu. Trong các công trình sau này, cách tiếp cận tiếp tục mở rộng thành Person-Centered Approach — Cách tiếp cận Tập trung vào Con người, được ứng dụng trong giáo dục, quan hệ nhóm và các lĩnh vực ngoài trị liệu.\n\nRogers cũng góp phần đưa nghiên cứu thực nghiệm vào phòng trị liệu bằng cách ghi âm các phiên làm việc, phân tích tương tác và khuyến khích đánh giá kết quả bằng dữ liệu. Ông không xem việc nghiên cứu là đối lập với sự nhân văn; trái lại, ông muốn các giả thuyết về thay đổi tâm lý có thể được kiểm tra một cách có hệ thống."
+        },
+        {
+          "title": "4. Từ phòng tham vấn đến giáo dục, nhóm gặp gỡ và hòa giải quốc tế",
+          "content": "Rogers không giới hạn tư tưởng của mình trong quan hệ một nhà trị liệu với một thân chủ. Tại University of Chicago, ông góp phần phát triển hoạt động đào tạo trị liệu có giám sát và tiếp tục nghiên cứu cách các mối quan hệ hỗ trợ sự phát triển của con người. Trong lĩnh vực giáo dục, ông ủng hộ việc chuyển từ mô hình người dạy truyền đạt và kiểm soát sang môi trường khuyến khích người học chủ động khám phá, tự chịu trách nhiệm và tham gia vào quá trình học tập.\n\nTừ thập niên 1960, Rogers quan tâm sâu hơn đến Encounter Groups — các nhóm gặp gỡ tập trung vào trải nghiệm trực tiếp, giao tiếp chân thật và hiểu biết lẫn nhau. Ông cho rằng những nguyên tắc giúp hai cá nhân xây dựng quan hệ có ý nghĩa cũng có thể hỗ trợ các nhóm khám phá cách họ tương tác và giải quyết bất đồng.\n\nTrong những thập niên cuối đời, ông tham gia các workshop quốc tế về giao tiếp, phát triển con người và hòa giải xung đột. Những hoạt động này đưa ông tới Bắc Ireland, Nam Phi và nhiều quốc gia khác, nơi ông tìm cách tạo điều kiện để những người thuộc các nhóm đối lập có thể gặp nhau và lắng nghe trải nghiệm của nhau. Năm 1987, ông được đề cử Nobel Hòa bình sau những nỗ lực thúc đẩy hiểu biết và giải quyết xung đột quốc tế; ông qua đời trước khi kết quả được công bố và không nhận giải."
+        },
+        {
+          "title": "5. Tính cách và đời sống cá nhân",
+          "content": "Rogers thường được mô tả trong các tư liệu tiểu sử là người có đời sống nội tâm phong phú, nghiêm túc với công việc và có xu hướng suy xét kỹ những điều mình tin tưởng. Tuổi thơ tương đối khép kín trong gia đình và quá trình liên tục xem xét lại niềm tin của bản thân giúp ông đặc biệt quan tâm đến việc một người có thể sống theo kỳ vọng của người khác đến mức nào trước khi đánh mất liên hệ với trải nghiệm riêng.\n\nÔng kết hôn với Helen Elliott năm 1924. Hai người có ba người con: David, Natalie và James. Natalie Rogers sau này tiếp tục phát triển các phương pháp sử dụng nghệ thuật biểu đạt trong quá trình phát triển và hỗ trợ tâm lý, trong đó có Person-Centered Expressive Arts Therapy.\n\nRogers không chỉ nói về sự chấp nhận mà còn xem khả năng nhận diện cảm xúc của chính nhà trị liệu là một phần quan trọng của quan hệ hỗ trợ. Ông thừa nhận nhà trị liệu cũng có những cảm xúc, giới hạn và sai lầm; điều quan trọng là không giả vờ mình hoàn hảo hoặc dùng vị thế chuyên môn để che giấu những điều đang diễn ra trong quan hệ.\n\nDi sản của Rogers vì vậy không chỉ nằm ở một lý thuyết nhân cách. Nó còn nằm trong câu hỏi ông để lại cho người làm nghề giúp đỡ: liệu chúng ta có thể ở bên một người mà không vội biến họ thành phiên bản mà chúng ta nghĩ họ nên trở thành hay không?"
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1902",
+          "event": "Carl Ransom Rogers sinh ngày 8 tháng 1 tại Oak Park, gần Chicago."
+        },
+        {
+          "year": "1922",
+          "event": "Chuyến đi Trung Quốc. Tham gia đoàn đại biểu sinh viên Kitô giáo quốc tế, trải nghiệm góp phần mở rộng thế giới quan và thúc đẩy việc xem xét lại các niềm tin được tiếp nhận từ gia đình."
+        },
+        {
+          "year": "1924 - 1931",
+          "event": "Kết hôn với Helen Elliott, theo học tại Columbia và hoàn thành bằng tiến sĩ tâm lý học năm 1931."
+        },
+        {
+          "year": "1940 - 1945",
+          "event": "Làm việc và giảng dạy tại Ohio State University; xuất bản Counseling and Psychotherapy năm 1942."
+        },
+        {
+          "year": "1945 - 1957",
+          "event": "Nghiên cứu trị liệu, thúc đẩy ghi âm và đánh giá các phiên làm việc; xuất bản Client-Centered Therapy năm 1951."
+        },
+        {
+          "year": "1956 - 1957",
+          "event": "Nhận giải Distinguished Scientific Contribution Award của APA năm 1956; năm 1957 xuất bản bài báo quan trọng về những điều kiện cần thiết và đầy đủ cho thay đổi nhân cách trong trị liệu."
+        },
+        {
+          "year": "1961 - 1968",
+          "event": "Xuất bản On Becoming a Person năm 1961, chuyển đến California năm 1963 và góp phần thành lập Center for Studies of the Person năm 1968."
+        },
+        {
+          "year": "1970 - 1987",
+          "event": "Tiếp tục các workshop phát triển con người, giao tiếp liên văn hóa và hòa giải; được đề cử Nobel Hòa bình tháng 1 năm 1987 và qua đời ngày 4 tháng 2 cùng năm."
+        }
+      ],
+      "notableWorks": [
+        {
+          "title": "Tư vấn và Tâm lý trị liệu — Counseling and Psychotherapy: Newer Concepts in Practice",
+          "year": "1942",
+          "summary": "Tác phẩm đánh dấu bước chuyển quan trọng trong cách Rogers tiếp cận trị liệu: thay vì xem chuyên gia là người chẩn đoán và đưa ra lời giải cho mọi vấn đề, ông nhấn mạnh vai trò của mối quan hệ giúp thân chủ hiểu rõ trải nghiệm của chính mình. Đây là một trong những nền tảng đầu tiên của cách tiếp cận không chỉ đạo."
+        },
+        {
+          "title": "Liệu pháp Tập trung vào Thân chủ — Client-Centered Therapy: Its Current Practice, Implications, and Theory",
+          "year": "1951",
+          "summary": "Đây là công trình lý thuyết quan trọng trình bày cách tiếp cận tập trung vào thân chủ một cách có hệ thống. Rogers bàn về quá trình trị liệu, lý thuyết nhân cách, nghiên cứu tâm lý trị liệu và việc vận dụng các nguyên tắc lấy con người làm trung tâm vào những mối quan hệ hỗ trợ khác."
+        },
+        {
+          "title": "Trở thành chính mình — On Becoming a Person: A Therapist’s View of Psychotherapy",
+          "year": "1961",
+          "summary": "Một tuyển tập các bài viết và bài nói về trị liệu, nhân cách, quan hệ giữa người với người và quá trình trưởng thành. Đây là tác phẩm phù hợp để người mới tiếp cận Rogers bởi cách viết giàu tính cá nhân, gần gũi nhưng vẫn gắn với các vấn đề lý thuyết và thực hành tâm lý học."
+        },
+        {
+          "title": "Tự do học tập — Freedom to Learn: A View of What Education Might Become",
+          "year": "1969",
+          "summary": "Rogers mở rộng các nguyên tắc lấy con người làm trung tâm vào giáo dục, nhấn mạnh học tập có ý nghĩa, sự tham gia chủ động của người học và vai trò hỗ trợ của người dạy. Cuốn sách đặt câu hỏi về mô hình giáo dục quá chú trọng kiểm soát, ghi nhớ và đánh giá từ bên ngoài."
+        },
+        {
+          "title": "Một cách hiện hữu — A Way of Being",
+          "year": "1980",
+          "summary": "Tác phẩm nhìn lại và mở rộng tư tưởng của Rogers về sự chân thành, lắng nghe, phát triển cá nhân và quan hệ xã hội. Cuốn sách cho thấy Person-Centered Approach không chỉ là một phương pháp trị liệu mà còn là cách tiếp cận quan hệ và giao tiếp trong nhiều bối cảnh đời sống."
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "maslow",
+          "targetName": "Abraham",
+          "type": "ally",
+          "labels": "",
+          "detail": "Maslow và Rogers là hai nhân vật quan trọng trong sự hình thành Tâm lý học Nhân văn, cùng phản đối việc chỉ xem con người qua bệnh lý hoặc những cơ chế hành vi đơn giản. Maslow tập trung vào nhu cầu, động lực và tự hiện thực hóa; Rogers phát triển lý thuyết về trải nghiệm chủ quan, khái niệm bản thân và điều kiện hỗ trợ sự trưởng thành. Các hướng tiếp cận có nhiều điểm tương đồng nhưng không hoàn toàn trùng nhau. Sự đóng góp của cả hai giúp hình thành một hướng tiếp cận nhấn mạnh tiềm năng, phẩm giá và khả năng phát triển của con người."
+        },
+        {
+          "targetId": "skinner",
+          "targetName": "B. F.",
+          "type": "rival",
+          "labels": "Đối lập về quan niệm con người và hành vi",
+          "detail": "Rogers và Skinner đại diện cho những định hướng khác nhau trong tâm lý học: Rogers nhấn mạnh trải nghiệm chủ quan, quyền tự chủ và sự phát triển của con người, trong khi Skinner tập trung vào hành vi có thể quan sát và vai trò của các hệ quả trong môi trường. Hai ông tham gia một cuộc đối thoại nổi tiếng về tự do, tính quyết định và việc kiểm soát hành vi tại hội nghị APA năm 1956. Tuy nhiên, gọi họ là đối thủ cá nhân sẽ không chính xác: sự đối lập chủ yếu nằm ở lập trường lý thuyết và triết học khoa học. Cuộc tranh luận này phản ánh câu hỏi lớn hơn về cách giải thích hành vi và mức độ tự do của con người."
+        },
+        {
+          "targetId": "perls",
+          "targetName": "Fritz Perls",
+          "type": "rival",
+          "labels": "Đồng nghiệp; Đối chiếu phương pháp trị liệu",
+          "detail": "Perls là nhân vật chủ chốt của Liệu pháp Gestalt, một cách tiếp cận khác với phong cách của Rogers. Cả hai cùng tham gia dự án phim Three Approaches to Psychotherapy, trong đó mỗi người làm việc với Gloria theo định hướng chuyên môn riêng. Rogers nhấn mạnh sự thấu cảm và mối quan hệ không áp đặt; Perls thường sử dụng những can thiệp trực tiếp, tập trung vào trải nghiệm hiện tại và cách thân chủ thể hiện bản thân trong phiên trị liệu. Sự đối chiếu này hữu ích về mặt đào tạo, nhưng không đủ cơ sở để xem hai người là kẻ thù hay đối thủ cá nhân."
+        }
+      ],
       "funFact": "Rogers là một trong những nhà trị liệu tiên phong ghi âm (với sự đồng ý của thân chủ) các phiên tham vấn để nghiên cứu cách lắng nghe hiệu quả.",
-      "funFacts": [],
+      "funFacts": [
+        "Carl Rogers được đề cử Nobel Hòa bình vào ngày 30 tháng 1 năm 1987 và qua đời chỉ vài ngày sau đó, ngày 4 tháng 2."
+      ],
       "modernPersona": "",
-      "critiques": [],
+      "critiques": [
+        "Các nhà phê bình đặt câu hỏi liệu khuynh hướng phát triển tích cực có đủ để giải thích những hành vi gây hại, các quá trình bệnh lý phức tạp hoặc ảnh hưởng sâu sắc của điều kiện xã hội hay không. Tuy nhiên, không nên giản lược Rogers thành quan điểm rằng con người vốn luôn tốt và chỉ cần được yêu thương là sẽ thay đổi.",
+        "Không phải mọi thân chủ đều đáp ứng tốt với cách tiếp cận ít chỉ đạo. Một số người cần cấu trúc rõ ràng, hướng dẫn cụ thể, hỗ trợ hành vi hoặc can thiệp chuyên biệt. Trong các tình huống nguy cơ cấp tính hay rối loạn nghiêm trọng, việc chỉ dựa vào một mối quan hệ không chỉ đạo có thể không đủ; điều trị cần được điều chỉnh theo đánh giá lâm sàng và bằng chứng phù hợp.",
+        "Khó tách biệt tác động đặc thù của từng điều kiện trị liệu. Thấu cảm, sự chân thành và thái độ chấp nhận cũng xuất hiện trong nhiều trường phái khác. Do đó, việc xác định liệu chúng có phải là những điều kiện đủ cho thay đổi trong mọi trường hợp, hay chúng hoạt động kết hợp với các yếu tố khác, vẫn là vấn đề nghiên cứu.",
+        "Những khái niệm như trải nghiệm chủ quan, tính tương hợp hay khuynh hướng hiện thực hóa đòi hỏi cách vận hành hóa rõ ràng khi đưa vào nghiên cứu. Các thách thức về đo lường không đồng nghĩa với việc lý thuyết không thể kiểm chứng, nhưng chúng đặt ra yêu cầu về phương pháp nghiên cứu chặt chẽ."
+      ],
       "references": [
-        "Rogers, C. R. (1961). On Becoming a Person.",
-        "Rogers, C. R. (1980). A Way of Being.",
-        "[Thêm tài liệu tham khảo của bạn tại đây]"
+        "American Psychological Association. (n.d.). Carl Rogers, PhD: 1947 APA president. https://www.apa.org/about/governance/president/carl-r-rogers",
+        "deCarvalho, R. J. (2000). Rogers, Carl Ransom (08 January 1902–04 February 1987), psychologist. In American National Biography. Oxford University Press. https://doi.org/10.1093/anb/9780198606697.article.1400554",
+        "Rogers, C. R. (1942). Counseling and psychotherapy: Newer concepts in practice. Houghton Mifflin.",
+        "Rogers, C. R. (1951). Client-centered therapy: Its current practice, implications, and theory. Houghton Mifflin.",
+        "Rogers, C. R. (1961). On becoming a person: A therapist’s view of psychotherapy. Houghton Mifflin.",
+        "Rogers, C. R. (1969). Freedom to learn: A view of what education might become. Charles E. Merrill.",
+        "University of California, Santa Barbara. (n.d.). Carl R. Rogers collection, 1902–2022, bulk 1955–1989. Online Archive of California. https://oac.cdlib.org/findaid/ark%3A%2F13030%2Ftf2f59n977"
       ],
       "relatedPosts": []
     },
