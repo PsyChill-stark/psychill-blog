@@ -266,63 +266,84 @@
     }
 
     /* ---------- Key Concepts (Keywords) ---------- */
-    .concepts-list {
+    .concepts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .concept-card {
       display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-    }
-    .concept-chip {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
+      flex-direction: column;
       gap: 5px;
-      padding: 6px 13px;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      background: var(--paper-alt);
-      border: 1.5px solid var(--border-strong);
+      padding: 13px 15px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
       color: var(--ink);
-      cursor: pointer;
-      transition: transform var(--transition), border-color var(--transition), background-color var(--transition), color var(--transition);
+      transition: transform var(--transition), border-color var(--transition), background-color var(--transition), box-shadow var(--transition);
     }
-    .concept-chip:hover,
-    .concept-chip:focus-visible,
-    .concept-chip.is-active {
+    .concept-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .concept-card strong {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .concept-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+    .concept-card.is-link {
+      border-color: var(--olive);
+      border-width: 1.8px;
+      background: var(--olive-soft);
+      text-decoration: none;
+    }
+    .concept-card.is-link strong {
+      color: var(--ink);
+    }
+    .concept-card.is-link:hover,
+    .concept-card.is-link:focus-visible {
       border-color: var(--accent);
       background: var(--accent-soft);
-      color: var(--accent-dark);
-      transform: translateY(-1px);
+      transform: translate(-1px, -2px);
+      box-shadow: 3px 3px 0 rgba(92, 71, 56, 0.22);
       outline: none;
     }
-    .concept-chip.is-link {
-      background: var(--olive-soft);
-      border-color: var(--olive);
-      color: var(--ink);
-    }
-    .concept-chip.is-link:hover,
-    .concept-chip.is-link:focus-visible {
-      background: var(--olive);
-      border-color: var(--olive);
-      color: #FDFBF7;
-    }
     .concept-arrow {
-      font-size: 0.85em;
-      opacity: 0.85;
+      font-family: var(--font-pixel);
+      font-size: 1.05rem;
+      color: var(--olive);
+      flex-shrink: 0;
+      line-height: 1.1;
     }
-    .concept-tooltip-box {
-      margin-top: 10px;
-      padding: 11px 14px;
-      background: var(--bg);
-      border: 1.5px dashed var(--accent);
-      border-radius: var(--radius-sm);
-      font-size: 0.9rem;
-      color: var(--ink);
-      line-height: 1.55;
+    .concept-card.is-link:hover .concept-arrow,
+    .concept-card.is-link:focus-visible .concept-arrow {
+      color: var(--accent);
     }
-    .concept-tooltip-box strong {
+    .concept-link-cta {
+      margin-top: auto;
+      padding-top: 6px;
+      font-family: var(--font-pixel);
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      color: var(--olive);
+    }
+    .concept-card.is-link:hover .concept-link-cta,
+    .concept-card.is-link:focus-visible .concept-link-cta {
       color: var(--accent-dark);
-      margin-right: 6px;
+    }
+    @media (max-width: 700px) {
+      .concepts-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* ---------- Bio Sections ---------- */
@@ -844,9 +865,15 @@
       background: #1B1D24;
       border-color: var(--border-strong);
     }
-    [data-theme="noir"] .concept-chip.is-active,
-    [data-theme="noir"] .concept-chip:not(.is-link):hover {
-      color: var(--accent-dark);
+    [data-theme="noir"] .concept-card.is-link {
+      background: rgba(138, 154, 110, 0.16);
+      border-color: var(--olive);
+    }
+    [data-theme="noir"] .concept-card.is-link:hover,
+    [data-theme="noir"] .concept-card.is-link:focus-visible {
+      background: rgba(226, 122, 53, 0.18);
+      border-color: var(--accent);
+      box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
     }
     /* ---------- Skills MOBA Kit (P, Q, W, E, R) ---------- */
     .skill-key-row {
@@ -1053,15 +1080,47 @@
       
       <div class="dossier-block" id="sec-concepts">
         <h3>Khái niệm cốt lõi (Keywords)</h3>
-        <div class="concepts-list">
-          <button type="button" class="concept-chip" data-keyword="Khuynh hướng hiện thực hóa — Actualizing Tendency" data-desc="Xu hướng cơ bản của cơ thể sống hướng đến duy trì, phát triển và sử dụng những năng lực của mình. Với Rogers, con người không chỉ phản ứng thụ động với môi trường mà còn có tiềm năng chủ động trưởng thành khi điều kiện thuận lợi." title="Xu hướng cơ bản của cơ thể sống hướng đến duy trì, phát triển và sử dụng những năng lực của mình. Với Rogers, con người không chỉ phản ứng thụ động với môi trường mà còn có tiềm năng chủ động trưởng thành khi điều kiện thuận lợi.">Khuynh hướng hiện thực hóa — Actualizing Tendency</button>
-          <button type="button" class="concept-chip" data-keyword="Khái niệm bản thân — Self-Concept" data-desc="Self-concept là cách một người nhìn nhận và đánh giá chính mình. Sự chênh lệch giữa con người mà họ cảm nhận mình đang là và con người mà họ mong muốn trở thành có thể tạo ra căng thẳng tâm lý; tuy nhiên, Real Self và Ideal Self là cách diễn giải phổ biến, không nên xem như hai thực thể tách biệt." title="Self-concept là cách một người nhìn nhận và đánh giá chính mình. Sự chênh lệch giữa con người mà họ cảm nhận mình đang là và con người mà họ mong muốn trở thành có thể tạo ra căng thẳng tâm lý; tuy nhiên, Real Self và Ideal Self là cách diễn giải phổ biến, không nên xem như hai thực thể tách biệt.">Khái niệm bản thân — Self-Concept</button>
-          <button type="button" class="concept-chip" data-keyword="Tính tương hợp và bất tương hợp — Congruence and Incongruence" data-desc="Congruence là mức độ phù hợp giữa trải nghiệm thực tế, nhận thức về bản thân và cách một người thể hiện mình. Incongruence xuất hiện khi những trải nghiệm quan trọng không phù hợp với hình ảnh bản thân, có thể dẫn đến lo âu, phòng vệ hoặc khó khăn trong việc chấp nhận chính mình." title="Congruence là mức độ phù hợp giữa trải nghiệm thực tế, nhận thức về bản thân và cách một người thể hiện mình. Incongruence xuất hiện khi những trải nghiệm quan trọng không phù hợp với hình ảnh bản thân, có thể dẫn đến lo âu, phòng vệ hoặc khó khăn trong việc chấp nhận chính mình.">Tính tương hợp và bất tương hợp — Congruence and Incongruence</button>
-          <button type="button" class="concept-chip" data-keyword="Điều kiện giá trị — Conditions of Worth" data-desc="Một người học rằng mình chỉ xứng đáng được yêu thương hoặc công nhận khi đáp ứng những tiêu chuẩn nhất định. Chẳng hạn, trẻ có thể tin rằng mình chỉ đáng tự hào khi đạt điểm cao, từ đó ưu tiên kỳ vọng bên ngoài hơn trải nghiệm và nhu cầu thực sự của bản thân." title="Một người học rằng mình chỉ xứng đáng được yêu thương hoặc công nhận khi đáp ứng những tiêu chuẩn nhất định. Chẳng hạn, trẻ có thể tin rằng mình chỉ đáng tự hào khi đạt điểm cao, từ đó ưu tiên kỳ vọng bên ngoài hơn trải nghiệm và nhu cầu thực sự của bản thân.">Điều kiện giá trị — Conditions of Worth</button>
-          <a class="concept-chip is-link" href="../bai-viet/pham-chat-cua-mot-nha-tam-ly-theo-carl-rogers.html" title="Rogers nhấn mạnh sự chân thành của nhà trị liệu, thái độ chấp nhận tích cực vô điều kiện và khả năng thấu hiểu thế giới chủ quan của thân chủ. Khi những điều kiện này được thể hiện một cách chân thực trong mối quan hệ trị liệu, thân chủ có cơ hội khám phá bản thân mà không phải liên tục phòng vệ trước sự phán xét.">Ba điều kiện tạo thuận lợi cho trị liệu — Core Therapeutic Conditions <span class="concept-arrow" aria-hidden="true">↗</span></a>
-          <button type="button" class="concept-chip" data-keyword="Con người vận hành trọn vẹn — Fully Functioning Person" data-desc="Đây là hình ảnh về một người cởi mở với trải nghiệm, sống linh hoạt trong hiện tại, tin tưởng có cân nhắc vào trải nghiệm của mình và có khả năng lựa chọn, phát triển. Khái niệm này không chỉ một trạng thái hoàn hảo hay đích đến cố định, mà là một quá trình trở thành chính mình ngày càng đầy đủ hơn." title="Đây là hình ảnh về một người cởi mở với trải nghiệm, sống linh hoạt trong hiện tại, tin tưởng có cân nhắc vào trải nghiệm của mình và có khả năng lựa chọn, phát triển. Khái niệm này không chỉ một trạng thái hoàn hảo hay đích đến cố định, mà là một quá trình trở thành chính mình ngày càng đầy đủ hơn.">Con người vận hành trọn vẹn — Fully Functioning Person</button>
+        <div class="concepts-grid">
+          
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Khuynh hướng hiện thực hóa — Actualizing Tendency</strong>
+              </div>
+              <p>Xu hướng cơ bản của cơ thể sống hướng đến duy trì, phát triển và sử dụng những năng lực của mình. Với Rogers, con người không chỉ phản ứng thụ động với môi trường mà còn có tiềm năng chủ động trưởng thành khi điều kiện thuận lợi.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Khái niệm bản thân — Self-Concept</strong>
+              </div>
+              <p>Self-concept là cách một người nhìn nhận và đánh giá chính mình. Sự chênh lệch giữa con người mà họ cảm nhận mình đang là và con người mà họ mong muốn trở thành có thể tạo ra căng thẳng tâm lý; tuy nhiên, Real Self và Ideal Self là cách diễn giải phổ biến, không nên xem như hai thực thể tách biệt.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Tính tương hợp và bất tương hợp — Congruence and Incongruence</strong>
+              </div>
+              <p>Congruence là mức độ phù hợp giữa trải nghiệm thực tế, nhận thức về bản thân và cách một người thể hiện mình. Incongruence xuất hiện khi những trải nghiệm quan trọng không phù hợp với hình ảnh bản thân, có thể dẫn đến lo âu, phòng vệ hoặc khó khăn trong việc chấp nhận chính mình.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Điều kiện giá trị — Conditions of Worth</strong>
+              </div>
+              <p>Một người học rằng mình chỉ xứng đáng được yêu thương hoặc công nhận khi đáp ứng những tiêu chuẩn nhất định. Chẳng hạn, trẻ có thể tin rằng mình chỉ đáng tự hào khi đạt điểm cao, từ đó ưu tiên kỳ vọng bên ngoài hơn trải nghiệm và nhu cầu thực sự của bản thân.</p>
+            </div>
+            <a class="concept-card is-link" href="../bai-viet/pham-chat-cua-mot-nha-tam-ly-theo-carl-rogers.html">
+              <div class="concept-card-head">
+                <strong>Ba điều kiện tạo thuận lợi cho trị liệu — Core Therapeutic Conditions</strong>
+                <span class="concept-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>Rogers nhấn mạnh sự chân thành của nhà trị liệu, thái độ chấp nhận tích cực vô điều kiện và khả năng thấu hiểu thế giới chủ quan của thân chủ. Khi những điều kiện này được thể hiện một cách chân thực trong mối quan hệ trị liệu, thân chủ có cơ hội khám phá bản thân mà không phải liên tục phòng vệ trước sự phán xét.</p>
+              <span class="concept-link-cta">Đọc bài phân tích ↗</span>
+            </a>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Con người vận hành trọn vẹn — Fully Functioning Person</strong>
+              </div>
+              <p>Đây là hình ảnh về một người cởi mở với trải nghiệm, sống linh hoạt trong hiện tại, tin tưởng có cân nhắc vào trải nghiệm của mình và có khả năng lựa chọn, phát triển. Khái niệm này không chỉ một trạng thái hoàn hảo hay đích đến cố định, mà là một quá trình trở thành chính mình ngày càng đầy đủ hơn.</p>
+            </div>
         </div>
-        <div id="concept-tooltip-box" class="concept-tooltip-box" hidden aria-live="polite"></div>
       </div>
 
       
@@ -1512,30 +1571,6 @@ Di sản của Rogers vì vậy không chỉ nằm ở một lý thuyết nhân 
           }
         });
       });
-
-      // Concept chips interactive tooltip box
-      const conceptBox = document.getElementById('concept-tooltip-box');
-      const conceptBtns = document.querySelectorAll('button.concept-chip[data-desc]');
-      if (conceptBox && conceptBtns.length) {
-        conceptBtns.forEach(btn => {
-          btn.addEventListener('click', () => {
-            const isSame = btn.classList.contains('is-active');
-            conceptBtns.forEach(b => b.classList.remove('is-active'));
-            if (isSame) {
-              conceptBox.hidden = true;
-              conceptBox.textContent = '';
-              return;
-            }
-            btn.classList.add('is-active');
-            const titleEl = document.createElement('strong');
-            titleEl.textContent = (btn.dataset.keyword || '') + ':';
-            conceptBox.textContent = '';
-            conceptBox.appendChild(titleEl);
-            conceptBox.appendChild(document.createTextNode(' ' + (btn.dataset.desc || '')));
-            conceptBox.hidden = false;
-          });
-        });
-      }
 
       // Evidence Board SVG red strings
       const board = document.getElementById('evidence-board');

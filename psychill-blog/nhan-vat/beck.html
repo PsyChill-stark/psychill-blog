@@ -266,63 +266,84 @@
     }
 
     /* ---------- Key Concepts (Keywords) ---------- */
-    .concepts-list {
+    .concepts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .concept-card {
       display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-    }
-    .concept-chip {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
+      flex-direction: column;
       gap: 5px;
-      padding: 6px 13px;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      background: var(--paper-alt);
-      border: 1.5px solid var(--border-strong);
+      padding: 13px 15px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
       color: var(--ink);
-      cursor: pointer;
-      transition: transform var(--transition), border-color var(--transition), background-color var(--transition), color var(--transition);
+      transition: transform var(--transition), border-color var(--transition), background-color var(--transition), box-shadow var(--transition);
     }
-    .concept-chip:hover,
-    .concept-chip:focus-visible,
-    .concept-chip.is-active {
+    .concept-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .concept-card strong {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .concept-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+    .concept-card.is-link {
+      border-color: var(--olive);
+      border-width: 1.8px;
+      background: var(--olive-soft);
+      text-decoration: none;
+    }
+    .concept-card.is-link strong {
+      color: var(--ink);
+    }
+    .concept-card.is-link:hover,
+    .concept-card.is-link:focus-visible {
       border-color: var(--accent);
       background: var(--accent-soft);
-      color: var(--accent-dark);
-      transform: translateY(-1px);
+      transform: translate(-1px, -2px);
+      box-shadow: 3px 3px 0 rgba(92, 71, 56, 0.22);
       outline: none;
     }
-    .concept-chip.is-link {
-      background: var(--olive-soft);
-      border-color: var(--olive);
-      color: var(--ink);
-    }
-    .concept-chip.is-link:hover,
-    .concept-chip.is-link:focus-visible {
-      background: var(--olive);
-      border-color: var(--olive);
-      color: #FDFBF7;
-    }
     .concept-arrow {
-      font-size: 0.85em;
-      opacity: 0.85;
+      font-family: var(--font-pixel);
+      font-size: 1.05rem;
+      color: var(--olive);
+      flex-shrink: 0;
+      line-height: 1.1;
     }
-    .concept-tooltip-box {
-      margin-top: 10px;
-      padding: 11px 14px;
-      background: var(--bg);
-      border: 1.5px dashed var(--accent);
-      border-radius: var(--radius-sm);
-      font-size: 0.9rem;
-      color: var(--ink);
-      line-height: 1.55;
+    .concept-card.is-link:hover .concept-arrow,
+    .concept-card.is-link:focus-visible .concept-arrow {
+      color: var(--accent);
     }
-    .concept-tooltip-box strong {
+    .concept-link-cta {
+      margin-top: auto;
+      padding-top: 6px;
+      font-family: var(--font-pixel);
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      color: var(--olive);
+    }
+    .concept-card.is-link:hover .concept-link-cta,
+    .concept-card.is-link:focus-visible .concept-link-cta {
       color: var(--accent-dark);
-      margin-right: 6px;
+    }
+    @media (max-width: 700px) {
+      .concepts-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* ---------- Bio Sections ---------- */
@@ -844,9 +865,15 @@
       background: #1B1D24;
       border-color: var(--border-strong);
     }
-    [data-theme="noir"] .concept-chip.is-active,
-    [data-theme="noir"] .concept-chip:not(.is-link):hover {
-      color: var(--accent-dark);
+    [data-theme="noir"] .concept-card.is-link {
+      background: rgba(138, 154, 110, 0.16);
+      border-color: var(--olive);
+    }
+    [data-theme="noir"] .concept-card.is-link:hover,
+    [data-theme="noir"] .concept-card.is-link:focus-visible {
+      background: rgba(226, 122, 53, 0.18);
+      border-color: var(--accent);
+      box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
     }
     /* ---------- Skills MOBA Kit (P, Q, W, E, R) ---------- */
     .skill-key-row {
@@ -1059,15 +1086,45 @@ Tạm dịch: Làm người nghĩa là phải đối diện với những vấn 
       
       <div class="dossier-block" id="sec-concepts">
         <h3>Khái niệm cốt lõi (Keywords)</h3>
-        <div class="concepts-list">
-          <button type="button" class="concept-chip" data-keyword="Tam giác nhận thức — Cognitive Triad" data-desc="Theo mô hình trầm cảm của Beck, người đang trầm cảm có thể hình thành những cách nhìn tiêu cực về bản thân, thế giới và tương lai. Ba hướng suy nghĩ này có thể củng cố lẫn nhau, khiến người đó cảm thấy vô dụng, bất lực và không còn hy vọng." title="Theo mô hình trầm cảm của Beck, người đang trầm cảm có thể hình thành những cách nhìn tiêu cực về bản thân, thế giới và tương lai. Ba hướng suy nghĩ này có thể củng cố lẫn nhau, khiến người đó cảm thấy vô dụng, bất lực và không còn hy vọng.">Tam giác nhận thức — Cognitive Triad</button>
-          <button type="button" class="concept-chip" data-keyword="Suy nghĩ tự động — Automatic Thoughts" data-desc="Là những suy nghĩ hoặc hình ảnh xuất hiện nhanh trong tâm trí khi một tình huống xảy ra, thường được tin là đúng trước khi ta kịp kiểm tra. Chẳng hạn, nhận được phản hồi sửa bài và lập tức nghĩ: “Mình đúng là chẳng có năng lực gì”." title="Là những suy nghĩ hoặc hình ảnh xuất hiện nhanh trong tâm trí khi một tình huống xảy ra, thường được tin là đúng trước khi ta kịp kiểm tra. Chẳng hạn, nhận được phản hồi sửa bài và lập tức nghĩ: “Mình đúng là chẳng có năng lực gì”.">Suy nghĩ tự động — Automatic Thoughts</button>
-          <button type="button" class="concept-chip" data-keyword="Bóp méo nhận thức — Cognitive Distortions" data-desc="Những kiểu xử lý thông tin dễ dẫn đến kết luận thiếu cân bằng, chẳng hạn tư duy tất cả hoặc không có gì (all-or-nothing thinking), khái quát hóa quá mức (overgeneralization) và thảm họa hóa (catastrophizing). Đây không phải bằng chứng rằng một người “suy nghĩ sai toàn bộ”, mà là những khuynh hướng cần được xem xét trong bối cảnh cụ thể." title="Những kiểu xử lý thông tin dễ dẫn đến kết luận thiếu cân bằng, chẳng hạn tư duy tất cả hoặc không có gì (all-or-nothing thinking), khái quát hóa quá mức (overgeneralization) và thảm họa hóa (catastrophizing). Đây không phải bằng chứng rằng một người “suy nghĩ sai toàn bộ”, mà là những khuynh hướng cần được xem xét trong bối cảnh cụ thể.">Bóp méo nhận thức — Cognitive Distortions</button>
-          <button type="button" class="concept-chip" data-keyword="Niềm tin cốt lõi và lược đồ — Core Beliefs and Schemas" data-desc="Là những niềm tin tương đối sâu về bản thân, người khác và thế giới, chẳng hạn “Mình không đủ tốt” hoặc “Không thể tin ai”. Chúng ảnh hưởng đến cách một người chọn lọc, diễn giải và ghi nhớ thông tin; các giả định trung gian như “Nếu mắc lỗi, người khác sẽ coi thường mình” có thể phát triển từ đó." title="Là những niềm tin tương đối sâu về bản thân, người khác và thế giới, chẳng hạn “Mình không đủ tốt” hoặc “Không thể tin ai”. Chúng ảnh hưởng đến cách một người chọn lọc, diễn giải và ghi nhớ thông tin; các giả định trung gian như “Nếu mắc lỗi, người khác sẽ coi thường mình” có thể phát triển từ đó.">Niềm tin cốt lõi và lược đồ — Core Beliefs and Schemas</button>
-          <button type="button" class="concept-chip" data-keyword="Mô hình nhận thức — Cognitive Model" data-desc="Không chỉ sự kiện khách quan mà cả cách diễn giải sự kiện cũng góp phần hình thành cảm xúc, phản ứng cơ thể và hành vi. Ví dụ, cùng nhận điểm thấp, một sinh viên có thể xem đó là phản hồi để cải thiện, trong khi người khác kết luận rằng mình hoàn toàn thất bại." title="Không chỉ sự kiện khách quan mà cả cách diễn giải sự kiện cũng góp phần hình thành cảm xúc, phản ứng cơ thể và hành vi. Ví dụ, cùng nhận điểm thấp, một sinh viên có thể xem đó là phản hồi để cải thiện, trong khi người khác kết luận rằng mình hoàn toàn thất bại.">Mô hình nhận thức — Cognitive Model</button>
-          <button type="button" class="concept-chip" data-keyword="Hợp tác thực nghiệm — Collaborative Empiricism" data-desc="Nhà trị liệu và thân chủ cùng xem xét suy nghĩ như những giả thuyết cần kiểm tra, thay vì mặc định chúng là sự thật hoặc để nhà trị liệu phán quyết đúng sai. Hai bên tìm bằng chứng, xem xét cách giải thích thay thế và thử nghiệm những hành vi mới để đánh giá kết quả." title="Nhà trị liệu và thân chủ cùng xem xét suy nghĩ như những giả thuyết cần kiểm tra, thay vì mặc định chúng là sự thật hoặc để nhà trị liệu phán quyết đúng sai. Hai bên tìm bằng chứng, xem xét cách giải thích thay thế và thử nghiệm những hành vi mới để đánh giá kết quả.">Hợp tác thực nghiệm — Collaborative Empiricism</button>
+        <div class="concepts-grid">
+          
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Tam giác nhận thức — Cognitive Triad</strong>
+              </div>
+              <p>Theo mô hình trầm cảm của Beck, người đang trầm cảm có thể hình thành những cách nhìn tiêu cực về bản thân, thế giới và tương lai. Ba hướng suy nghĩ này có thể củng cố lẫn nhau, khiến người đó cảm thấy vô dụng, bất lực và không còn hy vọng.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Suy nghĩ tự động — Automatic Thoughts</strong>
+              </div>
+              <p>Là những suy nghĩ hoặc hình ảnh xuất hiện nhanh trong tâm trí khi một tình huống xảy ra, thường được tin là đúng trước khi ta kịp kiểm tra. Chẳng hạn, nhận được phản hồi sửa bài và lập tức nghĩ: “Mình đúng là chẳng có năng lực gì”.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Bóp méo nhận thức — Cognitive Distortions</strong>
+              </div>
+              <p>Những kiểu xử lý thông tin dễ dẫn đến kết luận thiếu cân bằng, chẳng hạn tư duy tất cả hoặc không có gì (all-or-nothing thinking), khái quát hóa quá mức (overgeneralization) và thảm họa hóa (catastrophizing). Đây không phải bằng chứng rằng một người “suy nghĩ sai toàn bộ”, mà là những khuynh hướng cần được xem xét trong bối cảnh cụ thể.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Niềm tin cốt lõi và lược đồ — Core Beliefs and Schemas</strong>
+              </div>
+              <p>Là những niềm tin tương đối sâu về bản thân, người khác và thế giới, chẳng hạn “Mình không đủ tốt” hoặc “Không thể tin ai”. Chúng ảnh hưởng đến cách một người chọn lọc, diễn giải và ghi nhớ thông tin; các giả định trung gian như “Nếu mắc lỗi, người khác sẽ coi thường mình” có thể phát triển từ đó.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Mô hình nhận thức — Cognitive Model</strong>
+              </div>
+              <p>Không chỉ sự kiện khách quan mà cả cách diễn giải sự kiện cũng góp phần hình thành cảm xúc, phản ứng cơ thể và hành vi. Ví dụ, cùng nhận điểm thấp, một sinh viên có thể xem đó là phản hồi để cải thiện, trong khi người khác kết luận rằng mình hoàn toàn thất bại.</p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-card-head">
+                <strong>Hợp tác thực nghiệm — Collaborative Empiricism</strong>
+              </div>
+              <p>Nhà trị liệu và thân chủ cùng xem xét suy nghĩ như những giả thuyết cần kiểm tra, thay vì mặc định chúng là sự thật hoặc để nhà trị liệu phán quyết đúng sai. Hai bên tìm bằng chứng, xem xét cách giải thích thay thế và thử nghiệm những hành vi mới để đánh giá kết quả.</p>
+            </div>
         </div>
-        <div id="concept-tooltip-box" class="concept-tooltip-box" hidden aria-live="polite"></div>
       </div>
 
       
@@ -1493,30 +1550,6 @@ Khi thị lực suy giảm theo tuổi tác, Beck dành nhiều thời gian nghe
           }
         });
       });
-
-      // Concept chips interactive tooltip box
-      const conceptBox = document.getElementById('concept-tooltip-box');
-      const conceptBtns = document.querySelectorAll('button.concept-chip[data-desc]');
-      if (conceptBox && conceptBtns.length) {
-        conceptBtns.forEach(btn => {
-          btn.addEventListener('click', () => {
-            const isSame = btn.classList.contains('is-active');
-            conceptBtns.forEach(b => b.classList.remove('is-active'));
-            if (isSame) {
-              conceptBox.hidden = true;
-              conceptBox.textContent = '';
-              return;
-            }
-            btn.classList.add('is-active');
-            const titleEl = document.createElement('strong');
-            titleEl.textContent = (btn.dataset.keyword || '') + ':';
-            conceptBox.textContent = '';
-            conceptBox.appendChild(titleEl);
-            conceptBox.appendChild(document.createTextNode(' ' + (btn.dataset.desc || '')));
-            conceptBox.hidden = false;
-          });
-        });
-      }
 
       // Evidence Board SVG red strings
       const board = document.getElementById('evidence-board');
