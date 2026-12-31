@@ -955,52 +955,199 @@
       "id": "frankl",
       "code": "FRANKL",
       "era": "1905 – 1997",
-      "birthDate": "",
-      "deathDate": "",
-      "origin": "",
-      "occupation": "",
+      "birthDate": "26/03/1905",
+      "deathDate": "02/09/1997",
+      "origin": "Vienna, Áo-Hung (nay thuộc Áo)",
+      "occupation": "Bác sĩ thần kinh, bác sĩ tâm thần, nhà tâm lý trị liệu, giáo sư đại học, tác giả và nhà tư tưởng hiện sinh.",
       "school": "Hiện sinh",
       "patch": "STARTER",
       "avatar": "",
       "featuredOnCover": true,
       "quote": "Người có lý do 'vì sao' để sống có thể đi qua hầu như mọi cách 'như thế nào'.",
-      "extraQuotes": [],
+      "extraQuotes": [
+        "Cuộc đời không trở nên không thể chịu đựng chỉ vì hoàn cảnh, mà còn vì sự thiếu vắng ý nghĩa và mục đích.",
+        "Người ta có thể lấy đi gần như mọi thứ của một con người, ngoại trừ một điều: sự tự do cuối cùng — lựa chọn thái độ của mình trước những hoàn cảnh nhất định, lựa chọn con đường của chính mình."
+      ],
       "bio": "Bác sĩ tâm thần và thần kinh học người Áo, sáng lập Liệu pháp ý nghĩa (Logotherapy). Nhấn mạnh tự do lựa chọn thái độ và tìm kiếm giá trị giữa nghịch cảnh.",
-      "keyConcepts": [],
+      "keyConcepts": [
+        {
+          "keyword": "Ý chí tìm kiếm ý nghĩa — Will to Meaning",
+          "shortDesc": "Động lực thúc đẩy con người tìm kiếm ý nghĩa trong cuộc sống, công việc và các mối quan hệ. Theo Frankl, đây là một động lực cơ bản của con người, không thể giản lược hoàn toàn thành nhu cầu khoái cảm hay quyền lực.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Khoảng trống hiện sinh — Existential Vacuum",
+          "shortDesc": "Trạng thái trống rỗng, mất phương hướng hoặc không biết sống để làm gì khi những mục tiêu và giá trị định hướng cuộc đời không còn rõ ràng. Nó có thể biểu hiện qua sự buồn chán, thờ ơ hoặc cảm giác cuộc sống thiếu ý nghĩa.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Rối loạn thần kinh do vấn đề hiện sinh — Noogenic Neurosis",
+          "shortDesc": "Những khó khăn tâm lý mà Frankl cho rằng có thể phát sinh từ xung đột về giá trị, lương tâm hoặc ý nghĩa sống, thay vì chỉ từ xung đột tâm lý hay quá trình sinh học. Đây là khái niệm trong lý thuyết của Frankl, không phải một chẩn đoán độc lập trong DSM-5-TR.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Tự vượt thoát bản thân — Self-Transcendence",
+          "shortDesc": "Khả năng hướng sự chú ý vượt ra ngoài cái tôi để gắn bó với một người, một công việc, một lý tưởng hoặc một điều có ý nghĩa. Con người không nhất thiết tìm thấy ý nghĩa bằng cách liên tục phân tích bản thân; đôi khi, ý nghĩa xuất hiện khi họ thực sự sống vì điều gì đó.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Tự do lựa chọn thái độ — Freedom of Attitude",
+          "shortDesc": "Ngay cả khi không thể kiểm soát mọi hoàn cảnh, con người vẫn có thể còn một mức độ tự do trong cách đáp lại chúng. Đây không phải quyền năng kiểm soát cảm xúc tuyệt đối, mà là khả năng lựa chọn phản ứng trong những giới hạn thực tế.",
+          "articleSlug": ""
+        },
+        {
+          "keyword": "Tam giác bi kịch — Tragic Triad",
+          "shortDesc": "Ba trải nghiệm không thể tránh khỏi trong một số hoàn cảnh của con người: đau khổ (suffering), tội lỗi (guilt) và cái chết (death). Frankl tìm hiểu cách con người có thể đáp lại những thực tế ấy bằng trách nhiệm, sự sửa đổi và việc xác định điều vẫn còn có ý nghĩa.",
+          "articleSlug": ""
+        }
+      ],
       "skills": [
         {
           "key": "Nội tại",
-          "name": "Ý chí hướng về ý nghĩa",
-          "desc": "Coi tìm kiếm ý nghĩa sống là động lực cốt lõi của con người."
+          "name": "Thái độ trước nghịch cảnh",
+          "desc": "Frankl giúp thân chủ nhận diện điều họ không thể thay đổi và phần lựa chọn vẫn còn trong tầm tay. Thay vì hứa hẹn rằng thân chủ sẽ luôn kiểm soát được phản ứng của mình, nhà trị liệu cùng họ xác định một hành động nhỏ, thực tế và phù hợp với giá trị cá nhân."
         },
         {
           "key": "Q",
-          "name": "Khoảng trống lựa chọn",
-          "desc": "Tạo nhịp dừng giữa kích thích và phản ứng để chọn thái độ."
+          "name": "Giảm lo âu dự báo",
+          "desc": "Thân chủ được hướng dẫn thử chủ động mong muốn hoặc phóng đại có chủ đích điều mình đang sợ, trong một tình huống phù hợp và an toàn, nhằm làm gián đoạn vòng lặp lo âu dự báo. Chẳng hạn, người quá sợ mình đỏ mặt có thể thử tiếp cận nỗi sợ ấy bằng thái độ hài hước thay vì liên tục cố che giấu. Kỹ thuật này cần được cá nhân hóa, không áp dụng máy móc cho mọi loại lo âu."
         },
         {
           "key": "W",
-          "name": "Ba cánh cửa ý nghĩa",
-          "desc": "Qua công việc tạo giá trị, trải nghiệm/yêu thương, và thái độ trước nghịch cảnh."
+          "name": "Giảm tự quan sát quá mức",
+          "desc": "Khi thân chủ quá tập trung vào việc theo dõi bản thân — chẳng hạn liên tục tự hỏi mình có đang nói đủ hay, ngủ đủ nhanh hoặc biểu hiện đủ tự tin không — nhà trị liệu giúp họ chuyển sự chú ý sang hoạt động, người đối diện hay nhiệm vụ có ý nghĩa. Mục tiêu không phải né tránh cảm xúc mà là giảm sự tự giám sát đang duy trì khó khăn."
         },
         {
           "key": "E",
-          "name": "Ý định nghịch lý",
-          "desc": "Dùng khiếu hài hước và góc nhìn đảo chiều để giảm áp lực lo âu."
+          "name": "Đối thoại gợi mở - Socratic Dialogue",
+          "desc": "Nhà trị liệu đặt những câu hỏi mở giúp thân chủ tự khám phá điều quan trọng với mình: “Điều gì khiến bạn vẫn muốn cố gắng?”, “Bạn muốn trở thành người như thế nào trong tình huống này?” hay “Có điều gì đang chờ bạn thực hiện?”. Đây là cách triển khai đối thoại định hướng ý nghĩa, có nét tương đồng với đối thoại Socrates, chứ không phải độc quyền của Logotherapy."
+        },
+        {
+          "key": "R",
+          "name": "Liệu pháp ý nghĩa - LOGOTHERAPY",
+          "desc": "Nhà trị liệu cùng thân chủ xác định những nguồn ý nghĩa có thể tiếp cận qua việc tạo ra điều có giá trị (creative values), trải nghiệm tình yêu hoặc vẻ đẹp (experiential values), và thái độ trước đau khổ không thể tránh khỏi (attitudinal values). Từ đó, họ xây dựng một bước hành động cụ thể, thay vì chỉ dừng ở việc tìm ra một câu trả lời triết học cho cuộc đời."
         }
       ],
-      "bioSections": [],
-      "timeline": [],
-      "notableWorks": [],
-      "relationships": [],
-      "funFact": "Frankl từng mê leo núi suốt đời và vẫn còn giữ thói quen leo núi, lái máy bay nhỏ ở tuổi ngoài 60.",
-      "funFacts": [],
+      "bioSections": [
+        {
+          "title": "1. Xuất thân và mối duyên sớm với Freud, Adler",
+          "content": "Viktor Emil Frankl sinh ngày 26/3/1905 tại Vienna, khi thành phố này còn thuộc Đế quốc Áo-Hung. Ông lớn lên trong một gia đình Do Thái có ba người con; cha ông, Gabriel Frankl, làm việc trong lĩnh vực hành chính công, còn mẹ ông, Elsa Lion, xuất thân từ Prague.\n\nFrankl quan tâm đến tâm lý học từ thời trung học. Khoảng năm 1921, khi mới 16 tuổi, ông đã có bài thuyết trình công khai về ý nghĩa cuộc sống. Ông bắt đầu trao đổi thư từ với Sigmund Freud và gửi cho Freud một bản thảo về các cử động bắt chước thể hiện sự khẳng định và phủ định; công trình này sau đó được đăng trên International Journal of Psychoanalysis.\n\nTuy nhiên, Frankl không trở thành môn đệ trung thành của trường phái Freud. Trong những năm tiếp theo, ông tham gia phong trào Tâm lý học cá nhân của Alfred Adler, chịu ảnh hưởng từ cách tiếp cận nhấn mạnh mối quan hệ xã hội và định hướng mục tiêu. Sau đó, ông cũng rời khỏi vòng tròn lý thuyết Adler khi những bất đồng về hướng phát triển tâm lý trị liệu ngày càng rõ.\n\nĐiểm đáng chú ý là Frankl không đơn giản thay thế một học thuyết bằng học thuyết khác. Ông dần xây dựng một cách tiếp cận riêng, cho rằng việc giải thích con người chỉ qua các xung lực hoặc nhu cầu vượt trội chưa đủ để hiểu câu hỏi họ đang sống vì điều gì."
+        },
+        {
+          "title": "2. Từ bác sĩ thần kinh đến những năm tháng Holocaust",
+          "content": "Sau khi học y tại Đại học Vienna, Frankl nhận bằng bác sĩ năm 1930 và làm việc với những bệnh nhân có nguy cơ tự sát. Năm 1940, ông trở thành trưởng khoa thần kinh tại Bệnh viện Rothschild, cơ sở phục vụ bệnh nhân Do Thái ở Vienna. Trong thời gian này, ông nghiên cứu các vấn đề về trầm cảm, tự sát và xây dựng nền tảng cho phương pháp trị liệu hướng đến ý nghĩa.\n\nFrankl từng có cơ hội sang Hoa Kỳ bằng thị thực nhập cư, nhưng quyết định không rời Vienna vì không muốn bỏ lại cha mẹ đang lớn tuổi. Đây là một lựa chọn có hệ quả lịch sử rất lớn: sau khi Đức Quốc xã sáp nhập Áo, ông cùng gia đình bị cuốn vào cuộc đàn áp người Do Thái.\n\nNăm 1942, Frankl và người vợ đầu, Tilly Grosser, cùng cha mẹ ông bị trục xuất đến Theresienstadt. Sau đó, ông bị đưa qua Auschwitz và các trại thuộc hệ thống Dachau, bao gồm Kaufering và Türkheim. Vì thế, cách nói chính xác hơn là ông trải qua bốn trại hoặc địa điểm giam giữ trong hệ thống trại tập trung của Đức Quốc xã; không nên mặc định cả bốn đều là những trại độc lập có cùng cấp độ tổ chức.\n\nCha mẹ và người vợ đầu của ông không sống sót. Frankl cũng mất những người thân khác trong Holocaust. Những trải nghiệm này trở thành bối cảnh quan trọng cho các suy tư hậu chiến của ông, nhưng không có nghĩa lý thuyết Logotherapy chỉ được hình thành từ trải nghiệm trong trại tập trung: các ý tưởng nền tảng đã xuất hiện từ trước chiến tranh."
+        },
+        {
+          "title": "3. Bản thảo bị tịch thu và sự ra đời của \"Đi tìm lẽ sống\"",
+          "content": "Trước khi bị trục xuất, Frankl đã bắt đầu viết bản thảo Ärztliche Seelsorge, tác phẩm sau này được biết đến bằng tiếng Anh với tên The Doctor and the Soul. Khi đến Auschwitz, ông bị tước mất bản thảo. Việc mất công trình nghiên cứu mà ông đã dày công chuẩn bị trở thành một trong những biến cố gắn với câu chuyện đời ông.\n\nTrong thời gian bị giam giữ, Frankl vẫn quan sát những phản ứng tâm lý của con người trước sự tước đoạt, đói khát, sợ hãi và bất định. Ông cũng tham gia hỗ trợ tâm lý cho những người mới đến Theresienstadt, trong đó có việc tổ chức hỗ trợ cho những người rơi vào khủng hoảng và có nguy cơ tự sát.\n\nSau khi được giải phóng năm 1945 và trở về Vienna, ông tái dựng câu chuyện về trải nghiệm của mình. Tác phẩm tiếng Đức Ein Psychologe erlebt das Konzentrationslager được xuất bản năm 1946; tên tiếng Đức về sau gắn với cuốn sách là … trotzdem Ja zum Leben sagen. Bản tiếng Anh được xuất bản tại Hoa Kỳ năm 1959 với nhan đề From Death-Camp to Existentialism, rồi được biết đến rộng rãi qua tên Man’s Search for Meaning.\n\nCâu chuyện Frankl viết lại tác phẩm trong khoảng chín ngày thường được nhắc đến trong các tiểu sử. Nên hiểu đây là giai đoạn đọc chính tả và hoàn thành bản thảo hồi ký hậu chiến, không phải thời điểm ông bắt đầu xây dựng toàn bộ Logotherapy từ con số không."
+        },
+        {
+          "title": "4. Sự phát triển của Trường phái trị liệu tâm lý thứ ba của Vienna",
+          "content": "Sau chiến tranh, Frankl trở lại làm việc trong ngành y tại Vienna và tiếp tục phát triển Logotherapy and Existential Analysis. Năm 1946, ông đảm nhiệm vị trí lãnh đạo tại Vienna Neurological Policlinic, giữ vai trò quan trọng ở đây trong nhiều thập niên. Năm 1948, ông nhận bằng tiến sĩ triết học, với luận án về Der unbewusste Gott — sau này được phát triển thành The Unconscious God.\n\nLogotherapy được gọi là “Trường phái trị liệu tâm lý thứ ba của Vienna”, sau Phân tâm học của Freud và Tâm lý học cá nhân của Adler. Điểm khác biệt trung tâm là Frankl đặt ý nghĩa và trách nhiệm vào vị trí nổi bật trong việc hiểu đời sống tâm lý.\n\nÔng phát triển các kỹ thuật như Paradoxical Intention và Dereflection, đồng thời giảng dạy và thuyết trình quốc tế. Ông từng là giáo sư thỉnh giảng tại Harvard và một số trường đại học ở Hoa Kỳ, nhận nhiều bằng tiến sĩ danh dự và có ảnh hưởng đến sự phát triển của tâm lý học hiện sinh.\n\nTuy vậy, Logotherapy không đồng nghĩa với toàn bộ tâm lý học hiện sinh. Đây là một trường phái cụ thể trong một truyền thống rộng hơn, bên cạnh những hướng tiếp cận khác nhấn mạnh tự do, tính xác thực, quan hệ và trải nghiệm hiện sinh."
+        },
+        {
+          "title": "5. Tính cách và đời sống cá nhân",
+          "content": "Frankl kết hôn lần đầu với Tilly Grosser trong thời kỳ chiến tranh. Hai người bị trục xuất cùng nhau, nhưng bị chia cắt trong hệ thống trại tập trung; Tilly không sống sót. Năm 1947, ông kết hôn với Eleonore Schwindt, thường được gọi là Elly, người sau này đồng hành cùng ông trong đời sống gia đình và công việc gắn với Logotherapy. Con gái của họ là Gabriele.\n\nMột khía cạnh ít xuất hiện trong những bản tóm tắt tiểu sử là Frankl có đời sống cá nhân khá năng động. Ông thích leo núi, quan tâm đến hoạt động ngoài trời và học lái máy bay khi đã ngoài 60 tuổi. Theo tiểu sử của Viktor Frankl Institute, ông nhận chứng chỉ bay một mình vào năm 1973, ở tuổi 68.\n\nFrankl cũng có khiếu hài hước và thường sử dụng những ví dụ đời thường để giải thích các vấn đề tâm lý phức tạp. Tuy nhiên, những mô tả về tính cách cần được đặt trong giới hạn tư liệu tiểu sử: không nên suy diễn rằng ông luôn bình thản, lạc quan hoặc miễn nhiễm với đau khổ chỉ vì ông phát triển một lý thuyết về ý nghĩa.\n\nÔng qua đời tại Vienna ngày 2/9/1997, để lại một hệ thống trị liệu được giảng dạy, thực hành và tiếp tục tranh luận trong tâm lý học đương đại."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1905",
+          "event": "Sinh ngày 26/3 tại Vienna, Áo-Hung."
+        },
+        {
+          "year": "1921 – 1923",
+          "event": "Bắt đầu thuyết trình về ý nghĩa cuộc sống, trao đổi với Freud và tham gia phong trào Adler."
+        },
+        {
+          "year": "1930",
+          "event": "Nhận bằng y khoa tại Đại học Vienna; bắt đầu sự nghiệp bác sĩ chuyên ngành thần kinh và tâm thần."
+        },
+        {
+          "year": "1940 – 1942",
+          "event": "Lãnh đạo khoa thần kinh tại Bệnh viện Rothschild; xây dựng các ý tưởng nền tảng cho Logotherapy."
+        },
+        {
+          "year": "1942 – 1945",
+          "event": "Bị trục xuất và trải qua các trại Theresienstadt, Auschwitz và hệ thống trại Dachau; mất nhiều thành viên gia đình trong Holocaust."
+        },
+        {
+          "year": "1945 – 1948",
+          "event": "Trở về Vienna, tái dựng hồi ký, xuất bản tác phẩm đầu tiên về trải nghiệm trại tập trung và nhận bằng tiến sĩ triết học."
+        },
+        {
+          "year": "1959",
+          "event": "Man’s Search for Meaning được xuất bản bằng tiếng Anh tại Hoa Kỳ, mở rộng đáng kể tầm ảnh hưởng quốc tế."
+        },
+        {
+          "year": "1973 – 1997",
+          "event": "Nhận chứng chỉ bay một mình, tiếp tục giảng dạy và phát triển Logotherapy cho đến khi qua đời ngày 2/9/1997."
+        }
+      ],
+      "notableWorks": [
+        {
+          "title": "Đi tìm lẽ sống (Man’s Search for Meaning)",
+          "year": "1946",
+          "summary": "Tác phẩm kết hợp hồi ký về các trại tập trung với phần trình bày về Logotherapy. Frankl xem xét cách con người tìm thấy ý nghĩa qua công việc, tình yêu và thái độ trước những đau khổ không thể tránh khỏi. Đây là cuốn sách đưa tên tuổi ông đến với độc giả toàn cầu."
+        },
+        {
+          "title": "Người bác sĩ và tâm hồn (The Doctor and the Soul)",
+          "year": "1946",
+          "summary": "Trình bày cơ sở lý thuyết và ứng dụng lâm sàng của Logotherapy, đặc biệt là vai trò của ý nghĩa trong đời sống con người. Tác phẩm cho thấy Frankl không chỉ viết hồi ký mà còn xây dựng một hệ thống tư tưởng và thực hành trị liệu."
+        },
+        {
+          "title": "Ý chí tìm kiếm ý nghĩa (The Will to Meaning: Foundations and Applications of Logotherapy)",
+          "year": "1969",
+          "summary": "Hệ thống hóa các luận điểm về động lực tìm kiếm ý nghĩa, tự do, trách nhiệm và ứng dụng trị liệu. Đây là tài liệu hữu ích để nghiên cứu Frankl ở cấp độ lý thuyết thay vì chỉ tiếp cận ông qua hồi ký."
+        },
+        {
+          "title": "Thượng đế vô thức (The Unconscious God: Psychotherapy and Theology)",
+          "year": "1948",
+          "summary": "Khảo sát chiều kích tinh thần, lương tâm và mối quan hệ giữa tâm lý trị liệu với những câu hỏi tôn giáo. Frankl không đồng nhất ý nghĩa sống với việc theo một tôn giáo cụ thể, nhưng xem xét vai trò của chiều kích tinh thần trong trải nghiệm con người."
+        },
+        {
+          "title": "Nói có với cuộc đời bất chấp tất cả (Yes to Life: In Spite of Everything",
+          "year": "1946",
+          "summary": "Tập hợp các bài thuyết trình Frankl thực hiện ngay sau khi được giải phóng, cho thấy những ý tưởng về ý nghĩa và khả năng đáp lại nghịch cảnh đã được ông trình bày sớm như thế nào. Tác phẩm giúp người đọc tiếp cận tư tưởng hậu chiến của Frankl ngoài phiên bản hồi ký nổi tiếng."
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "freud",
+          "targetName": "Sigmund Freud",
+          "type": "mentor",
+          "labels": "Tiền bối ảnh hưởng, Trao đổi học thuật",
+          "detail": "Frankl bắt đầu trao đổi thư từ với Freud khi còn là học sinh trung học và gửi ông một bản thảo về các cử động biểu đạt sự khẳng định, phủ định. Freud đã góp phần đưa công trình này đến với International Journal of Psychoanalysis, giúp Frankl sớm tiếp xúc với giới học thuật phân tâm học. Tuy nhiên, Frankl không tiếp tục đi theo Freud mà dần phát triển một hướng trị liệu riêng, đặt ý nghĩa sống vào vị trí trung tâm. Mối quan hệ này phản ánh sự tiếp nối có chọn lọc giữa các thế hệ lý thuyết gia Vienna, chứ không phải sự đồng thuận hoàn toàn về học thuyết."
+        },
+        {
+          "targetId": "adler",
+          "targetName": "Alfred Adler",
+          "type": "mentor",
+          "labels": "Thầy cũ về tư tưởng, Bất đồng lý thuyết",
+          "detail": "Trong những năm đầu theo đuổi tâm thần học, Frankl tham gia phong trào Tâm lý học cá nhân do Adler khởi xướng. Ông quan tâm đến cách tiếp cận nhấn mạnh mục tiêu, cảm giác tự ti và vai trò của cộng đồng trong đời sống tâm lý. Sau đó, Frankl tách khỏi vòng tròn Adler khi những bất đồng về định hướng lý thuyết xuất hiện. Dù vậy, việc Logotherapy được xem là trường phái Vienna thứ ba cho thấy Frankl phát triển trong cuộc đối thoại trí tuệ với cả Freud lẫn Adler, chứ không xuất hiện hoàn toàn độc lập với họ."
+        }
+      ],
+      "funFact": "Ông là người yêu thích leo núi và được ghi nhận có phù hiệu hướng dẫn viên núi của Alpine Club “Donauland”; một số tuyến leo núi tại vùng Rax–Peilstein được đặt tên theo ông.",
+      "funFacts": [
+        "Frankl bắt đầu học bay đầu thập niên 1970 và nhận chứng chỉ bay một mình năm 1973, khi 68 tuổi.",
+        "Frankl đã trao đổi thư từ với Freud từ thời trung học và gửi một bản thảo học thuật cho ông. Công trình được Freud chuyển đến tạp chí chuyên ngành để xem xét xuất bản — một bước ngoặt khá khác thường đối với một học sinh còn rất trẻ.",
+        "Tiểu sử của Viktor Frankl Institute nhắc đến việc ông thích ngắm cà vạt qua cửa kính cửa hàng."
+      ],
       "modernPersona": "",
-      "critiques": [],
+      "critiques": [
+        "Một số nghiên cứu về Logotherapy và các kỹ thuật liên quan ghi nhận kết quả tích cực, nhưng chất lượng nghiên cứu, thiết kế đối chứng, cỡ mẫu và cách đo lường khác nhau. Không nên từ đó kết luận Logotherapy vượt trội hơn những liệu pháp có cơ sở bằng chứng mạnh hơn, hoặc Paradoxical Intention có hiệu quả với mọi loại lo âu và mất ngủ.",
+        "Những khái niệm như ý nghĩa, tự do nội tâm và trách nhiệm có thể được vận hành hóa thành biến nghiên cứu, nhưng không phải lúc nào cũng có một định nghĩa hoặc thang đo thống nhất. Vì vậy, việc kiểm định thực nghiệm đòi hỏi phải phân biệt rõ lý thuyết triết học với các giả thuyết tâm lý học có thể kiểm tra.",
+        "Một số học giả, trong đó có Timothy Pytell, đã đặt câu hỏi về cách Frankl kể lại trải nghiệm trong trại tập trung, mức độ cụ thể của hồi ký và cách câu chuyện được tiếp nhận tại Hoa Kỳ. Tuy nhiên, cần phân biệt phê bình lịch sử về ký ức, cách tự thuật và bối cảnh xuất bản với cáo buộc sai lệch sự kiện; không nên tuyên bố rằng các trải nghiệm cốt lõi của Frankl đã bị bác bỏ chỉ vì tồn tại tranh luận học thuật.",
+        "Nếu diễn giải thiếu thận trọng, tư tưởng của Frankl có thể bị biến thành thông điệp rằng người đau khổ phải tự tìm ra ý nghĩa hoặc phải thể hiện nghị lực. Cách hiểu này bỏ qua những yếu tố xã hội, kinh tế, sinh học và môi trường có thể gây ra hoặc duy trì vấn đề tâm lý. Trong thực hành hiện đại, tìm kiếm ý nghĩa cần đi cùng chăm sóc sức khỏe, giảm đau khổ có thể tránh được và tôn trọng quyền lựa chọn của thân chủ."
+      ],
       "references": [
-        "Frankl, V. E. (1946). Man's Search for Meaning (Đi tìm lẽ sống).",
-        "Frankl, V. E. (1969). The Will to Meaning.",
-        "[Thêm tài liệu tham khảo của bạn tại đây]"
+        "Beacon Press. (n.d.). Man’s search for meaning. https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx",
+        "Frankl, V. E. (2006). Man’s search for meaning. Beacon Press. (Original work published 1946)",
+        "Frankl, V. E. (2014). The will to meaning: Foundations and applications of logotherapy. Plume. (Original work published 1969)",
+        "Frankl, V. E. (2020). Yes to life: In spite of everything. Beacon Press.",
+        "Pytell, T. (2015). Viktor Frankl’s search for meaning: An emblematic 20th-century life. Berghahn Books.",
+        "Swartz, H. A. (2025). How to cope in 2025: Advice from a Holocaust survivor. American Journal of Psychotherapy, 78(2). https://doi.org/10.1176/appi.psychotherapy.20250029",
+        "Viktor Frankl Institute. (n.d.). Chronology of Viktor Emil Frankl. https://www.viktorfrankl.org/e/chronology.html"
       ],
       "relatedPosts": []
     },
